@@ -1,0 +1,57 @@
+% 补充对比图（appendix）——按 APPENDIX.md 的顺序。
+% 使用：\graphicspath{{results/paper_ready/appendix/}} 后 \input{...}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig14_radar_baselines.pdf}
+  \caption{Relative performance of five baselines on six scenarios (30/60/100 parts at
+  2{,}000/5{,}000 evaluations). Each axis is normalized as $100\times c_{\mathrm{best}}/c$,
+  so 100 is the best algorithm on that scenario and a larger radius is better.}
+  \label{fig:radar}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig15_heatmap_gap.pdf}
+  \caption{Cost above BOIS (\%) for each baseline and scenario. Green cells are better
+  than BOIS; the BOIS row is zero by definition. The 30-part/5k cell is the only
+  scenario where a baseline (SA) is better.}
+  \label{fig:heatmap}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig16_bump_budget.pdf}
+  \caption{Rank changes when the budget doubles from 2{,}000 to 5{,}000 evaluations
+  (rank 1 = best). The 30-part case is the boundary: SA overtakes BOIS at 5k.}
+  \label{fig:bump}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig17_bubble_tradeoff.pdf}
+  \caption{Mean exact cost versus wall-clock at 2{,}000 evaluations; bubble size encodes
+  $K$. BOIS sits in the lower-left region (low cost and low time), while GA/ACO pay both
+  a quality and a time penalty.}
+  \label{fig:bubble}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig18_literature_dumbbell.pdf}
+  \caption{Literature-derived baselines on 60 and 100 parts: cost above BOIS (\%).
+  VRDABC is the strongest among the five, but remains 20--25\% above BOIS.}
+  \label{fig:dumbbell}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig19_all_algorithms_composite.pdf}
+  \caption{All ten algorithms in one view (2{,}000 evaluations).
+  (a) Cost above BOIS at 60 parts (bar) and 100 parts (diamond).
+  (b) Distribution over ten seeds at 60 parts.
+  (c) Quality--time trade-off; bubble area is throughput.
+  (d) Normalized cost gap, wall-clock, and throughput (green is better).}
+  \label{fig:composite}
+\end{figure*}
+

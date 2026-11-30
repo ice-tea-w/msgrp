@@ -1,0 +1,53 @@
+{
+  "name": "ablation_exactness",
+  "tag": "ablation",
+  "instance_path": "data/legacy_30.json",
+  "cost_model": "euclidean",
+  "regime": "per_round",
+  "clusterer": "sequential",
+  "variants": [
+    {
+      "name": "V0_dp_hu",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "dp", "group_solver": "hungarian" }
+      }
+    },
+    {
+      "name": "V1_greedy_hu",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "greedy", "group_solver": "hungarian" }
+      }
+    },
+    {
+      "name": "V2_dp_greedy",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "dp", "group_solver": "greedy" }
+      }
+    },
+    {
+      "name": "V3_greedy_greedy",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "greedy", "group_solver": "greedy" }
+      }
+    }
+  ],
+  "algorithms": [
+    "random_restart",
+    "nearest_neighbour",
+    "insertion_local_search"
+  ],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "max_evaluations": 2000,
+  "time_limit_s": null,
+  "bound": "mst_relaxation",
+  "compute_bound": true,
+  "verify": true,
+  "output_dir": "results",
+  "meta": {
+    "note": "固定评估次数口径的消融实验：度量精确组内 DP 与精确组间指派的贡献。下结论前请与等算力口径的配置（experiment_equal_compute.json）对照。"
+  }
+}

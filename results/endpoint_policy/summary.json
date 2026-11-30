@@ -1,0 +1,249 @@
+{
+  "instance": "one_pass_60",
+  "regime": "no_home",
+  "evals": 300,
+  "seed": 0,
+  "u": 4,
+  "rows": [
+    {
+      "policy": "frozen",
+      "centroid_space": "tcp",
+      "label": "frozen/tcp",
+      "total": 4715.452204190908,
+      "internal": 4313.713516954428,
+      "connection": 401.73868723647934,
+      "evaluations": 95,
+      "seconds": 1.6408473000010417,
+      "verified": true,
+      "figure": "results\\endpoint_policy\\frozen_tcp_parts.png",
+      "realized_seam": 401.7386872364794,
+      "achievable_seam": 192.89314048312616,
+      "seam_ratio": 2.0827007442062073,
+      "rank1_part_space": 37.5,
+      "rank1_tcp_space": 50.0,
+      "rank1_nearest_part": 37.5,
+      "mean_rank_part_space": 4.125,
+      "mean_rank_tcp_space": 1.75,
+      "endpoints": [
+        {
+          "block": 0,
+          "side": "tail",
+          "part": 34
+        },
+        {
+          "block": 1,
+          "side": "head",
+          "part": 0
+        },
+        {
+          "block": 1,
+          "side": "tail",
+          "part": 18
+        },
+        {
+          "block": 2,
+          "side": "head",
+          "part": 30
+        },
+        {
+          "block": 2,
+          "side": "tail",
+          "part": 16
+        },
+        {
+          "block": 4,
+          "side": "head",
+          "part": 46
+        },
+        {
+          "block": 4,
+          "side": "tail",
+          "part": 59
+        },
+        {
+          "block": 3,
+          "side": "head",
+          "part": 57
+        }
+      ],
+      "seams": [
+        {
+          "realized": 88.97942487792629,
+          "achievable": 88.97942487792629
+        },
+        {
+          "realized": 120.6153836254095,
+          "achievable": 70.9785375965607
+        },
+        {
+          "realized": 176.14901161476214,
+          "achievable": 22.730952522660782
+        },
+        {
+          "realized": 15.99486711838143,
+          "achievable": 10.204225485978395
+        }
+      ]
+    },
+    {
+      "policy": "frozen",
+      "centroid_space": "part",
+      "label": "frozen/part",
+      "total": 5823.579033674398,
+      "internal": 5226.829319330524,
+      "connection": 596.7497143438726,
+      "evaluations": 92,
+      "seconds": 4.107336699998996,
+      "verified": true,
+      "figure": "results\\endpoint_policy\\frozen_part_parts.png",
+      "realized_seam": 596.7497143438726,
+      "achievable_seam": 262.9644503261603,
+      "seam_ratio": 2.2693170639746607,
+      "rank1_part_space": 75.0,
+      "rank1_tcp_space": 50.0,
+      "rank1_nearest_part": 50.0,
+      "mean_rank_part_space": 1.25,
+      "mean_rank_tcp_space": 2.625,
+      "endpoints": [
+        {
+          "block": 0,
+          "side": "tail",
+          "part": 34
+        },
+        {
+          "block": 1,
+          "side": "head",
+          "part": 6
+        },
+        {
+          "block": 1,
+          "side": "tail",
+          "part": 18
+        },
+        {
+          "block": 2,
+          "side": "head",
+          "part": 29
+        },
+        {
+          "block": 2,
+          "side": "tail",
+          "part": 16
+        },
+        {
+          "block": 4,
+          "side": "head",
+          "part": 46
+        },
+        {
+          "block": 4,
+          "side": "tail",
+          "part": 32
+        },
+        {
+          "block": 3,
+          "side": "head",
+          "part": 1
+        }
+      ],
+      "seams": [
+        {
+          "realized": 206.0601868528178,
+          "achievable": 139.49285656678725
+        },
+        {
+          "realized": 174.92599045331042,
+          "achievable": 63.56517164236011
+        },
+        {
+          "realized": 122.60630107406219,
+          "achievable": 37.10281040475975
+        },
+        {
+          "realized": 93.15723596368223,
+          "achievable": 22.803611712253172
+        }
+      ]
+    },
+    {
+      "policy": "free",
+      "centroid_space": "tcp",
+      "label": "free/tcp",
+      "total": 4721.031693900764,
+      "internal": 4429.080699744272,
+      "connection": 291.95099415649184,
+      "evaluations": 300,
+      "seconds": 15.575712699999713,
+      "verified": true,
+      "figure": "results\\endpoint_policy\\free_tcp_parts.png",
+      "realized_seam": 291.95099415649184,
+      "achievable_seam": 274.20619671476487,
+      "seam_ratio": 1.064713334907546,
+      "rank1_part_space": 25.0,
+      "rank1_tcp_space": 37.5,
+      "rank1_nearest_part": 62.5,
+      "mean_rank_part_space": 4.375,
+      "mean_rank_tcp_space": 2.875,
+      "endpoints": [
+        {
+          "block": 0,
+          "side": "tail",
+          "part": 15
+        },
+        {
+          "block": 1,
+          "side": "head",
+          "part": 44
+        },
+        {
+          "block": 1,
+          "side": "tail",
+          "part": 18
+        },
+        {
+          "block": 2,
+          "side": "head",
+          "part": 23
+        },
+        {
+          "block": 2,
+          "side": "tail",
+          "part": 16
+        },
+        {
+          "block": 4,
+          "side": "head",
+          "part": 35
+        },
+        {
+          "block": 4,
+          "side": "tail",
+          "part": 46
+        },
+        {
+          "block": 3,
+          "side": "head",
+          "part": 9
+        }
+      ],
+      "seams": [
+        {
+          "realized": 141.20602782822004,
+          "achievable": 138.88361109782554
+        },
+        {
+          "realized": 68.4090854851329,
+          "achievable": 68.4090854851329
+        },
+        {
+          "realized": 46.817022760755655,
+          "achievable": 46.817022760755655
+        },
+        {
+          "realized": 35.51885808238326,
+          "achievable": 20.096477371050753
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "name": "legacy_30",
+    "path": "data\\legacy_30.json",
+    "n_parts": 30,
+    "n_cups": 30,
+    "n_groups": 5,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "capacity": 6,
+    "min_rounds": 5,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  },
+  {
+    "name": "large_168",
+    "path": "data\\large_168.json",
+    "n_parts": 168,
+    "n_cups": 168,
+    "n_groups": 14,
+    "group_sizes": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "capacity": 12,
+    "min_rounds": 14,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  },
+  {
+    "name": "clustered_30",
+    "path": "data\\clustered_30.json",
+    "n_parts": 30,
+    "n_cups": 30,
+    "n_groups": 5,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "capacity": 6,
+    "min_rounds": 5,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  },
+  {
+    "name": "sparse_capacity_24",
+    "path": "data\\sparse_capacity_24.json",
+    "n_parts": 24,
+    "n_cups": 24,
+    "n_groups": 4,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "capacity": 6,
+    "min_rounds": 4,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  },
+  {
+    "name": "forbidden_30",
+    "path": "data\\forbidden_30.json",
+    "n_parts": 30,
+    "n_cups": 30,
+    "n_groups": 5,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "capacity": 6,
+    "min_rounds": 5,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 135,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  }
+]

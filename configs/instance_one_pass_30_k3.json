@@ -1,0 +1,37 @@
+{
+  "name": "one_pass_30_k3",
+  "seed": 42,
+  "cup_layout": "legacy_spiral",
+  "cup_layout_params": {},
+  "n_groups": 3,
+  "cup_cols": 5,
+  "cup_rows": 2,
+  "cup_spacing_x": 40.0,
+  "cup_spacing_y": 40.0,
+  "group_centers": null,
+  "tcp": [0.0, 0.0, 200.0],
+  "cup_z_offset": 0.0,
+  "part_layout": "numpy_uniform",
+  "part_layout_params": {},
+  "parts_per_group": null,
+  "n_parts": 30,
+  "field_size": [600.0, 500.0],
+  "demand_cups": 1,
+  "part_z": 0.0,
+  "motion": {
+    "v_linear": 169.7056274847714,
+    "v_angular": 0.6283185307179586,
+    "a_linear": 200.0,
+    "a_angular": 1.2566370614359172,
+    "t_suction": 0.0,
+    "t_release": 0.0,
+    "safety_height": 0.0,
+    "extra": {}
+  },
+  "home": [-350.0, 0.0, 200.0],
+  "forbidden_rule": "none",
+  "forbidden_params": {},
+  "meta": {
+    "note": "3 块基例：30 个零件 / 3 组 x 10 吸盘，每块 10 个零件；用于检验“每个块序保留多组个体”的种群设计。"
+  }
+}

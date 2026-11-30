@@ -1,0 +1,7351 @@
+{
+  "name": "heuristics_comparison",
+  "tag": "heuristics",
+  "executed_at": "2026-10-13 12:54:59",
+  "elapsed_sec": 149.16425010000012,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "config": {
+    "name": "heuristics_comparison",
+    "instance": {},
+    "instance_path": "data/legacy_30.json",
+    "home": null,
+    "cost_model": "euclidean",
+    "regime": "per_round",
+    "clusterer": "sequential",
+    "orderer": null,
+    "assigner": null,
+    "variants": [],
+    "algorithms": [
+      "random_restart",
+      "nearest_neighbour",
+      "insertion_local_search",
+      "abc",
+      "ga",
+      "aco",
+      "tong",
+      "dutta",
+      "hga",
+      "vrdabc"
+    ],
+    "algorithm_params": {},
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_evaluations": 500,
+    "time_limit_s": null,
+    "bound": "mst_relaxation",
+    "compute_bound": true,
+    "reevaluate_exact": true,
+    "verify": true,
+    "output_dir": "results\\heuristics",
+    "tag": "heuristics",
+    "meta": {
+      "note": "十个搜索算法的横向对比（固定评估次数口径）。默认 500 次评估便于快速复跑；论文级实验请用 --evals 20000 并配合 configs/experiment_equal_compute.json 的等算力口径。所有算法共用同一套统一记账，报告值 = 预算内被评估过的最优解。"
+    }
+  },
+  "instance": {
+    "name": "legacy_30",
+    "n_parts": 30,
+    "n_cups": 30,
+    "n_groups": 5,
+    "group_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "capacity": 6,
+    "min_rounds": 5,
+    "home": [
+      -350.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      600.0,
+      500.0
+    ]
+  },
+  "runs": [
+    {
+      "variant": "default",
+      "algorithm": "random_restart",
+      "algorithm_spec": {
+        "name": "random_restart"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 8522.93204255392,
+      "makespan": 2210.4647627525037,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.838412399999925,
+      "best_sequence": [
+        4,
+        29,
+        17,
+        14,
+        9,
+        21,
+        2,
+        0,
+        7,
+        11,
+        15,
+        16,
+        28,
+        25,
+        13,
+        10,
+        19,
+        5,
+        27,
+        3,
+        12,
+        26,
+        18,
+        22,
+        1,
+        20,
+        8,
+        23,
+        6,
+        24
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/random_restart@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.838414799999555
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            29,
+            17,
+            14,
+            9,
+            21
+          ],
+          "cup_ids": [
+            20,
+            22,
+            18,
+            23,
+            21,
+            19
+          ],
+          "cost": 1628.485221778734
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            2,
+            0,
+            7,
+            11,
+            15,
+            16
+          ],
+          "cup_ids": [
+            9,
+            7,
+            10,
+            8,
+            6,
+            11
+          ],
+          "cost": 1535.8642598404372
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            28,
+            25,
+            13,
+            10,
+            19,
+            5
+          ],
+          "cup_ids": [
+            4,
+            2,
+            0,
+            3,
+            5,
+            1
+          ],
+          "cost": 1636.286801975256
+        },
+        {
+          "round": 3,
+          "group_id": 2,
+          "part_ids": [
+            27,
+            3,
+            12,
+            26,
+            18,
+            22
+          ],
+          "cup_ids": [
+            15,
+            13,
+            12,
+            14,
+            16,
+            17
+          ],
+          "cost": 1511.83099620699
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            1,
+            20,
+            8,
+            23,
+            6,
+            24
+          ],
+          "cup_ids": [
+            28,
+            25,
+            26,
+            29,
+            24,
+            27
+          ],
+          "cost": 2210.4647627525037
+        }
+      ],
+      "cost_detail": {
+        "entry": 1858.2055021811057,
+        "internal": 4040.822493412898,
+        "connection": 0.0,
+        "exit": 2623.9040469599177,
+        "suction": 0.0,
+        "total": 8522.93204255392
+      },
+      "balance": {
+        "makespan": 2210.4647627525037,
+        "balance_ratio": 1.2967748374127197,
+        "round_costs": [
+          1628.485221778734,
+          1535.8642598404372,
+          1636.286801975256,
+          1511.83099620699,
+          2210.4647627525037
+        ]
+      },
+      "exact_cost": 8522.93204255392,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 8522.93204255392,
+        "recomputed_total": 8522.93204255392,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2408.680070119954,
+        "valid": true,
+        "per_round": [
+          452.81682072837134,
+          492.32822501390785,
+          505.0454638589811,
+          431.26637655943944,
+          527.2231839592544
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.538424279871039,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "random_restart",
+      "algorithm_spec": {
+        "name": "random_restart"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 8221.238019926212,
+      "makespan": 1957.6122352518032,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.787562699999853,
+      "best_sequence": [
+        29,
+        16,
+        5,
+        15,
+        9,
+        2,
+        22,
+        21,
+        19,
+        12,
+        11,
+        13,
+        14,
+        3,
+        4,
+        17,
+        25,
+        26,
+        1,
+        10,
+        20,
+        24,
+        6,
+        23,
+        8,
+        7,
+        28,
+        27,
+        18,
+        0
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/random_restart@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.78756519999979
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            29,
+            16,
+            5,
+            15,
+            9,
+            2
+          ],
+          "cup_ids": [
+            4,
+            2,
+            0,
+            1,
+            5,
+            3
+          ],
+          "cost": 1957.6122352518032
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            22,
+            21,
+            19,
+            12,
+            11,
+            13
+          ],
+          "cup_ids": [
+            9,
+            11,
+            7,
+            8,
+            10,
+            6
+          ],
+          "cost": 1336.2679965312843
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            14,
+            3,
+            4,
+            17,
+            25,
+            26
+          ],
+          "cup_ids": [
+            20,
+            19,
+            21,
+            23,
+            22,
+            18
+          ],
+          "cost": 1392.780958285187
+        },
+        {
+          "round": 3,
+          "group_id": 2,
+          "part_ids": [
+            1,
+            10,
+            20,
+            24,
+            6,
+            23
+          ],
+          "cup_ids": [
+            16,
+            15,
+            13,
+            14,
+            12,
+            17
+          ],
+          "cost": 1878.4009398967178
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            8,
+            7,
+            28,
+            27,
+            18,
+            0
+          ],
+          "cup_ids": [
+            28,
+            25,
+            29,
+            26,
+            24,
+            27
+          ],
+          "cost": 1656.1758899612203
+        }
+      ],
+      "cost_detail": {
+        "entry": 1951.0700318363179,
+        "internal": 4110.834631821455,
+        "connection": 0.0,
+        "exit": 2159.333356268439,
+        "suction": 0.0,
+        "total": 8221.238019926212
+      },
+      "balance": {
+        "makespan": 1957.6122352518032,
+        "balance_ratio": 1.1905823858323066,
+        "round_costs": [
+          1957.6122352518032,
+          1336.2679965312843,
+          1392.780958285187,
+          1878.4009398967178,
+          1656.1758899612203
+        ]
+      },
+      "exact_cost": 8221.238019926212,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 8221.238019926212,
+        "recomputed_total": 8221.238019926212,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2494.9212454655217,
+        "valid": true,
+        "per_round": [
+          519.6034569103724,
+          576.7778522187094,
+          429.62847711825793,
+          517.5172194187111,
+          451.3942397994708
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.295189391195484,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "random_restart",
+      "algorithm_spec": {
+        "name": "random_restart"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 8519.880870647361,
+      "makespan": 2516.5968531373455,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.749802700000146,
+      "best_sequence": [
+        29,
+        27,
+        23,
+        16,
+        17,
+        14,
+        26,
+        24,
+        4,
+        8,
+        5,
+        11,
+        13,
+        22,
+        7,
+        12,
+        6,
+        3,
+        15,
+        25,
+        1,
+        28,
+        19,
+        10,
+        9,
+        21,
+        18,
+        2,
+        0,
+        20
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/random_restart@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.7498036000001775
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            29,
+            27,
+            23,
+            16,
+            17,
+            14
+          ],
+          "cup_ids": [
+            4,
+            1,
+            5,
+            3,
+            2,
+            0
+          ],
+          "cost": 1048.8167158019862
+        },
+        {
+          "round": 1,
+          "group_id": 3,
+          "part_ids": [
+            26,
+            24,
+            4,
+            8,
+            5,
+            11
+          ],
+          "cup_ids": [
+            23,
+            19,
+            22,
+            18,
+            20,
+            21
+          ],
+          "cost": 2516.5968531373455
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            13,
+            22,
+            7,
+            12,
+            6,
+            3
+          ],
+          "cup_ids": [
+            12,
+            13,
+            17,
+            15,
+            14,
+            16
+          ],
+          "cost": 1746.9329355310983
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            15,
+            25,
+            1,
+            28,
+            19,
+            10
+          ],
+          "cup_ids": [
+            27,
+            28,
+            26,
+            24,
+            25,
+            29
+          ],
+          "cost": 1494.2602207824625
+        },
+        {
+          "round": 4,
+          "group_id": 1,
+          "part_ids": [
+            9,
+            21,
+            18,
+            2,
+            0,
+            20
+          ],
+          "cup_ids": [
+            10,
+            6,
+            8,
+            9,
+            7,
+            11
+          ],
+          "cost": 1713.274145394469
+        }
+      ],
+      "cost_detail": {
+        "entry": 1714.8717695285945,
+        "internal": 4382.1078782541945,
+        "connection": 0.0,
+        "exit": 2422.901222864573,
+        "suction": 0.0,
+        "total": 8519.880870647361
+      },
+      "balance": {
+        "makespan": 2516.5968531373455,
+        "balance_ratio": 1.4768967379623281,
+        "round_costs": [
+          1048.8167158019862,
+          2516.5968531373455,
+          1746.9329355310983,
+          1494.2602207824625,
+          1713.274145394469
+        ]
+      },
+      "exact_cost": 8519.880870647361,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 8519.880870647361,
+        "recomputed_total": 8519.880870647361,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2339.233078656247,
+        "valid": true,
+        "per_round": [
+          441.7872109985251,
+          427.6202751266741,
+          474.00312168663424,
+          467.65536720215914,
+          528.1671036422545
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.642168430493269,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "nearest_neighbour",
+      "algorithm_spec": {
+        "name": "nearest_neighbour"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 6940.726705623562,
+      "makespan": 2039.9246685098697,
+      "evaluations": 500,
+      "cache_hits": 12,
+      "elapsed_sec": 4.804453100000046,
+      "best_sequence": [
+        14,
+        17,
+        23,
+        4,
+        28,
+        18,
+        22,
+        15,
+        3,
+        26,
+        13,
+        5,
+        16,
+        19,
+        0,
+        29,
+        7,
+        27,
+        6,
+        2,
+        24,
+        8,
+        11,
+        20,
+        12,
+        10,
+        21,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/nearest_neighbour@0",
+        "evaluations": 500,
+        "attempts": 512,
+        "cache_hits": 12,
+        "elapsed_sec": 4.804453799999919
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            14,
+            17,
+            23,
+            4,
+            28,
+            18
+          ],
+          "cup_ids": [
+            23,
+            19,
+            21,
+            18,
+            20,
+            22
+          ],
+          "cost": 837.5449004718753
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            22,
+            15,
+            3,
+            26,
+            13,
+            5
+          ],
+          "cup_ids": [
+            17,
+            15,
+            14,
+            16,
+            12,
+            13
+          ],
+          "cost": 1347.910678783517
+        },
+        {
+          "round": 2,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            19,
+            0,
+            29,
+            7,
+            27
+          ],
+          "cup_ids": [
+            29,
+            27,
+            24,
+            28,
+            26,
+            25
+          ],
+          "cost": 1165.9061766752634
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            6,
+            2,
+            24,
+            8,
+            11,
+            20
+          ],
+          "cup_ids": [
+            6,
+            11,
+            8,
+            10,
+            7,
+            9
+          ],
+          "cost": 2039.9246685098697
+        },
+        {
+          "round": 4,
+          "group_id": 0,
+          "part_ids": [
+            12,
+            10,
+            21,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "cost": 1549.440281183037
+        }
+      ],
+      "cost_detail": {
+        "entry": 2207.677369529056,
+        "internal": 2688.8507439685086,
+        "connection": 0.0,
+        "exit": 2044.1985921259984,
+        "suction": 0.0,
+        "total": 6940.726705623562
+      },
+      "balance": {
+        "makespan": 2039.9246685098697,
+        "balance_ratio": 1.4695324819928928,
+        "round_costs": [
+          837.5449004718753,
+          1347.910678783517,
+          1165.9061766752634,
+          2039.9246685098697,
+          1549.440281183037
+        ]
+      },
+      "exact_cost": 6940.726705623562,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6940.726705623562,
+        "recomputed_total": 6940.726705623561,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2718.8133187590674,
+        "valid": true,
+        "per_round": [
+          434.889941795999,
+          430.2747335007398,
+          441.17668616178116,
+          954.3904866547211,
+          458.0814706458266
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.5528515171433244,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "nearest_neighbour",
+      "algorithm_spec": {
+        "name": "nearest_neighbour"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 6940.726705623562,
+      "makespan": 2039.9246685098697,
+      "evaluations": 500,
+      "cache_hits": 12,
+      "elapsed_sec": 4.811753700000281,
+      "best_sequence": [
+        14,
+        17,
+        23,
+        4,
+        28,
+        18,
+        22,
+        15,
+        3,
+        26,
+        13,
+        5,
+        16,
+        19,
+        0,
+        29,
+        7,
+        27,
+        6,
+        2,
+        24,
+        8,
+        11,
+        20,
+        12,
+        10,
+        21,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/nearest_neighbour@1",
+        "evaluations": 500,
+        "attempts": 512,
+        "cache_hits": 12,
+        "elapsed_sec": 4.811754400000154
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            14,
+            17,
+            23,
+            4,
+            28,
+            18
+          ],
+          "cup_ids": [
+            23,
+            19,
+            21,
+            18,
+            20,
+            22
+          ],
+          "cost": 837.5449004718753
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            22,
+            15,
+            3,
+            26,
+            13,
+            5
+          ],
+          "cup_ids": [
+            17,
+            15,
+            14,
+            16,
+            12,
+            13
+          ],
+          "cost": 1347.910678783517
+        },
+        {
+          "round": 2,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            19,
+            0,
+            29,
+            7,
+            27
+          ],
+          "cup_ids": [
+            29,
+            27,
+            24,
+            28,
+            26,
+            25
+          ],
+          "cost": 1165.9061766752634
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            6,
+            2,
+            24,
+            8,
+            11,
+            20
+          ],
+          "cup_ids": [
+            6,
+            11,
+            8,
+            10,
+            7,
+            9
+          ],
+          "cost": 2039.9246685098697
+        },
+        {
+          "round": 4,
+          "group_id": 0,
+          "part_ids": [
+            12,
+            10,
+            21,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "cost": 1549.440281183037
+        }
+      ],
+      "cost_detail": {
+        "entry": 2207.677369529056,
+        "internal": 2688.8507439685086,
+        "connection": 0.0,
+        "exit": 2044.1985921259984,
+        "suction": 0.0,
+        "total": 6940.726705623562
+      },
+      "balance": {
+        "makespan": 2039.9246685098697,
+        "balance_ratio": 1.4695324819928928,
+        "round_costs": [
+          837.5449004718753,
+          1347.910678783517,
+          1165.9061766752634,
+          2039.9246685098697,
+          1549.440281183037
+        ]
+      },
+      "exact_cost": 6940.726705623562,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6940.726705623562,
+        "recomputed_total": 6940.726705623561,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2718.8133187590674,
+        "valid": true,
+        "per_round": [
+          434.889941795999,
+          430.2747335007398,
+          441.17668616178116,
+          954.3904866547211,
+          458.0814706458266
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.5528515171433244,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "nearest_neighbour",
+      "algorithm_spec": {
+        "name": "nearest_neighbour"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 6940.726705623562,
+      "makespan": 2039.9246685098697,
+      "evaluations": 500,
+      "cache_hits": 12,
+      "elapsed_sec": 4.808883600000172,
+      "best_sequence": [
+        14,
+        17,
+        23,
+        4,
+        28,
+        18,
+        22,
+        15,
+        3,
+        26,
+        13,
+        5,
+        16,
+        19,
+        0,
+        29,
+        7,
+        27,
+        6,
+        2,
+        24,
+        8,
+        11,
+        20,
+        12,
+        10,
+        21,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/nearest_neighbour@2",
+        "evaluations": 500,
+        "attempts": 512,
+        "cache_hits": 12,
+        "elapsed_sec": 4.808884200000193
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            14,
+            17,
+            23,
+            4,
+            28,
+            18
+          ],
+          "cup_ids": [
+            23,
+            19,
+            21,
+            18,
+            20,
+            22
+          ],
+          "cost": 837.5449004718753
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            22,
+            15,
+            3,
+            26,
+            13,
+            5
+          ],
+          "cup_ids": [
+            17,
+            15,
+            14,
+            16,
+            12,
+            13
+          ],
+          "cost": 1347.910678783517
+        },
+        {
+          "round": 2,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            19,
+            0,
+            29,
+            7,
+            27
+          ],
+          "cup_ids": [
+            29,
+            27,
+            24,
+            28,
+            26,
+            25
+          ],
+          "cost": 1165.9061766752634
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            6,
+            2,
+            24,
+            8,
+            11,
+            20
+          ],
+          "cup_ids": [
+            6,
+            11,
+            8,
+            10,
+            7,
+            9
+          ],
+          "cost": 2039.9246685098697
+        },
+        {
+          "round": 4,
+          "group_id": 0,
+          "part_ids": [
+            12,
+            10,
+            21,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "cost": 1549.440281183037
+        }
+      ],
+      "cost_detail": {
+        "entry": 2207.677369529056,
+        "internal": 2688.8507439685086,
+        "connection": 0.0,
+        "exit": 2044.1985921259984,
+        "suction": 0.0,
+        "total": 6940.726705623562
+      },
+      "balance": {
+        "makespan": 2039.9246685098697,
+        "balance_ratio": 1.4695324819928928,
+        "round_costs": [
+          837.5449004718753,
+          1347.910678783517,
+          1165.9061766752634,
+          2039.9246685098697,
+          1549.440281183037
+        ]
+      },
+      "exact_cost": 6940.726705623562,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6940.726705623562,
+        "recomputed_total": 6940.726705623561,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2718.8133187590674,
+        "valid": true,
+        "per_round": [
+          434.889941795999,
+          430.2747335007398,
+          441.17668616178116,
+          954.3904866547211,
+          458.0814706458266
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.5528515171433244,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "insertion_local_search",
+      "algorithm_spec": {
+        "name": "insertion_local_search"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 7527.029719512226,
+      "makespan": 1892.9391389913155,
+      "evaluations": 500,
+      "cache_hits": 19,
+      "elapsed_sec": 4.816532900000311,
+      "best_sequence": [
+        26,
+        4,
+        23,
+        17,
+        14,
+        28,
+        5,
+        29,
+        0,
+        19,
+        22,
+        15,
+        3,
+        7,
+        16,
+        18,
+        13,
+        21,
+        10,
+        12,
+        20,
+        11,
+        8,
+        24,
+        2,
+        6,
+        27,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/insertion_local_search@0",
+        "evaluations": 500,
+        "attempts": 519,
+        "cache_hits": 19,
+        "elapsed_sec": 4.816534000000047
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            26,
+            4,
+            23,
+            17,
+            14,
+            28
+          ],
+          "cup_ids": [
+            19,
+            20,
+            21,
+            18,
+            23,
+            22
+          ],
+          "cost": 1039.8324110777528
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            5,
+            29,
+            0,
+            19,
+            22,
+            15
+          ],
+          "cup_ids": [
+            1,
+            0,
+            2,
+            5,
+            3,
+            4
+          ],
+          "cost": 1161.995280097739
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            7,
+            16,
+            18,
+            13,
+            21
+          ],
+          "cup_ids": [
+            14,
+            17,
+            16,
+            12,
+            15,
+            13
+          ],
+          "cost": 1586.247158113146
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            10,
+            12,
+            20,
+            11,
+            8,
+            24
+          ],
+          "cup_ids": [
+            9,
+            8,
+            11,
+            6,
+            10,
+            7
+          ],
+          "cost": 1892.9391389913155
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            2,
+            6,
+            27,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            27,
+            24,
+            25,
+            26,
+            28,
+            29
+          ],
+          "cost": 1846.0157312322724
+        }
+      ],
+      "cost_detail": {
+        "entry": 2117.1451313713023,
+        "internal": 3709.2955498198517,
+        "connection": 0.0,
+        "exit": 1700.5890383210722,
+        "suction": 0.0,
+        "total": 7527.029719512226
+      },
+      "balance": {
+        "makespan": 1892.9391389913155,
+        "balance_ratio": 1.2574277035762678,
+        "round_costs": [
+          1039.8324110777528,
+          1161.995280097739,
+          1586.247158113146,
+          1892.9391389913155,
+          1846.0157312322724
+        ]
+      },
+      "exact_cost": 7527.029719512226,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7527.029719512226,
+        "recomputed_total": 7527.029719512226,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2809.083753948833,
+        "valid": true,
+        "per_round": [
+          423.9141938884243,
+          485.47024396438337,
+          450.52723219265437,
+          895.6991969976582,
+          553.4728869057126
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.6795319680060097,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "insertion_local_search",
+      "algorithm_spec": {
+        "name": "insertion_local_search"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7527.029719512226,
+      "makespan": 1892.9391389913155,
+      "evaluations": 500,
+      "cache_hits": 19,
+      "elapsed_sec": 4.907698199999686,
+      "best_sequence": [
+        26,
+        4,
+        23,
+        17,
+        14,
+        28,
+        5,
+        29,
+        0,
+        19,
+        22,
+        15,
+        3,
+        7,
+        16,
+        18,
+        13,
+        21,
+        10,
+        12,
+        20,
+        11,
+        8,
+        24,
+        2,
+        6,
+        27,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/insertion_local_search@1",
+        "evaluations": 500,
+        "attempts": 519,
+        "cache_hits": 19,
+        "elapsed_sec": 4.907698900000014
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            26,
+            4,
+            23,
+            17,
+            14,
+            28
+          ],
+          "cup_ids": [
+            19,
+            20,
+            21,
+            18,
+            23,
+            22
+          ],
+          "cost": 1039.8324110777528
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            5,
+            29,
+            0,
+            19,
+            22,
+            15
+          ],
+          "cup_ids": [
+            1,
+            0,
+            2,
+            5,
+            3,
+            4
+          ],
+          "cost": 1161.995280097739
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            7,
+            16,
+            18,
+            13,
+            21
+          ],
+          "cup_ids": [
+            14,
+            17,
+            16,
+            12,
+            15,
+            13
+          ],
+          "cost": 1586.247158113146
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            10,
+            12,
+            20,
+            11,
+            8,
+            24
+          ],
+          "cup_ids": [
+            9,
+            8,
+            11,
+            6,
+            10,
+            7
+          ],
+          "cost": 1892.9391389913155
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            2,
+            6,
+            27,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            27,
+            24,
+            25,
+            26,
+            28,
+            29
+          ],
+          "cost": 1846.0157312322724
+        }
+      ],
+      "cost_detail": {
+        "entry": 2117.1451313713023,
+        "internal": 3709.2955498198517,
+        "connection": 0.0,
+        "exit": 1700.5890383210722,
+        "suction": 0.0,
+        "total": 7527.029719512226
+      },
+      "balance": {
+        "makespan": 1892.9391389913155,
+        "balance_ratio": 1.2574277035762678,
+        "round_costs": [
+          1039.8324110777528,
+          1161.995280097739,
+          1586.247158113146,
+          1892.9391389913155,
+          1846.0157312322724
+        ]
+      },
+      "exact_cost": 7527.029719512226,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7527.029719512226,
+        "recomputed_total": 7527.029719512226,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2809.083753948833,
+        "valid": true,
+        "per_round": [
+          423.9141938884243,
+          485.47024396438337,
+          450.52723219265437,
+          895.6991969976582,
+          553.4728869057126
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.6795319680060097,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "insertion_local_search",
+      "algorithm_spec": {
+        "name": "insertion_local_search"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 7527.029719512226,
+      "makespan": 1892.9391389913155,
+      "evaluations": 500,
+      "cache_hits": 19,
+      "elapsed_sec": 4.971714599999814,
+      "best_sequence": [
+        26,
+        4,
+        23,
+        17,
+        14,
+        28,
+        5,
+        29,
+        0,
+        19,
+        22,
+        15,
+        3,
+        7,
+        16,
+        18,
+        13,
+        21,
+        10,
+        12,
+        20,
+        11,
+        8,
+        24,
+        2,
+        6,
+        27,
+        1,
+        9,
+        25
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/insertion_local_search@2",
+        "evaluations": 500,
+        "attempts": 519,
+        "cache_hits": 19,
+        "elapsed_sec": 4.971715300000142
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            26,
+            4,
+            23,
+            17,
+            14,
+            28
+          ],
+          "cup_ids": [
+            19,
+            20,
+            21,
+            18,
+            23,
+            22
+          ],
+          "cost": 1039.8324110777528
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            5,
+            29,
+            0,
+            19,
+            22,
+            15
+          ],
+          "cup_ids": [
+            1,
+            0,
+            2,
+            5,
+            3,
+            4
+          ],
+          "cost": 1161.995280097739
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            7,
+            16,
+            18,
+            13,
+            21
+          ],
+          "cup_ids": [
+            14,
+            17,
+            16,
+            12,
+            15,
+            13
+          ],
+          "cost": 1586.247158113146
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            10,
+            12,
+            20,
+            11,
+            8,
+            24
+          ],
+          "cup_ids": [
+            9,
+            8,
+            11,
+            6,
+            10,
+            7
+          ],
+          "cost": 1892.9391389913155
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            2,
+            6,
+            27,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            27,
+            24,
+            25,
+            26,
+            28,
+            29
+          ],
+          "cost": 1846.0157312322724
+        }
+      ],
+      "cost_detail": {
+        "entry": 2117.1451313713023,
+        "internal": 3709.2955498198517,
+        "connection": 0.0,
+        "exit": 1700.5890383210722,
+        "suction": 0.0,
+        "total": 7527.029719512226
+      },
+      "balance": {
+        "makespan": 1892.9391389913155,
+        "balance_ratio": 1.2574277035762678,
+        "round_costs": [
+          1039.8324110777528,
+          1161.995280097739,
+          1586.247158113146,
+          1892.9391389913155,
+          1846.0157312322724
+        ]
+      },
+      "exact_cost": 7527.029719512226,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7527.029719512226,
+        "recomputed_total": 7527.029719512226,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2809.083753948833,
+        "valid": true,
+        "per_round": [
+          423.9141938884243,
+          485.47024396438337,
+          450.52723219265437,
+          895.6991969976582,
+          553.4728869057126
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.6795319680060097,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "abc",
+      "algorithm_spec": {
+        "name": "abc"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 7706.744874767293,
+      "makespan": 1750.6038515305038,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.953886499999953,
+      "best_sequence": [
+        26,
+        17,
+        0,
+        1,
+        7,
+        9,
+        4,
+        13,
+        21,
+        10,
+        24,
+        5,
+        16,
+        20,
+        11,
+        12,
+        2,
+        19,
+        3,
+        14,
+        23,
+        22,
+        27,
+        25,
+        6,
+        8,
+        18,
+        15,
+        28,
+        29
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/abc@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.953887199999826
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 4,
+          "part_ids": [
+            26,
+            17,
+            0,
+            1,
+            7,
+            9
+          ],
+          "cup_ids": [
+            24,
+            25,
+            27,
+            29,
+            28,
+            26
+          ],
+          "cost": 1502.615090497995
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            4,
+            13,
+            21,
+            10,
+            24,
+            5
+          ],
+          "cup_ids": [
+            14,
+            16,
+            17,
+            15,
+            12,
+            13
+          ],
+          "cost": 1621.5475563315274
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            16,
+            20,
+            11,
+            12,
+            2,
+            19
+          ],
+          "cup_ids": [
+            6,
+            11,
+            10,
+            8,
+            7,
+            9
+          ],
+          "cost": 1280.3177343637592
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            3,
+            14,
+            23,
+            22,
+            27,
+            25
+          ],
+          "cup_ids": [
+            0,
+            3,
+            4,
+            1,
+            2,
+            5
+          ],
+          "cost": 1551.6606420435082
+        },
+        {
+          "round": 4,
+          "group_id": 3,
+          "part_ids": [
+            6,
+            8,
+            18,
+            15,
+            28,
+            29
+          ],
+          "cup_ids": [
+            18,
+            23,
+            20,
+            21,
+            19,
+            22
+          ],
+          "cost": 1750.6038515305038
+        }
+      ],
+      "cost_detail": {
+        "entry": 1955.7261786621725,
+        "internal": 3973.8453558207966,
+        "connection": 0.0,
+        "exit": 1777.1733402843251,
+        "suction": 0.0,
+        "total": 7706.744874767293
+      },
+      "balance": {
+        "makespan": 1750.6038515305038,
+        "balance_ratio": 1.1357608691979462,
+        "round_costs": [
+          1502.615090497995,
+          1621.5475563315274,
+          1280.3177343637592,
+          1551.6606420435082,
+          1750.6038515305038
+        ]
+      },
+      "exact_cost": 7706.744874767293,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7706.744874767293,
+        "recomputed_total": 7706.744874767293,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2490.9105455164113,
+        "valid": true,
+        "per_round": [
+          459.1553129185353,
+          451.0558198183502,
+          656.6533826023127,
+          422.70702563759994,
+          501.33900453961326
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.0939468655906888,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "abc",
+      "algorithm_spec": {
+        "name": "abc"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7418.970301093998,
+      "makespan": 1801.5390881366961,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.0003154000000904,
+      "best_sequence": [
+        16,
+        21,
+        12,
+        19,
+        11,
+        9,
+        15,
+        3,
+        2,
+        20,
+        0,
+        25,
+        26,
+        17,
+        27,
+        1,
+        7,
+        10,
+        4,
+        18,
+        8,
+        29,
+        28,
+        14,
+        23,
+        22,
+        13,
+        24,
+        5,
+        6
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/abc@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.000316199999816
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 1,
+          "part_ids": [
+            16,
+            21,
+            12,
+            19,
+            11,
+            9
+          ],
+          "cup_ids": [
+            11,
+            9,
+            8,
+            6,
+            7,
+            10
+          ],
+          "cost": 1447.029598985673
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            15,
+            3,
+            2,
+            20,
+            0,
+            25
+          ],
+          "cup_ids": [
+            26,
+            24,
+            27,
+            29,
+            25,
+            28
+          ],
+          "cost": 1801.5390881366961
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            26,
+            17,
+            27,
+            1,
+            7,
+            10
+          ],
+          "cup_ids": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            3
+          ],
+          "cost": 1309.0858436978529
+        },
+        {
+          "round": 3,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            18,
+            8,
+            29,
+            28,
+            14
+          ],
+          "cup_ids": [
+            20,
+            18,
+            22,
+            23,
+            19,
+            21
+          ],
+          "cost": 1196.3487187916844
+        },
+        {
+          "round": 4,
+          "group_id": 2,
+          "part_ids": [
+            23,
+            22,
+            13,
+            24,
+            5,
+            6
+          ],
+          "cup_ids": [
+            17,
+            15,
+            12,
+            13,
+            16,
+            14
+          ],
+          "cost": 1664.9670514820923
+        }
+      ],
+      "cost_detail": {
+        "entry": 1588.5257865110984,
+        "internal": 4083.6243992455734,
+        "connection": 0.0,
+        "exit": 1746.8201153373266,
+        "suction": 0.0,
+        "total": 7418.970301093998
+      },
+      "balance": {
+        "makespan": 1801.5390881366961,
+        "balance_ratio": 1.21414361766015,
+        "round_costs": [
+          1447.029598985673,
+          1801.5390881366961,
+          1309.0858436978529,
+          1196.3487187916844,
+          1664.9670514820923
+        ]
+      },
+      "exact_cost": 7418.970301093998,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7418.970301093998,
+        "recomputed_total": 7418.970301093999,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2480.880207352407,
+        "valid": true,
+        "per_round": [
+          548.1902151245308,
+          537.7231473683348,
+          440.352948473727,
+          444.33060157373177,
+          510.28329481208254
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.9904589020892374,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "abc",
+      "algorithm_spec": {
+        "name": "abc"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 7251.185574645242,
+      "makespan": 1920.1742157561407,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.989009399999759,
+      "best_sequence": [
+        1,
+        0,
+        5,
+        7,
+        28,
+        29,
+        15,
+        3,
+        22,
+        16,
+        25,
+        9,
+        23,
+        27,
+        21,
+        20,
+        10,
+        6,
+        12,
+        8,
+        13,
+        26,
+        17,
+        4,
+        18,
+        2,
+        19,
+        11,
+        24,
+        14
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/abc@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.989010100000087
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            1,
+            0,
+            5,
+            7,
+            28,
+            29
+          ],
+          "cup_ids": [
+            5,
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "cost": 1282.918845423264
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            15,
+            3,
+            22,
+            16,
+            25,
+            9
+          ],
+          "cup_ids": [
+            27,
+            24,
+            26,
+            29,
+            28,
+            25
+          ],
+          "cost": 1102.506020412451
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            23,
+            27,
+            21,
+            20,
+            10,
+            6
+          ],
+          "cup_ids": [
+            22,
+            23,
+            21,
+            19,
+            20,
+            18
+          ],
+          "cost": 1920.1742157561407
+        },
+        {
+          "round": 3,
+          "group_id": 2,
+          "part_ids": [
+            12,
+            8,
+            13,
+            26,
+            17,
+            4
+          ],
+          "cup_ids": [
+            13,
+            16,
+            12,
+            14,
+            17,
+            15
+          ],
+          "cost": 1567.1283662979251
+        },
+        {
+          "round": 4,
+          "group_id": 1,
+          "part_ids": [
+            18,
+            2,
+            19,
+            11,
+            24,
+            14
+          ],
+          "cup_ids": [
+            10,
+            7,
+            8,
+            11,
+            6,
+            9
+          ],
+          "cost": 1378.4581267554609
+        }
+      ],
+      "cost_detail": {
+        "entry": 1810.5806841304016,
+        "internal": 3610.661697536533,
+        "connection": 0.0,
+        "exit": 1829.9431929783066,
+        "suction": 0.0,
+        "total": 7251.185574645242
+      },
+      "balance": {
+        "makespan": 1920.1742157561407,
+        "balance_ratio": 1.3240415625758437,
+        "round_costs": [
+          1282.918845423264,
+          1102.506020412451,
+          1920.1742157561407,
+          1567.1283662979251,
+          1378.4581267554609
+        ]
+      },
+      "exact_cost": 7251.185574645242,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7251.185574645242,
+        "recomputed_total": 7251.185574645242,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2293.9034172300517,
+        "valid": true,
+        "per_round": [
+          453.77261594908634,
+          440.13134460603135,
+          487.8314781239522,
+          467.2832361133288,
+          444.884742437653
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.161068386829136,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "ga",
+      "algorithm_spec": {
+        "name": "ga"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 7484.371648059054,
+      "makespan": 1769.7446272820353,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.01924149999968,
+      "best_sequence": [
+        25,
+        21,
+        20,
+        12,
+        8,
+        18,
+        28,
+        2,
+        19,
+        13,
+        5,
+        27,
+        26,
+        6,
+        29,
+        14,
+        17,
+        4,
+        0,
+        10,
+        7,
+        3,
+        22,
+        15,
+        23,
+        9,
+        1,
+        24,
+        11,
+        16
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/ga@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.019242399999712
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            25,
+            21,
+            20,
+            12,
+            8,
+            18
+          ],
+          "cup_ids": [
+            5,
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "cost": 1503.5581505285836
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            28,
+            2,
+            19,
+            13,
+            5,
+            27
+          ],
+          "cup_ids": [
+            10,
+            11,
+            7,
+            6,
+            8,
+            9
+          ],
+          "cost": 1378.314188649632
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            26,
+            6,
+            29,
+            14,
+            17,
+            4
+          ],
+          "cup_ids": [
+            17,
+            12,
+            16,
+            13,
+            14,
+            15
+          ],
+          "cost": 1240.8547333974172
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            0,
+            10,
+            7,
+            3,
+            22,
+            15
+          ],
+          "cup_ids": [
+            27,
+            25,
+            26,
+            24,
+            29,
+            28
+          ],
+          "cost": 1591.899948201386
+        },
+        {
+          "round": 4,
+          "group_id": 3,
+          "part_ids": [
+            23,
+            9,
+            1,
+            24,
+            11,
+            16
+          ],
+          "cup_ids": [
+            22,
+            23,
+            21,
+            20,
+            19,
+            18
+          ],
+          "cost": 1769.7446272820353
+        }
+      ],
+      "cost_detail": {
+        "entry": 1688.464748741506,
+        "internal": 3984.8194967556783,
+        "connection": 0.0,
+        "exit": 1811.08740256187,
+        "suction": 0.0,
+        "total": 7484.371648059054
+      },
+      "balance": {
+        "makespan": 1769.7446272820353,
+        "balance_ratio": 1.1822933911499363,
+        "round_costs": [
+          1503.5581505285836,
+          1378.314188649632,
+          1240.8547333974172,
+          1591.899948201386,
+          1769.7446272820353
+        ]
+      },
+      "exact_cost": 7484.371648059054,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7484.371648059054,
+        "recomputed_total": 7484.371648059054,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2303.5738173296245,
+        "valid": true,
+        "per_round": [
+          500.5078201547089,
+          436.5368509150064,
+          449.8777516241406,
+          454.35947336065726,
+          462.29192127511124
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.2490261834696375,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "ga",
+      "algorithm_spec": {
+        "name": "ga"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7524.454359285223,
+      "makespan": 1897.418217297851,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.090387599999758,
+      "best_sequence": [
+        4,
+        23,
+        18,
+        26,
+        0,
+        16,
+        22,
+        11,
+        20,
+        15,
+        14,
+        3,
+        13,
+        8,
+        19,
+        5,
+        6,
+        12,
+        28,
+        2,
+        21,
+        24,
+        10,
+        17,
+        25,
+        27,
+        29,
+        7,
+        1,
+        9
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/ga@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.090388199999779
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            23,
+            18,
+            26,
+            0,
+            16
+          ],
+          "cup_ids": [
+            18,
+            21,
+            20,
+            22,
+            19,
+            23
+          ],
+          "cost": 1390.5254801536673
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            22,
+            11,
+            20,
+            15,
+            14,
+            3
+          ],
+          "cup_ids": [
+            9,
+            7,
+            11,
+            6,
+            10,
+            8
+          ],
+          "cost": 1457.0978571919225
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            13,
+            8,
+            19,
+            5,
+            6,
+            12
+          ],
+          "cup_ids": [
+            12,
+            17,
+            15,
+            16,
+            14,
+            13
+          ],
+          "cost": 1657.6006250589191
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            28,
+            2,
+            21,
+            24,
+            10,
+            17
+          ],
+          "cup_ids": [
+            2,
+            1,
+            3,
+            0,
+            5,
+            4
+          ],
+          "cost": 1897.418217297851
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            25,
+            27,
+            29,
+            7,
+            1,
+            9
+          ],
+          "cup_ids": [
+            27,
+            25,
+            29,
+            24,
+            26,
+            28
+          ],
+          "cost": 1121.8121795828633
+        }
+      ],
+      "cost_detail": {
+        "entry": 1599.7458497166267,
+        "internal": 4178.965157124454,
+        "connection": 0.0,
+        "exit": 1745.7433524441426,
+        "suction": 0.0,
+        "total": 7524.454359285223
+      },
+      "balance": {
+        "makespan": 1897.418217297851,
+        "balance_ratio": 1.260834425127734,
+        "round_costs": [
+          1390.5254801536673,
+          1457.0978571919225,
+          1657.6006250589191,
+          1897.418217297851,
+          1121.8121795828633
+        ]
+      },
+      "exact_cost": 7524.454359285223,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7524.454359285223,
+        "recomputed_total": 7524.454359285222,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2626.3649176750623,
+        "valid": true,
+        "per_round": [
+          425.5882563664751,
+          613.76838400622,
+          669.2718199630432,
+          482.17894156619036,
+          435.5575157731335
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.8649691094511336,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "ga",
+      "algorithm_spec": {
+        "name": "ga"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 7307.941290838096,
+      "makespan": 1707.643387464553,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.09278089999998,
+      "best_sequence": [
+        4,
+        17,
+        27,
+        18,
+        12,
+        13,
+        0,
+        1,
+        20,
+        11,
+        24,
+        6,
+        15,
+        5,
+        19,
+        7,
+        8,
+        2,
+        9,
+        29,
+        28,
+        10,
+        21,
+        25,
+        23,
+        14,
+        3,
+        26,
+        16,
+        22
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/ga@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.092781599999853
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 2,
+          "part_ids": [
+            4,
+            17,
+            27,
+            18,
+            12,
+            13
+          ],
+          "cup_ids": [
+            15,
+            16,
+            13,
+            17,
+            12,
+            14
+          ],
+          "cost": 1343.4987706629709
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            0,
+            1,
+            20,
+            11,
+            24,
+            6
+          ],
+          "cup_ids": [
+            25,
+            28,
+            29,
+            26,
+            27,
+            24
+          ],
+          "cost": 1707.643387464553
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            15,
+            5,
+            19,
+            7,
+            8,
+            2
+          ],
+          "cup_ids": [
+            9,
+            6,
+            11,
+            8,
+            10,
+            7
+          ],
+          "cost": 1561.6424650968233
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            9,
+            29,
+            28,
+            10,
+            21,
+            25
+          ],
+          "cup_ids": [
+            5,
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          "cost": 1359.6372544930286
+        },
+        {
+          "round": 4,
+          "group_id": 3,
+          "part_ids": [
+            23,
+            14,
+            3,
+            26,
+            16,
+            22
+          ],
+          "cup_ids": [
+            18,
+            21,
+            20,
+            22,
+            23,
+            19
+          ],
+          "cost": 1335.5194131207204
+        }
+      ],
+      "cost_detail": {
+        "entry": 1389.876162606901,
+        "internal": 3465.526682070179,
+        "connection": 0.0,
+        "exit": 2452.5384461610156,
+        "suction": 0.0,
+        "total": 7307.941290838096
+      },
+      "balance": {
+        "makespan": 1707.643387464553,
+        "balance_ratio": 1.1683477736783483,
+        "round_costs": [
+          1343.4987706629709,
+          1707.643387464553,
+          1561.6424650968233,
+          1359.6372544930286,
+          1335.5194131207204
+        ]
+      },
+      "exact_cost": 7307.941290838096,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7307.941290838096,
+        "recomputed_total": 7307.941290838096,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2311.9421996036685,
+        "valid": true,
+        "per_round": [
+          427.572855963458,
+          505.97442844696104,
+          488.64171513772806,
+          473.2860819819618,
+          416.46711807355985
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.160953285117111,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "aco",
+      "algorithm_spec": {
+        "name": "aco"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 7071.230693006415,
+      "makespan": 1933.4662840895362,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.122162600000138,
+      "best_sequence": [
+        4,
+        3,
+        26,
+        17,
+        14,
+        23,
+        28,
+        6,
+        2,
+        8,
+        24,
+        11,
+        7,
+        16,
+        19,
+        0,
+        5,
+        29,
+        15,
+        22,
+        27,
+        1,
+        9,
+        25,
+        21,
+        10,
+        12,
+        18,
+        13,
+        20
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/aco@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.122163300000011
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            3,
+            26,
+            17,
+            14,
+            23
+          ],
+          "cup_ids": [
+            21,
+            18,
+            19,
+            20,
+            23,
+            22
+          ],
+          "cost": 1101.0083790825552
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            28,
+            6,
+            2,
+            8,
+            24,
+            11
+          ],
+          "cup_ids": [
+            14,
+            12,
+            17,
+            15,
+            16,
+            13
+          ],
+          "cost": 1933.4662840895362
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            7,
+            16,
+            19,
+            0,
+            5,
+            29
+          ],
+          "cup_ids": [
+            4,
+            1,
+            5,
+            3,
+            0,
+            2
+          ],
+          "cost": 1254.863316550162
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            15,
+            22,
+            27,
+            1,
+            9,
+            25
+          ],
+          "cup_ids": [
+            27,
+            25,
+            24,
+            26,
+            28,
+            29
+          ],
+          "cost": 1283.4423703495256
+        },
+        {
+          "round": 4,
+          "group_id": 1,
+          "part_ids": [
+            21,
+            10,
+            12,
+            18,
+            13,
+            20
+          ],
+          "cup_ids": [
+            6,
+            11,
+            10,
+            8,
+            9,
+            7
+          ],
+          "cost": 1498.450342934636
+        }
+      ],
+      "cost_detail": {
+        "entry": 1722.3258380712307,
+        "internal": 3178.259566758885,
+        "connection": 0.0,
+        "exit": 2170.6452881763,
+        "suction": 0.0,
+        "total": 7071.230693006415
+      },
+      "balance": {
+        "makespan": 1933.4662840895362,
+        "balance_ratio": 1.3671356288812442,
+        "round_costs": [
+          1101.0083790825552,
+          1933.4662840895362,
+          1254.863316550162,
+          1283.4423703495256,
+          1498.450342934636
+        ]
+      },
+      "exact_cost": 7071.230693006415,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7071.230693006415,
+        "recomputed_total": 7071.230693006415,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2770.506283562671,
+        "valid": true,
+        "per_round": [
+          422.4382567165404,
+          558.8526212863965,
+          643.9287664751303,
+          430.689979900497,
+          714.5966591841066
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.552324365752141,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "aco",
+      "algorithm_spec": {
+        "name": "aco"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7131.870421905403,
+      "makespan": 1739.6162835936,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.1377253000000564,
+      "best_sequence": [
+        4,
+        3,
+        23,
+        26,
+        14,
+        17,
+        15,
+        22,
+        0,
+        19,
+        6,
+        2,
+        24,
+        8,
+        11,
+        7,
+        16,
+        5,
+        28,
+        29,
+        20,
+        10,
+        12,
+        21,
+        18,
+        13,
+        25,
+        1,
+        9,
+        27
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/aco@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.137726500000099
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 2,
+          "part_ids": [
+            4,
+            3,
+            23,
+            26,
+            14,
+            17
+          ],
+          "cup_ids": [
+            14,
+            13,
+            17,
+            15,
+            16,
+            12
+          ],
+          "cost": 1195.3448751857354
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            15,
+            22,
+            0,
+            19,
+            6,
+            2
+          ],
+          "cup_ids": [
+            2,
+            1,
+            4,
+            5,
+            0,
+            3
+          ],
+          "cost": 1469.8384399500637
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            24,
+            8,
+            11,
+            7,
+            16,
+            5
+          ],
+          "cup_ids": [
+            7,
+            10,
+            8,
+            11,
+            9,
+            6
+          ],
+          "cost": 1739.6162835936
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            28,
+            29,
+            20,
+            10,
+            12,
+            21
+          ],
+          "cup_ids": [
+            26,
+            27,
+            25,
+            28,
+            24,
+            29
+          ],
+          "cost": 1707.9012021572444
+        },
+        {
+          "round": 4,
+          "group_id": 3,
+          "part_ids": [
+            18,
+            13,
+            25,
+            1,
+            9,
+            27
+          ],
+          "cup_ids": [
+            22,
+            19,
+            21,
+            23,
+            20,
+            18
+          ],
+          "cost": 1019.1696210187603
+        }
+      ],
+      "cost_detail": {
+        "entry": 1733.6060688156083,
+        "internal": 3237.402306732434,
+        "connection": 0.0,
+        "exit": 2160.8620463573607,
+        "suction": 0.0,
+        "total": 7131.870421905403
+      },
+      "balance": {
+        "makespan": 1739.6162835936,
+        "balance_ratio": 1.2196073264668423,
+        "round_costs": [
+          1195.3448751857354,
+          1469.8384399500637,
+          1739.6162835936,
+          1707.9012021572444,
+          1019.1696210187603
+        ]
+      },
+      "exact_cost": 7131.870421905403,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7131.870421905403,
+        "recomputed_total": 7131.870421905403,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2552.8613792046945,
+        "valid": true,
+        "per_round": [
+          422.4382567165404,
+          494.90386713908106,
+          642.949808280931,
+          566.209971751472,
+          426.3594753166697
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.7936771185465739,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "aco",
+      "algorithm_spec": {
+        "name": "aco"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 6954.709234372867,
+      "makespan": 1761.0889506872045,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.150909500000125,
+      "best_sequence": [
+        4,
+        3,
+        26,
+        23,
+        14,
+        17,
+        15,
+        22,
+        5,
+        0,
+        19,
+        16,
+        7,
+        8,
+        11,
+        24,
+        2,
+        6,
+        29,
+        28,
+        9,
+        1,
+        27,
+        25,
+        13,
+        18,
+        21,
+        10,
+        12,
+        20
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/aco@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.150910199999998
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 2,
+          "part_ids": [
+            4,
+            3,
+            26,
+            23,
+            14,
+            17
+          ],
+          "cup_ids": [
+            14,
+            12,
+            13,
+            17,
+            16,
+            15
+          ],
+          "cost": 955.3643440446854
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            15,
+            22,
+            5,
+            0,
+            19,
+            16
+          ],
+          "cup_ids": [
+            28,
+            24,
+            25,
+            26,
+            27,
+            29
+          ],
+          "cost": 1255.07332456875
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            7,
+            8,
+            11,
+            24,
+            2,
+            6
+          ],
+          "cup_ids": [
+            5,
+            4,
+            3,
+            1,
+            2,
+            0
+          ],
+          "cost": 1716.263092704748
+        },
+        {
+          "round": 3,
+          "group_id": 3,
+          "part_ids": [
+            29,
+            28,
+            9,
+            1,
+            27,
+            25
+          ],
+          "cup_ids": [
+            22,
+            18,
+            20,
+            19,
+            23,
+            21
+          ],
+          "cost": 1266.9195223674797
+        },
+        {
+          "round": 4,
+          "group_id": 1,
+          "part_ids": [
+            13,
+            18,
+            21,
+            10,
+            12,
+            20
+          ],
+          "cup_ids": [
+            9,
+            8,
+            10,
+            11,
+            6,
+            7
+          ],
+          "cost": 1761.0889506872045
+        }
+      ],
+      "cost_detail": {
+        "entry": 1816.5486111039186,
+        "internal": 2927.9407317711634,
+        "connection": 0.0,
+        "exit": 2210.2198914977857,
+        "suction": 0.0,
+        "total": 6954.709234372867
+      },
+      "balance": {
+        "makespan": 1761.0889506872045,
+        "balance_ratio": 1.266112565844752,
+        "round_costs": [
+          955.3643440446854,
+          1255.07332456875,
+          1716.263092704748,
+          1266.9195223674797,
+          1761.0889506872045
+        ]
+      },
+      "exact_cost": 6954.709234372867,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6954.709234372867,
+        "recomputed_total": 6954.709234372867,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2825.328843824777,
+        "valid": true,
+        "per_round": [
+          422.4382567165404,
+          484.44949660725274,
+          778.4481692742006,
+          425.3962620426766,
+          714.5966591841066
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.4615574394370179,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "tong",
+      "algorithm_spec": {
+        "name": "tong"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 6829.8541402741575,
+      "makespan": 1883.191570062475,
+      "evaluations": 500,
+      "cache_hits": 15,
+      "elapsed_sec": 4.997875000000022,
+      "best_sequence": [
+        0,
+        19,
+        26,
+        4,
+        15,
+        22,
+        3,
+        6,
+        28,
+        23,
+        14,
+        17,
+        27,
+        9,
+        25,
+        18,
+        13,
+        1,
+        29,
+        21,
+        10,
+        16,
+        5,
+        7,
+        12,
+        8,
+        20,
+        24,
+        11,
+        2
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/tong@0",
+        "evaluations": 500,
+        "attempts": 515,
+        "cache_hits": 15,
+        "elapsed_sec": 4.997875600000043
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 4,
+          "part_ids": [
+            0,
+            19,
+            26,
+            4,
+            15,
+            22
+          ],
+          "cup_ids": [
+            28,
+            29,
+            25,
+            24,
+            26,
+            27
+          ],
+          "cost": 1059.5370379414098
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            6,
+            28,
+            23,
+            14,
+            17
+          ],
+          "cup_ids": [
+            14,
+            12,
+            17,
+            15,
+            16,
+            13
+          ],
+          "cost": 1123.3565270937372
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            27,
+            9,
+            25,
+            18,
+            13,
+            1
+          ],
+          "cup_ids": [
+            18,
+            22,
+            21,
+            23,
+            20,
+            19
+          ],
+          "cost": 1091.5078819534856
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            29,
+            21,
+            10,
+            16,
+            5,
+            7
+          ],
+          "cup_ids": [
+            5,
+            1,
+            3,
+            2,
+            0,
+            4
+          ],
+          "cost": 1672.26112322305
+        },
+        {
+          "round": 4,
+          "group_id": 1,
+          "part_ids": [
+            12,
+            8,
+            20,
+            24,
+            11,
+            2
+          ],
+          "cup_ids": [
+            8,
+            10,
+            11,
+            6,
+            9,
+            7
+          ],
+          "cost": 1883.191570062475
+        }
+      ],
+      "cost_detail": {
+        "entry": 1942.0292037048894,
+        "internal": 2946.4038053337053,
+        "connection": 0.0,
+        "exit": 1941.4211312355628,
+        "suction": 0.0,
+        "total": 6829.8541402741575
+      },
+      "balance": {
+        "makespan": 1883.191570062475,
+        "balance_ratio": 1.3786469896609546,
+        "round_costs": [
+          1059.5370379414098,
+          1123.3565270937372,
+          1091.5078819534856,
+          1672.26112322305,
+          1883.191570062475
+        ]
+      },
+      "exact_cost": 6829.8541402741575,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6829.8541402741575,
+        "recomputed_total": 6829.8541402741575,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2839.2876993946134,
+        "valid": true,
+        "per_round": [
+          436.1337817004022,
+          431.96800399440895,
+          426.35947531666966,
+          649.1881564254714,
+          895.6382819576612
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.4054815374047527,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "tong",
+      "algorithm_spec": {
+        "name": "tong"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7127.079124658901,
+      "makespan": 1723.3889932330017,
+      "evaluations": 500,
+      "cache_hits": 14,
+      "elapsed_sec": 4.955335300000115,
+      "best_sequence": [
+        27,
+        4,
+        3,
+        13,
+        18,
+        5,
+        29,
+        19,
+        21,
+        10,
+        12,
+        2,
+        6,
+        24,
+        11,
+        8,
+        26,
+        14,
+        25,
+        1,
+        9,
+        15,
+        22,
+        23,
+        0,
+        16,
+        7,
+        28,
+        17,
+        20
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/tong@1",
+        "evaluations": 500,
+        "attempts": 514,
+        "cache_hits": 14,
+        "elapsed_sec": 4.95533609999984
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 2,
+          "part_ids": [
+            27,
+            4,
+            3,
+            13,
+            18,
+            5
+          ],
+          "cup_ids": [
+            13,
+            14,
+            15,
+            12,
+            16,
+            17
+          ],
+          "cost": 1059.3902380077798
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            29,
+            19,
+            21,
+            10,
+            12,
+            2
+          ],
+          "cup_ids": [
+            10,
+            7,
+            8,
+            11,
+            6,
+            9
+          ],
+          "cost": 1723.3889932330017
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            6,
+            24,
+            11,
+            8,
+            26,
+            14
+          ],
+          "cup_ids": [
+            22,
+            21,
+            19,
+            20,
+            18,
+            23
+          ],
+          "cost": 1656.12936571683
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            25,
+            1,
+            9,
+            15,
+            22,
+            23
+          ],
+          "cup_ids": [
+            5,
+            0,
+            4,
+            3,
+            1,
+            2
+          ],
+          "cost": 1174.2118528346107
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            0,
+            16,
+            7,
+            28,
+            17,
+            20
+          ],
+          "cup_ids": [
+            27,
+            24,
+            26,
+            28,
+            29,
+            25
+          ],
+          "cost": 1513.9586748666784
+        }
+      ],
+      "cost_detail": {
+        "entry": 2039.4428805015548,
+        "internal": 2878.7488800309097,
+        "connection": 0.0,
+        "exit": 2208.887364126436,
+        "suction": 0.0,
+        "total": 7127.079124658901
+      },
+      "balance": {
+        "makespan": 1723.3889932330017,
+        "balance_ratio": 1.2090429775574314,
+        "round_costs": [
+          1059.3902380077798,
+          1723.3889932330017,
+          1656.12936571683,
+          1174.2118528346107,
+          1513.9586748666784
+        ]
+      },
+      "exact_cost": 7127.079124658901,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7127.079124658901,
+        "recomputed_total": 7127.0791246589015,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2471.01699612381,
+        "valid": true,
+        "per_round": [
+          433.6844088145376,
+          660.554265729945,
+          457.6369013843025,
+          454.366526071758,
+          464.7748941232668
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.8842695682947055,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "tong",
+      "algorithm_spec": {
+        "name": "tong"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 6998.964621967012,
+      "makespan": 1580.7836038147293,
+      "evaluations": 500,
+      "cache_hits": 13,
+      "elapsed_sec": 5.016380300000037,
+      "best_sequence": [
+        10,
+        21,
+        20,
+        11,
+        12,
+        2,
+        1,
+        27,
+        5,
+        28,
+        18,
+        13,
+        9,
+        25,
+        7,
+        29,
+        4,
+        3,
+        22,
+        15,
+        26,
+        14,
+        17,
+        23,
+        6,
+        0,
+        8,
+        19,
+        16,
+        24
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/tong@2",
+        "evaluations": 500,
+        "attempts": 513,
+        "cache_hits": 13,
+        "elapsed_sec": 5.016381100000217
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 1,
+          "part_ids": [
+            10,
+            21,
+            20,
+            11,
+            12,
+            2
+          ],
+          "cup_ids": [
+            11,
+            10,
+            9,
+            6,
+            8,
+            7
+          ],
+          "cost": 1335.023262652508
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            1,
+            27,
+            5,
+            28,
+            18,
+            13
+          ],
+          "cup_ids": [
+            4,
+            1,
+            0,
+            5,
+            3,
+            2
+          ],
+          "cost": 1479.4131556954753
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            9,
+            25,
+            7,
+            29,
+            4,
+            3
+          ],
+          "cup_ids": [
+            19,
+            21,
+            22,
+            20,
+            23,
+            18
+          ],
+          "cost": 1198.084919209654
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            22,
+            15,
+            26,
+            14,
+            17,
+            23
+          ],
+          "cup_ids": [
+            27,
+            26,
+            24,
+            25,
+            29,
+            28
+          ],
+          "cost": 1405.6596805946454
+        },
+        {
+          "round": 4,
+          "group_id": 2,
+          "part_ids": [
+            6,
+            0,
+            8,
+            19,
+            16,
+            24
+          ],
+          "cup_ids": [
+            12,
+            15,
+            14,
+            17,
+            16,
+            13
+          ],
+          "cost": 1580.7836038147293
+        }
+      ],
+      "cost_detail": {
+        "entry": 1890.5860136863382,
+        "internal": 2743.4019513762296,
+        "connection": 0.0,
+        "exit": 2364.9766569044436,
+        "suction": 0.0,
+        "total": 6998.964621967012
+      },
+      "balance": {
+        "makespan": 1580.7836038147293,
+        "balance_ratio": 1.1292981813719045,
+        "round_costs": [
+          1335.023262652508,
+          1479.4131556954753,
+          1198.084919209654,
+          1405.6596805946454,
+          1580.7836038147293
+        ]
+      },
+      "exact_cost": 6998.964621967012,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6998.964621967012,
+        "recomputed_total": 6998.964621967012,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2811.454860537818,
+        "valid": true,
+        "per_round": [
+          861.2264442809708,
+          434.113148312685,
+          438.25699120417744,
+          433.7336625434652,
+          644.1246141965198
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.4894458453542956,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "dutta",
+      "algorithm_spec": {
+        "name": "dutta"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 6864.631622306456,
+      "makespan": 1554.054489398266,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.043038100000103,
+      "best_sequence": [
+        28,
+        4,
+        0,
+        7,
+        16,
+        5,
+        14,
+        23,
+        27,
+        1,
+        25,
+        9,
+        3,
+        15,
+        22,
+        6,
+        26,
+        17,
+        29,
+        19,
+        2,
+        24,
+        11,
+        10,
+        13,
+        21,
+        20,
+        8,
+        12,
+        18
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/dutta@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.043038799999977
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            28,
+            4,
+            0,
+            7,
+            16,
+            5
+          ],
+          "cup_ids": [
+            20,
+            22,
+            23,
+            18,
+            21,
+            19
+          ],
+          "cost": 1424.608267147561
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            14,
+            23,
+            27,
+            1,
+            25,
+            9
+          ],
+          "cup_ids": [
+            27,
+            28,
+            25,
+            26,
+            29,
+            24
+          ],
+          "cost": 1081.9143320711948
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            15,
+            22,
+            6,
+            26,
+            17
+          ],
+          "cup_ids": [
+            14,
+            15,
+            13,
+            12,
+            17,
+            16
+          ],
+          "cost": 1271.7358344756108
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            29,
+            19,
+            2,
+            24,
+            11,
+            10
+          ],
+          "cup_ids": [
+            10,
+            8,
+            9,
+            6,
+            7,
+            11
+          ],
+          "cost": 1554.054489398266
+        },
+        {
+          "round": 4,
+          "group_id": 0,
+          "part_ids": [
+            13,
+            21,
+            20,
+            8,
+            12,
+            18
+          ],
+          "cup_ids": [
+            1,
+            3,
+            0,
+            5,
+            2,
+            4
+          ],
+          "cost": 1532.3186992138235
+        }
+      ],
+      "cost_detail": {
+        "entry": 1918.93902277999,
+        "internal": 3053.1789263291994,
+        "connection": 0.0,
+        "exit": 1892.513673197267,
+        "suction": 0.0,
+        "total": 6864.631622306456
+      },
+      "balance": {
+        "makespan": 1554.054489398266,
+        "balance_ratio": 1.1319285395798977,
+        "round_costs": [
+          1424.608267147561,
+          1081.9143320711948,
+          1271.7358344756108,
+          1554.054489398266,
+          1532.3186992138235
+        ]
+      },
+      "exact_cost": 6864.631622306456,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6864.631622306456,
+        "recomputed_total": 6864.631622306457,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2666.680701589125,
+        "valid": true,
+        "per_round": [
+          426.5780855844812,
+          428.6638477371372,
+          443.0045675659608,
+          655.5524476734648,
+          712.8817530280808
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.5742233099807161,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "dutta",
+      "algorithm_spec": {
+        "name": "dutta"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7019.574693678175,
+      "makespan": 1639.4197943961863,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.139364099999966,
+      "best_sequence": [
+        1,
+        25,
+        11,
+        24,
+        2,
+        23,
+        26,
+        5,
+        19,
+        16,
+        12,
+        27,
+        3,
+        15,
+        22,
+        6,
+        8,
+        13,
+        9,
+        0,
+        21,
+        20,
+        10,
+        17,
+        4,
+        14,
+        28,
+        29,
+        7,
+        18
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/dutta@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.139364799999839
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            1,
+            25,
+            11,
+            24,
+            2,
+            23
+          ],
+          "cup_ids": [
+            0,
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "cost": 1522.5819421882186
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            26,
+            5,
+            19,
+            16,
+            12,
+            27
+          ],
+          "cup_ids": [
+            8,
+            7,
+            11,
+            10,
+            6,
+            9
+          ],
+          "cost": 1379.1120183781072
+        },
+        {
+          "round": 2,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            15,
+            22,
+            6,
+            8,
+            13
+          ],
+          "cup_ids": [
+            17,
+            15,
+            13,
+            14,
+            16,
+            12
+          ],
+          "cost": 1433.1174005446194
+        },
+        {
+          "round": 3,
+          "group_id": 4,
+          "part_ids": [
+            9,
+            0,
+            21,
+            20,
+            10,
+            17
+          ],
+          "cup_ids": [
+            28,
+            27,
+            25,
+            24,
+            26,
+            29
+          ],
+          "cost": 1639.4197943961863
+        },
+        {
+          "round": 4,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            14,
+            28,
+            29,
+            7,
+            18
+          ],
+          "cup_ids": [
+            19,
+            21,
+            18,
+            23,
+            22,
+            20
+          ],
+          "cost": 1045.3435381710435
+        }
+      ],
+      "cost_detail": {
+        "entry": 1330.7894922747785,
+        "internal": 3837.246793942534,
+        "connection": 0.0,
+        "exit": 1851.5384074608621,
+        "suction": 0.0,
+        "total": 7019.574693678175
+      },
+      "balance": {
+        "makespan": 1639.4197943961863,
+        "balance_ratio": 1.1677486642265142,
+        "round_costs": [
+          1522.5819421882186,
+          1379.1120183781072,
+          1433.1174005446194,
+          1639.4197943961863,
+          1045.3435381710435
+        ]
+      },
+      "exact_cost": 7019.574693678175,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7019.574693678175,
+        "recomputed_total": 7019.574693678174,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2411.225715508517,
+        "valid": true,
+        "per_round": [
+          534.1788626055958,
+          441.5614705484403,
+          503.51973787559706,
+          490.5241944392549,
+          441.4414500396291
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.9112059682051694,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "dutta",
+      "algorithm_spec": {
+        "name": "dutta"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 6831.812682109776,
+      "makespan": 1884.5379670029379,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 5.074057399999674,
+      "best_sequence": [
+        16,
+        24,
+        11,
+        2,
+        19,
+        0,
+        3,
+        4,
+        23,
+        28,
+        17,
+        14,
+        9,
+        25,
+        21,
+        13,
+        27,
+        1,
+        15,
+        22,
+        29,
+        12,
+        5,
+        26,
+        6,
+        7,
+        18,
+        8,
+        10,
+        20
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/dutta@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 5.074058199999854
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            24,
+            11,
+            2,
+            19,
+            0
+          ],
+          "cup_ids": [
+            26,
+            25,
+            27,
+            24,
+            29,
+            28
+          ],
+          "cost": 1489.7074752641956
+        },
+        {
+          "round": 1,
+          "group_id": 3,
+          "part_ids": [
+            3,
+            4,
+            23,
+            28,
+            17,
+            14
+          ],
+          "cup_ids": [
+            19,
+            18,
+            21,
+            22,
+            20,
+            23
+          ],
+          "cost": 816.4046978918643
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            9,
+            25,
+            21,
+            13,
+            27,
+            1
+          ],
+          "cup_ids": [
+            2,
+            5,
+            0,
+            1,
+            3,
+            4
+          ],
+          "cost": 1262.575972227357
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            15,
+            22,
+            29,
+            12,
+            5,
+            26
+          ],
+          "cup_ids": [
+            8,
+            6,
+            11,
+            7,
+            9,
+            10
+          ],
+          "cost": 1378.5865697234208
+        },
+        {
+          "round": 4,
+          "group_id": 2,
+          "part_ids": [
+            6,
+            7,
+            18,
+            8,
+            10,
+            20
+          ],
+          "cup_ids": [
+            14,
+            15,
+            12,
+            17,
+            16,
+            13
+          ],
+          "cost": 1884.5379670029379
+        }
+      ],
+      "cost_detail": {
+        "entry": 1738.9770976316763,
+        "internal": 3187.3097994707023,
+        "connection": 0.0,
+        "exit": 1905.5257850073967,
+        "suction": 0.0,
+        "total": 6831.812682109776
+      },
+      "balance": {
+        "makespan": 1884.5379670029379,
+        "balance_ratio": 1.3792371473664011,
+        "round_costs": [
+          1489.7074752641956,
+          816.4046978918643,
+          1262.575972227357,
+          1378.5865697234208,
+          1884.5379670029379
+        ]
+      },
+      "exact_cost": 6831.812682109776,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6831.812682109776,
+        "recomputed_total": 6831.812682109776,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2687.843309335157,
+        "valid": true,
+        "per_round": [
+          643.773248458064,
+          425.01332149438804,
+          433.4003525200211,
+          468.31246350159563,
+          717.3439233610882
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.5417451450321475,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "hga",
+      "algorithm_spec": {
+        "name": "hga"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 6929.809939618149,
+      "makespan": 1601.1707999455416,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.914381499999763,
+      "best_sequence": [
+        9,
+        25,
+        24,
+        8,
+        6,
+        7,
+        16,
+        0,
+        29,
+        10,
+        19,
+        2,
+        11,
+        20,
+        12,
+        18,
+        13,
+        21,
+        4,
+        3,
+        17,
+        14,
+        27,
+        5,
+        1,
+        28,
+        23,
+        26,
+        15,
+        22
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/hga@0",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.914382200000091
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            9,
+            25,
+            24,
+            8,
+            6,
+            7
+          ],
+          "cup_ids": [
+            23,
+            22,
+            19,
+            21,
+            18,
+            20
+          ],
+          "cost": 1601.1707999455416
+        },
+        {
+          "round": 1,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            0,
+            29,
+            10,
+            19,
+            2
+          ],
+          "cup_ids": [
+            28,
+            27,
+            26,
+            29,
+            24,
+            25
+          ],
+          "cost": 1424.065565276369
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            11,
+            20,
+            12,
+            18,
+            13,
+            21
+          ],
+          "cup_ids": [
+            7,
+            11,
+            10,
+            6,
+            8,
+            9
+          ],
+          "cost": 1420.7312780869138
+        },
+        {
+          "round": 3,
+          "group_id": 2,
+          "part_ids": [
+            4,
+            3,
+            17,
+            14,
+            27,
+            5
+          ],
+          "cup_ids": [
+            14,
+            15,
+            17,
+            16,
+            12,
+            13
+          ],
+          "cost": 1462.568234642906
+        },
+        {
+          "round": 4,
+          "group_id": 0,
+          "part_ids": [
+            1,
+            28,
+            23,
+            26,
+            15,
+            22
+          ],
+          "cup_ids": [
+            5,
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "cost": 1021.2740616664182
+        }
+      ],
+      "cost_detail": {
+        "entry": 1738.3149965644102,
+        "internal": 3072.7329359082373,
+        "connection": 0.0,
+        "exit": 2118.762007145501,
+        "suction": 0.0,
+        "total": 6929.809939618149
+      },
+      "balance": {
+        "makespan": 1601.1707999455416,
+        "balance_ratio": 1.155277571749515,
+        "round_costs": [
+          1601.1707999455416,
+          1424.065565276369,
+          1420.7312780869138,
+          1462.568234642906,
+          1021.2740616664182
+        ]
+      },
+      "exact_cost": 6929.809939618149,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6929.809939618149,
+        "recomputed_total": 6929.809939618148,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": -9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2703.170583849193,
+        "valid": true,
+        "per_round": [
+          465.0814313610977,
+          652.7241185601313,
+          717.3504644190507,
+          427.26550824341456,
+          440.74906126549877
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.563585879863494,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "hga",
+      "algorithm_spec": {
+        "name": "hga"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7232.7528754075665,
+      "makespan": 1801.6703885914271,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.92695219999996,
+      "best_sequence": [
+        19,
+        2,
+        24,
+        28,
+        5,
+        23,
+        4,
+        3,
+        14,
+        17,
+        27,
+        1,
+        9,
+        25,
+        21,
+        13,
+        18,
+        10,
+        12,
+        20,
+        11,
+        8,
+        6,
+        7,
+        16,
+        0,
+        29,
+        26,
+        15,
+        22
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/hga@1",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.926952699999674
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 1,
+          "part_ids": [
+            19,
+            2,
+            24,
+            28,
+            5,
+            23
+          ],
+          "cup_ids": [
+            6,
+            7,
+            9,
+            8,
+            11,
+            10
+          ],
+          "cost": 1391.1305821563092
+        },
+        {
+          "round": 1,
+          "group_id": 3,
+          "part_ids": [
+            4,
+            3,
+            14,
+            17,
+            27,
+            1
+          ],
+          "cup_ids": [
+            20,
+            18,
+            23,
+            22,
+            21,
+            19
+          ],
+          "cost": 1235.2401346830466
+        },
+        {
+          "round": 2,
+          "group_id": 0,
+          "part_ids": [
+            9,
+            25,
+            21,
+            13,
+            18,
+            10
+          ],
+          "cup_ids": [
+            5,
+            4,
+            0,
+            2,
+            3,
+            1
+          ],
+          "cost": 1414.7214670386068
+        },
+        {
+          "round": 3,
+          "group_id": 2,
+          "part_ids": [
+            12,
+            20,
+            11,
+            8,
+            6,
+            7
+          ],
+          "cup_ids": [
+            12,
+            17,
+            13,
+            14,
+            15,
+            16
+          ],
+          "cost": 1801.6703885914271
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            16,
+            0,
+            29,
+            26,
+            15,
+            22
+          ],
+          "cup_ids": [
+            28,
+            29,
+            24,
+            25,
+            26,
+            27
+          ],
+          "cost": 1389.9903029381771
+        }
+      ],
+      "cost_detail": {
+        "entry": 1857.9884511916985,
+        "internal": 3306.5337379264643,
+        "connection": 0.0,
+        "exit": 2068.2306862894047,
+        "suction": 0.0,
+        "total": 7232.7528754075665
+      },
+      "balance": {
+        "makespan": 1801.6703885914271,
+        "balance_ratio": 1.2454942257998154,
+        "round_costs": [
+          1391.1305821563092,
+          1235.2401346830466,
+          1414.7214670386068,
+          1801.6703885914271,
+          1389.9903029381771
+        ]
+      },
+      "exact_cost": 7232.7528754075665,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7232.7528754075665,
+        "recomputed_total": 7232.7528754075665,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2621.7739636851084,
+        "valid": true,
+        "per_round": [
+          494.5887450342768,
+          422.004527508062,
+          460.0462100873734,
+          782.4230182309086,
+          462.7114628244875
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.7587248083131342,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "hga",
+      "algorithm_spec": {
+        "name": "hga"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 6884.399971480585,
+      "makespan": 1605.733596482145,
+      "evaluations": 500,
+      "cache_hits": 0,
+      "elapsed_sec": 4.9360350000001745,
+      "best_sequence": [
+        3,
+        14,
+        17,
+        6,
+        22,
+        15,
+        23,
+        4,
+        18,
+        13,
+        25,
+        9,
+        1,
+        27,
+        21,
+        10,
+        12,
+        11,
+        20,
+        8,
+        24,
+        2,
+        0,
+        26,
+        28,
+        29,
+        7,
+        19,
+        5,
+        16
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/hga@2",
+        "evaluations": 500,
+        "attempts": 500,
+        "cache_hits": 0,
+        "elapsed_sec": 4.936035899999752
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            14,
+            17,
+            6,
+            22,
+            15
+          ],
+          "cup_ids": [
+            17,
+            16,
+            15,
+            12,
+            13,
+            14
+          ],
+          "cost": 1360.1361532739775
+        },
+        {
+          "round": 1,
+          "group_id": 3,
+          "part_ids": [
+            23,
+            4,
+            18,
+            13,
+            25,
+            9
+          ],
+          "cup_ids": [
+            20,
+            18,
+            22,
+            19,
+            21,
+            23
+          ],
+          "cost": 1034.250458321428
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            1,
+            27,
+            21,
+            10,
+            12,
+            11
+          ],
+          "cup_ids": [
+            9,
+            10,
+            6,
+            11,
+            8,
+            7
+          ],
+          "cost": 1482.2509977482446
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            20,
+            8,
+            24,
+            2,
+            0,
+            26
+          ],
+          "cup_ids": [
+            3,
+            0,
+            1,
+            5,
+            4,
+            2
+          ],
+          "cost": 1605.733596482145
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            28,
+            29,
+            7,
+            19,
+            5,
+            16
+          ],
+          "cup_ids": [
+            27,
+            29,
+            24,
+            26,
+            25,
+            28
+          ],
+          "cost": 1402.0287656547898
+        }
+      ],
+      "cost_detail": {
+        "entry": 1807.0228619953432,
+        "internal": 3054.8643961587804,
+        "connection": 0.0,
+        "exit": 2022.5127133264614,
+        "suction": 0.0,
+        "total": 6884.399971480585
+      },
+      "balance": {
+        "makespan": 1605.733596482145,
+        "balance_ratio": 1.1662117273357737,
+        "round_costs": [
+          1360.1361532739775,
+          1034.250458321428,
+          1482.2509977482446,
+          1605.733596482145,
+          1402.0287656547898
+        ]
+      },
+      "exact_cost": 6884.399971480585,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 6884.399971480585,
+        "recomputed_total": 6884.399971480585,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2326.169694843291,
+        "valid": true,
+        "per_round": [
+          455.8977586883895,
+          427.3166956002816,
+          435.34630131665585,
+          459.66350999741894,
+          547.9454292405449
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 1.9595433156669906,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "vrdabc",
+      "algorithm_spec": {
+        "name": "vrdabc"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 7556.828665337207,
+      "makespan": 1598.375251810162,
+      "evaluations": 500,
+      "cache_hits": 21,
+      "elapsed_sec": 4.882635200000095,
+      "best_sequence": [
+        17,
+        9,
+        1,
+        7,
+        6,
+        26,
+        3,
+        13,
+        5,
+        18,
+        11,
+        25,
+        15,
+        28,
+        24,
+        2,
+        29,
+        22,
+        23,
+        27,
+        12,
+        8,
+        21,
+        20,
+        4,
+        19,
+        10,
+        16,
+        0,
+        14
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 0,
+        "label": "default/vrdabc@0",
+        "evaluations": 500,
+        "attempts": 521,
+        "cache_hits": 21,
+        "elapsed_sec": 4.882635800000116
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 3,
+          "part_ids": [
+            17,
+            9,
+            1,
+            7,
+            6,
+            26
+          ],
+          "cup_ids": [
+            23,
+            22,
+            21,
+            19,
+            18,
+            20
+          ],
+          "cost": 1499.1304020042962
+        },
+        {
+          "round": 1,
+          "group_id": 2,
+          "part_ids": [
+            3,
+            13,
+            5,
+            18,
+            11,
+            25
+          ],
+          "cup_ids": [
+            12,
+            14,
+            15,
+            17,
+            13,
+            16
+          ],
+          "cost": 1587.1502779811674
+        },
+        {
+          "round": 2,
+          "group_id": 1,
+          "part_ids": [
+            15,
+            28,
+            24,
+            2,
+            29,
+            22
+          ],
+          "cup_ids": [
+            6,
+            8,
+            9,
+            11,
+            10,
+            7
+          ],
+          "cost": 1369.8901231304337
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            23,
+            27,
+            12,
+            8,
+            21,
+            20
+          ],
+          "cup_ids": [
+            2,
+            3,
+            0,
+            4,
+            5,
+            1
+          ],
+          "cost": 1598.375251810162
+        },
+        {
+          "round": 4,
+          "group_id": 4,
+          "part_ids": [
+            4,
+            19,
+            10,
+            16,
+            0,
+            14
+          ],
+          "cup_ids": [
+            28,
+            25,
+            29,
+            26,
+            27,
+            24
+          ],
+          "cost": 1502.282610411148
+        }
+      ],
+      "cost_detail": {
+        "entry": 1671.067772959644,
+        "internal": 3716.4082280611256,
+        "connection": 0.0,
+        "exit": 2169.3526643164373,
+        "suction": 0.0,
+        "total": 7556.828665337207
+      },
+      "balance": {
+        "makespan": 1598.375251810162,
+        "balance_ratio": 1.0575701280232994,
+        "round_costs": [
+          1499.1304020042962,
+          1587.1502779811674,
+          1369.8901231304337,
+          1598.375251810162,
+          1502.282610411148
+        ]
+      },
+      "exact_cost": 7556.828665337207,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7556.828665337207,
+        "recomputed_total": 7556.828665337207,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2294.676035969125,
+        "valid": true,
+        "per_round": [
+          457.8768070021766,
+          461.0630276094387,
+          494.7392521756466,
+          451.64135946472993,
+          429.3555897171332
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.2932006727240184,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "vrdabc",
+      "algorithm_spec": {
+        "name": "vrdabc"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 7261.776802891696,
+      "makespan": 1853.6964999727747,
+      "evaluations": 500,
+      "cache_hits": 22,
+      "elapsed_sec": 4.939772299999731,
+      "best_sequence": [
+        17,
+        10,
+        20,
+        16,
+        9,
+        25,
+        12,
+        19,
+        11,
+        27,
+        22,
+        5,
+        14,
+        7,
+        28,
+        23,
+        29,
+        26,
+        2,
+        8,
+        24,
+        0,
+        15,
+        3,
+        1,
+        21,
+        13,
+        6,
+        18,
+        4
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 1,
+        "label": "default/vrdabc@1",
+        "evaluations": 500,
+        "attempts": 522,
+        "cache_hits": 22,
+        "elapsed_sec": 4.9397728999997526
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 4,
+          "part_ids": [
+            17,
+            10,
+            20,
+            16,
+            9,
+            25
+          ],
+          "cup_ids": [
+            27,
+            26,
+            25,
+            24,
+            28,
+            29
+          ],
+          "cost": 1386.0613705664348
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            12,
+            19,
+            11,
+            27,
+            22,
+            5
+          ],
+          "cup_ids": [
+            6,
+            8,
+            11,
+            10,
+            9,
+            7
+          ],
+          "cost": 1252.6803277847405
+        },
+        {
+          "round": 2,
+          "group_id": 3,
+          "part_ids": [
+            14,
+            7,
+            28,
+            23,
+            29,
+            26
+          ],
+          "cup_ids": [
+            18,
+            22,
+            20,
+            21,
+            23,
+            19
+          ],
+          "cost": 1194.6453961889315
+        },
+        {
+          "round": 3,
+          "group_id": 0,
+          "part_ids": [
+            2,
+            8,
+            24,
+            0,
+            15,
+            3
+          ],
+          "cup_ids": [
+            3,
+            2,
+            1,
+            5,
+            4,
+            0
+          ],
+          "cost": 1853.6964999727747
+        },
+        {
+          "round": 4,
+          "group_id": 2,
+          "part_ids": [
+            1,
+            21,
+            13,
+            6,
+            18,
+            4
+          ],
+          "cup_ids": [
+            17,
+            13,
+            15,
+            12,
+            16,
+            14
+          ],
+          "cost": 1574.6932083788151
+        }
+      ],
+      "cost_detail": {
+        "entry": 2110.6117173355183,
+        "internal": 3737.474904539349,
+        "connection": 0.0,
+        "exit": 1413.6901810168295,
+        "suction": 0.0,
+        "total": 7261.776802891696
+      },
+      "balance": {
+        "makespan": 1853.6964999727747,
+        "balance_ratio": 1.276338112756797,
+        "round_costs": [
+          1386.0613705664348,
+          1252.6803277847405,
+          1194.6453961889315,
+          1853.6964999727747,
+          1574.6932083788151
+        ]
+      },
+      "exact_cost": 7261.776802891696,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7261.776802891696,
+        "recomputed_total": 7261.776802891697,
+        "max_delta": 9.094947017729282e-13,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 9.094947017729282e-13
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2325.847130437343,
+        "valid": true,
+        "per_round": [
+          477.6445743496723,
+          438.60728938912564,
+          434.84622946085244,
+          469.6956000841195,
+          505.0534371535731
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.1222072628334008,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "vrdabc",
+      "algorithm_spec": {
+        "name": "vrdabc"
+      },
+      "seed": 2,
+      "feasible": true,
+      "best_cost": 7734.404600324946,
+      "makespan": 1957.0706217262025,
+      "evaluations": 500,
+      "cache_hits": 23,
+      "elapsed_sec": 4.9016208000002734,
+      "best_sequence": [
+        0,
+        2,
+        14,
+        23,
+        16,
+        29,
+        7,
+        26,
+        13,
+        25,
+        18,
+        4,
+        22,
+        20,
+        24,
+        1,
+        10,
+        9,
+        5,
+        28,
+        12,
+        21,
+        19,
+        11,
+        15,
+        8,
+        6,
+        27,
+        3,
+        17
+      ],
+      "budget": {
+        "max_evaluations": 500,
+        "time_limit_s": null,
+        "max_attempts": 50000,
+        "seed": 2,
+        "label": "default/vrdabc@2",
+        "evaluations": 500,
+        "attempts": 523,
+        "cache_hits": 23,
+        "elapsed_sec": 4.901621400000295
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            0,
+            2,
+            14,
+            23,
+            16,
+            29
+          ],
+          "cup_ids": [
+            0,
+            3,
+            1,
+            2,
+            5,
+            4
+          ],
+          "cost": 1463.7458448222237
+        },
+        {
+          "round": 1,
+          "group_id": 3,
+          "part_ids": [
+            7,
+            26,
+            13,
+            25,
+            18,
+            4
+          ],
+          "cup_ids": [
+            22,
+            18,
+            19,
+            23,
+            21,
+            20
+          ],
+          "cost": 1232.6514665891887
+        },
+        {
+          "round": 2,
+          "group_id": 4,
+          "part_ids": [
+            22,
+            20,
+            24,
+            1,
+            10,
+            9
+          ],
+          "cup_ids": [
+            25,
+            29,
+            24,
+            28,
+            27,
+            26
+          ],
+          "cost": 1957.0706217262025
+        },
+        {
+          "round": 3,
+          "group_id": 1,
+          "part_ids": [
+            5,
+            28,
+            12,
+            21,
+            19,
+            11
+          ],
+          "cup_ids": [
+            8,
+            10,
+            6,
+            11,
+            7,
+            9
+          ],
+          "cost": 1412.656309041774
+        },
+        {
+          "round": 4,
+          "group_id": 2,
+          "part_ids": [
+            15,
+            8,
+            6,
+            27,
+            3,
+            17
+          ],
+          "cup_ids": [
+            12,
+            16,
+            14,
+            13,
+            15,
+            17
+          ],
+          "cost": 1668.280358145557
+        }
+      ],
+      "cost_detail": {
+        "entry": 1965.050978075265,
+        "internal": 4021.205903862992,
+        "connection": 0.0,
+        "exit": 1748.1477183866898,
+        "suction": 0.0,
+        "total": 7734.404600324946
+      },
+      "balance": {
+        "makespan": 1957.0706217262025,
+        "balance_ratio": 1.26517212562424,
+        "round_costs": [
+          1463.7458448222237,
+          1232.6514665891887,
+          1957.0706217262025,
+          1412.656309041774,
+          1668.280358145557
+        ]
+      },
+      "exact_cost": 7734.404600324946,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 7734.404600324946,
+        "recomputed_total": 7734.404600324946,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "round2.entry": 0.0,
+          "round2.internal": 0.0,
+          "round2.connection": 0.0,
+          "round2.exit": 0.0,
+          "round2.suction": 0.0,
+          "round3.entry": 0.0,
+          "round3.internal": 0.0,
+          "round3.connection": 0.0,
+          "round3.exit": 0.0,
+          "round3.suction": 0.0,
+          "round4.entry": 0.0,
+          "round4.internal": 0.0,
+          "round4.connection": 0.0,
+          "round4.exit": 0.0,
+          "round4.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 2508.6309007874574,
+        "valid": true,
+        "per_round": [
+          441.6902011482738,
+          449.77850527360204,
+          532.9336615914539,
+          556.8027870133315,
+          527.4257457607963
+        ],
+        "conditional_on": "the partition of the reported solution",
+        "gap": 2.0831178065681653,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "random_restart": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 8221.238019926212,
+      "mean": 8421.350311042499,
+      "std": 141.50624062647748,
+      "worst": 8522.93204255392,
+      "best_exact": 8221.238019926212,
+      "mean_exact": 8421.350311042499,
+      "std_exact": 141.50624062647748,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.7919259333333075,
+      "mean_gap": 2.4919273671865976,
+      "verification_failures": 0
+    },
+    "nearest_neighbour": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 6940.726705623562,
+      "mean": 6940.726705623562,
+      "std": 0.0,
+      "worst": 6940.726705623562,
+      "best_exact": 6940.726705623562,
+      "mean_exact": 6940.726705623562,
+      "std_exact": 0.0,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.808363466666833,
+      "mean_gap": 1.5528515171433244,
+      "verification_failures": 0
+    },
+    "insertion_local_search": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 7527.029719512226,
+      "mean": 7527.029719512226,
+      "std": 0.0,
+      "worst": 7527.029719512226,
+      "best_exact": 7527.029719512226,
+      "mean_exact": 7527.029719512226,
+      "std_exact": 0.0,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.898648566666604,
+      "mean_gap": 1.6795319680060097,
+      "verification_failures": 0
+    },
+    "abc": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 7251.185574645242,
+      "mean": 7458.966916835511,
+      "std": 188.11940522799873,
+      "worst": 7706.744874767293,
+      "best_exact": 7251.185574645242,
+      "mean_exact": 7458.966916835511,
+      "std_exact": 188.11940522799873,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.981070433333268,
+      "mean_gap": 2.0818247181696874,
+      "verification_failures": 0
+    },
+    "ga": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 7307.941290838096,
+      "mean": 7438.922432727458,
+      "std": 94.05211527938786,
+      "worst": 7524.454359285223,
+      "best_exact": 7307.941290838096,
+      "mean_exact": 7438.922432727458,
+      "std_exact": 94.05211527938786,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 5.067469999999806,
+      "mean_gap": 2.091649526012627,
+      "verification_failures": 0
+    },
+    "aco": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 6954.709234372867,
+      "mean": 7052.603449761562,
+      "std": 73.51531466373432,
+      "worst": 7131.870421905403,
+      "best_exact": 6954.709234372867,
+      "mean_exact": 7052.603449761562,
+      "std_exact": 73.51531466373432,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 5.1369324666667735,
+      "mean_gap": 1.6025196412452443,
+      "verification_failures": 0
+    },
+    "tong": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 6829.8541402741575,
+      "mean": 6985.299295633357,
+      "std": 121.72572637828499,
+      "worst": 7127.079124658901,
+      "best_exact": 6829.8541402741575,
+      "mean_exact": 6985.299295633357,
+      "std_exact": 121.72572637828499,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.989863533333391,
+      "mean_gap": 1.5930656503512513,
+      "verification_failures": 0
+    },
+    "dutta": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 6831.812682109776,
+      "mean": 6905.339666031468,
+      "std": 81.88000107877836,
+      "worst": 7019.574693678175,
+      "best_exact": 6831.812682109776,
+      "mean_exact": 6905.339666031468,
+      "std_exact": 81.88000107877836,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 5.085486533333248,
+      "mean_gap": 1.6757248077393445,
+      "verification_failures": 0
+    },
+    "hga": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 6884.399971480585,
+      "mean": 7015.654262168767,
+      "std": 154.62723391912806,
+      "worst": 7232.7528754075665,
+      "best_exact": 6884.399971480585,
+      "mean_exact": 7015.654262168767,
+      "std_exact": 154.62723391912806,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.925789566666633,
+      "mean_gap": 1.7606180012812063,
+      "verification_failures": 0
+    },
+    "vrdabc": {
+      "n_runs": 3,
+      "n_feasible": 3,
+      "best": 7261.776802891696,
+      "mean": 7517.670022851283,
+      "std": 194.92615385944927,
+      "worst": 7734.404600324946,
+      "best_exact": 7261.776802891696,
+      "mean_exact": 7517.670022851283,
+      "std_exact": 194.92615385944927,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 500.0,
+      "mean_elapsed_sec": 4.908009433333366,
+      "mean_gap": 2.166175247375195,
+      "verification_failures": 0
+    }
+  }
+}

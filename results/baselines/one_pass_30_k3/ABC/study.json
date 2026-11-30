@@ -1,0 +1,444 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_30_k3.json",
+  "instance_name": "one_pass_30_k3",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "ABC",
+      "algorithm": "abc",
+      "params": {
+        "psize": 10,
+        "limit": 20
+      }
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "ABC",
+        "algorithm": "abc",
+        "params": {
+          "psize": 10,
+          "limit": 20
+        },
+        "runs": [
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 0,
+            "elapsed_sec": 65.56205530000443,
+            "evaluations": 2000,
+            "evals_per_sec": 30.505450002264723,
+            "cache_hits": 40,
+            "feasible": true,
+            "cost": 2679.1464401772287,
+            "exact_cost": 2679.1464401772287,
+            "gap": 3.764713922716238,
+            "verified": true,
+            "makespan": 1139.6219791047768,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 1,
+            "elapsed_sec": 68.44948149999982,
+            "evaluations": 2000,
+            "evals_per_sec": 29.21862892416512,
+            "cache_hits": 20,
+            "feasible": true,
+            "cost": 3028.7649507506353,
+            "exact_cost": 3028.7649507506353,
+            "gap": 3.272978713375716,
+            "verified": true,
+            "makespan": 1277.611176385351,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 2,
+            "elapsed_sec": 65.3747377000036,
+            "evaluations": 2000,
+            "evals_per_sec": 30.59285697141527,
+            "cache_hits": 20,
+            "feasible": true,
+            "cost": 3173.858351621918,
+            "exact_cost": 3173.858351621918,
+            "gap": 4.6445317247017615,
+            "verified": true,
+            "makespan": 1289.0302725014494,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 3,
+            "elapsed_sec": 66.76193570000032,
+            "evaluations": 2000,
+            "evals_per_sec": 29.957190111849773,
+            "cache_hits": 18,
+            "feasible": true,
+            "cost": 2388.9236789532188,
+            "exact_cost": 2388.9236789532188,
+            "gap": 3.2485687765025366,
+            "verified": true,
+            "makespan": 995.3350592636347,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 4,
+            "elapsed_sec": 67.36198329999752,
+            "evaluations": 2000,
+            "evals_per_sec": 29.690337220223647,
+            "cache_hits": 23,
+            "feasible": true,
+            "cost": 2848.1459015329656,
+            "exact_cost": 2848.1459015329656,
+            "gap": 4.065270127624529,
+            "verified": true,
+            "makespan": 1075.8104944336965,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 5,
+            "elapsed_sec": 67.90985350000119,
+            "evaluations": 2000,
+            "evals_per_sec": 29.45080716452974,
+            "cache_hits": 37,
+            "feasible": true,
+            "cost": 2884.2318860897344,
+            "exact_cost": 2884.2318860897344,
+            "gap": 4.129447057431017,
+            "verified": true,
+            "makespan": 1193.3506729396975,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 6,
+            "elapsed_sec": 65.54951060000167,
+            "evaluations": 2000,
+            "evals_per_sec": 30.511288058342103,
+            "cache_hits": 30,
+            "feasible": true,
+            "cost": 2695.7500264068312,
+            "exact_cost": 2695.7500264068312,
+            "gap": 3.661450621308842,
+            "verified": true,
+            "makespan": 1042.0580958083576,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 7,
+            "elapsed_sec": 65.57779670000309,
+            "evaluations": 2000,
+            "evals_per_sec": 30.498127424886565,
+            "cache_hits": 22,
+            "feasible": true,
+            "cost": 2990.1903676447328,
+            "exact_cost": 2990.1903676447328,
+            "gap": 4.170592454994079,
+            "verified": true,
+            "makespan": 1513.443315123521,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 8,
+            "elapsed_sec": 66.27089690000139,
+            "evaluations": 2000,
+            "evals_per_sec": 30.179159986590705,
+            "cache_hits": 26,
+            "feasible": true,
+            "cost": 2987.5166116754644,
+            "exact_cost": 2987.5166116754644,
+            "gap": 4.313133235469757,
+            "verified": true,
+            "makespan": 1315.170802483478,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 9,
+            "elapsed_sec": 66.86707369999931,
+            "evaluations": 2000,
+            "evals_per_sec": 29.910087122595595,
+            "cache_hits": 31,
+            "feasible": true,
+            "cost": 3032.366417011539,
+            "exact_cost": 3032.366417011539,
+            "gap": 4.39289613633671,
+            "verified": true,
+            "makespan": 1356.3330970653126,
+            "arm": "ABC"
+          }
+        ],
+        "mean": 2870.889463186427,
+        "best": 2388.9236789532188,
+        "median": 2935.874248882599,
+        "std": 217.03680271435334,
+        "evals": 2000.0,
+        "seconds": 66.56853249000123,
+        "gap": 3.966358277046119,
+        "verified": 10
+      }
+    ],
+    "5000": [
+      {
+        "arm": "ABC",
+        "algorithm": "abc",
+        "params": {
+          "psize": 10,
+          "limit": 20
+        },
+        "runs": [
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 0,
+            "elapsed_sec": 168.93204680000053,
+            "evaluations": 5000,
+            "evals_per_sec": 29.59769975391066,
+            "cache_hits": 88,
+            "feasible": true,
+            "cost": 2679.1464401772287,
+            "exact_cost": 2679.1464401772287,
+            "gap": 3.764713922716238,
+            "verified": true,
+            "makespan": 1139.6219791047768,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 1,
+            "elapsed_sec": 168.03057930000068,
+            "evaluations": 5000,
+            "evals_per_sec": 29.756488496495827,
+            "cache_hits": 65,
+            "feasible": true,
+            "cost": 2705.802740020403,
+            "exact_cost": 2705.802740020403,
+            "gap": 3.8121206792436877,
+            "verified": true,
+            "makespan": 1234.8355509054932,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 2,
+            "elapsed_sec": 173.1410601000025,
+            "evaluations": 5000,
+            "evals_per_sec": 28.87818751434298,
+            "cache_hits": 65,
+            "feasible": true,
+            "cost": 2817.870541448729,
+            "exact_cost": 2817.870541448729,
+            "gap": 4.011427072409126,
+            "verified": true,
+            "makespan": 1040.2375594544142,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 3,
+            "elapsed_sec": 173.10888619999605,
+            "evaluations": 5000,
+            "evals_per_sec": 28.883554794659144,
+            "cache_hits": 63,
+            "feasible": true,
+            "cost": 2388.9236789532188,
+            "exact_cost": 2388.9236789532188,
+            "gap": 3.2485687765025366,
+            "verified": true,
+            "makespan": 995.3350592636347,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 4,
+            "elapsed_sec": 169.64439509999647,
+            "evaluations": 5000,
+            "evals_per_sec": 29.473417008871778,
+            "cache_hits": 68,
+            "feasible": true,
+            "cost": 2729.056048343625,
+            "exact_cost": 2729.056048343625,
+            "gap": 3.853475403366026,
+            "verified": true,
+            "makespan": 1055.7870652434465,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 5,
+            "elapsed_sec": 172.5304610999956,
+            "evaluations": 5000,
+            "evals_per_sec": 28.980389712759703,
+            "cache_hits": 81,
+            "feasible": true,
+            "cost": 2817.909206894801,
+            "exact_cost": 2817.909206894801,
+            "gap": 3.094304104003426,
+            "verified": true,
+            "makespan": 1114.4871252667563,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 6,
+            "elapsed_sec": 169.84796520000236,
+            "evaluations": 5000,
+            "evals_per_sec": 29.438091849450842,
+            "cache_hits": 78,
+            "feasible": true,
+            "cost": 2695.7500264068312,
+            "exact_cost": 2695.7500264068312,
+            "gap": 3.661450621308842,
+            "verified": true,
+            "makespan": 1042.0580958083576,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 7,
+            "elapsed_sec": 170.25226750000002,
+            "evaluations": 5000,
+            "evals_per_sec": 29.36818447954004,
+            "cache_hits": 66,
+            "feasible": true,
+            "cost": 2857.7621075307707,
+            "exact_cost": 2857.7621075307707,
+            "gap": 3.031728064716395,
+            "verified": true,
+            "makespan": 1005.3432437103656,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 8,
+            "elapsed_sec": 168.94025250000414,
+            "evaluations": 5000,
+            "evals_per_sec": 29.5962621459908,
+            "cache_hits": 68,
+            "feasible": true,
+            "cost": 2802.511897471123,
+            "exact_cost": 2802.511897471123,
+            "gap": 3.9841125726502766,
+            "verified": true,
+            "makespan": 1159.4178871036434,
+            "arm": "ABC"
+          },
+          {
+            "algorithm": "abc",
+            "params": {
+              "psize": 10,
+              "limit": 20
+            },
+            "seed": 9,
+            "elapsed_sec": 171.1732209000038,
+            "evaluations": 5000,
+            "evals_per_sec": 29.210176531765484,
+            "cache_hits": 79,
+            "feasible": true,
+            "cost": 2968.3321216437903,
+            "exact_cost": 2968.3321216437903,
+            "gap": 4.132795502975637,
+            "verified": true,
+            "makespan": 1032.6677058585035,
+            "arm": "ABC"
+          }
+        ],
+        "mean": 2746.306480889052,
+        "best": 2388.9236789532188,
+        "median": 2765.783972907374,
+        "std": 145.55142719195527,
+        "evals": 5000.0,
+        "seconds": 170.5601134700002,
+        "gap": 3.659469671989219,
+        "verified": 10
+      }
+    ]
+  }
+}

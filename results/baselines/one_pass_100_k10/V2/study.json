@@ -1,0 +1,513 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "V2",
+      "algorithm": "block_islands_v2",
+      "params": {
+        "max_islands": 12,
+        "max_size": 2,
+        "sizing": "racing",
+        "crossover_rate": 0.0,
+        "max_generations": 100000
+      }
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "V2",
+        "algorithm": "block_islands_v2",
+        "params": {
+          "max_islands": 12,
+          "max_size": 2,
+          "sizing": "racing",
+          "crossover_rate": 0.0,
+          "max_generations": 100000
+        },
+        "runs": [
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 0,
+            "elapsed_sec": 20.539803499999834,
+            "evaluations": 2000,
+            "evals_per_sec": 97.37191497474726,
+            "cache_hits": 410,
+            "feasible": true,
+            "cost": 9844.904537372056,
+            "exact_cost": 9844.904537372056,
+            "gap": 2.5123942103207906,
+            "verified": true,
+            "makespan": 1334.6979654163579,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 1,
+            "elapsed_sec": 21.93299389999811,
+            "evaluations": 2000,
+            "evals_per_sec": 91.18682151277908,
+            "cache_hits": 364,
+            "feasible": true,
+            "cost": 9737.636747800774,
+            "exact_cost": 9737.636747800774,
+            "gap": 2.701180969846727,
+            "verified": true,
+            "makespan": 1404.7272496159012,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 2,
+            "elapsed_sec": 22.59305360000144,
+            "evaluations": 2000,
+            "evals_per_sec": 88.52278383475674,
+            "cache_hits": 338,
+            "feasible": true,
+            "cost": 9961.743512740017,
+            "exact_cost": 9961.743512740017,
+            "gap": 2.786361770393057,
+            "verified": true,
+            "makespan": 1425.039697205373,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 3,
+            "elapsed_sec": 22.989121800001158,
+            "evaluations": 2000,
+            "evals_per_sec": 86.9976686103729,
+            "cache_hits": 356,
+            "feasible": true,
+            "cost": 9978.69650445184,
+            "exact_cost": 9978.69650445184,
+            "gap": 2.7928054375713325,
+            "verified": true,
+            "makespan": 1404.7272496159012,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 4,
+            "elapsed_sec": 21.546790899999905,
+            "evaluations": 2000,
+            "evals_per_sec": 92.82124699135632,
+            "cache_hits": 461,
+            "feasible": true,
+            "cost": 9896.972778574243,
+            "exact_cost": 9896.972778574243,
+            "gap": 2.690976563980169,
+            "verified": true,
+            "makespan": 1342.6054133621906,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 5,
+            "elapsed_sec": 22.418465800001286,
+            "evaluations": 2000,
+            "evals_per_sec": 89.21217079894403,
+            "cache_hits": 342,
+            "feasible": true,
+            "cost": 9875.303129948084,
+            "exact_cost": 9875.303129948084,
+            "gap": 2.5232396014732013,
+            "verified": true,
+            "makespan": 1446.7823847622467,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 6,
+            "elapsed_sec": 20.584292800002004,
+            "evaluations": 2000,
+            "evals_per_sec": 97.1614628412109,
+            "cache_hits": 468,
+            "feasible": true,
+            "cost": 9833.386758018694,
+            "exact_cost": 9833.386758018694,
+            "gap": 2.737574616976892,
+            "verified": true,
+            "makespan": 1404.7272496159012,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 7,
+            "elapsed_sec": 21.03413569999975,
+            "evaluations": 2000,
+            "evals_per_sec": 95.08353604469822,
+            "cache_hits": 419,
+            "feasible": true,
+            "cost": 10436.60906920576,
+            "exact_cost": 10436.60906920576,
+            "gap": 2.95830782570546,
+            "verified": true,
+            "makespan": 1650.1977418285544,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 8,
+            "elapsed_sec": 22.08350050000081,
+            "evaluations": 2000,
+            "evals_per_sec": 90.56535217321759,
+            "cache_hits": 348,
+            "feasible": true,
+            "cost": 10129.854817666781,
+            "exact_cost": 10129.854817666781,
+            "gap": 2.777827580719683,
+            "verified": true,
+            "makespan": 1397.8357594714594,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 9,
+            "elapsed_sec": 23.923904299997957,
+            "evaluations": 2000,
+            "evals_per_sec": 83.59839493256001,
+            "cache_hits": 426,
+            "feasible": true,
+            "cost": 10067.093099048861,
+            "exact_cost": 10067.093099048861,
+            "gap": 3.34154014787373,
+            "verified": true,
+            "makespan": 1560.0873917436777,
+            "arm": "V2"
+          }
+        ],
+        "mean": 9976.220095482711,
+        "best": 9737.636747800774,
+        "median": 9929.35814565713,
+        "std": 188.4321535372378,
+        "evals": 2000.0,
+        "seconds": 21.964606280000226,
+        "gap": 2.7822208724861044,
+        "verified": 10
+      }
+    ],
+    "5000": [
+      {
+        "arm": "V2",
+        "algorithm": "block_islands_v2",
+        "params": {
+          "max_islands": 12,
+          "max_size": 2,
+          "sizing": "racing",
+          "crossover_rate": 0.0,
+          "max_generations": 100000
+        },
+        "runs": [
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 0,
+            "elapsed_sec": 49.32254979999925,
+            "evaluations": 5000,
+            "evals_per_sec": 101.37351009375585,
+            "cache_hits": 1214,
+            "feasible": true,
+            "cost": 9396.447063332504,
+            "exact_cost": 9396.447063332504,
+            "gap": 3.353943736002556,
+            "verified": true,
+            "makespan": 1384.695487578613,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 1,
+            "elapsed_sec": 50.19767839999986,
+            "evaluations": 4831,
+            "evals_per_sec": 96.23951055075116,
+            "cache_hits": 1091,
+            "feasible": true,
+            "cost": 9583.765847872151,
+            "exact_cost": 9583.765847872151,
+            "gap": 3.1182768717792606,
+            "verified": true,
+            "makespan": 1420.7560656138642,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 2,
+            "elapsed_sec": 50.989501899999595,
+            "evaluations": 5000,
+            "evals_per_sec": 98.05940073323289,
+            "cache_hits": 1080,
+            "feasible": true,
+            "cost": 9645.148728434582,
+            "exact_cost": 9645.148728434582,
+            "gap": 3.280920066673052,
+            "verified": true,
+            "makespan": 1339.4048226794812,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 3,
+            "elapsed_sec": 46.13280609999856,
+            "evaluations": 4647,
+            "evals_per_sec": 100.73091998624695,
+            "cache_hits": 1095,
+            "feasible": true,
+            "cost": 9280.768165729534,
+            "exact_cost": 9280.768165729534,
+            "gap": 2.6551477381159345,
+            "verified": true,
+            "makespan": 1573.9429743510216,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 4,
+            "elapsed_sec": 45.415033199999016,
+            "evaluations": 4399,
+            "evals_per_sec": 96.86219936529949,
+            "cache_hits": 1142,
+            "feasible": true,
+            "cost": 9684.189858940972,
+            "exact_cost": 9684.189858940972,
+            "gap": 3.3172234321280887,
+            "verified": true,
+            "makespan": 1320.8468949228397,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 5,
+            "elapsed_sec": 50.23368330000085,
+            "evaluations": 5000,
+            "evals_per_sec": 99.5348075541161,
+            "cache_hits": 1183,
+            "feasible": true,
+            "cost": 9623.603220622941,
+            "exact_cost": 9623.603220622941,
+            "gap": 2.433439918713871,
+            "verified": true,
+            "makespan": 1369.8244746762878,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 6,
+            "elapsed_sec": 46.204957200003264,
+            "evaluations": 4647,
+            "evals_per_sec": 100.57362416515065,
+            "cache_hits": 1128,
+            "feasible": true,
+            "cost": 9883.472889200295,
+            "exact_cost": 9883.472889200295,
+            "gap": 3.2552470844375376,
+            "verified": true,
+            "makespan": 1369.895171758998,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 7,
+            "elapsed_sec": 48.126666100000875,
+            "evaluations": 4788,
+            "evals_per_sec": 99.48746480903469,
+            "cache_hits": 1371,
+            "feasible": true,
+            "cost": 9702.191714052475,
+            "exact_cost": 9702.191714052475,
+            "gap": 2.6657088952607753,
+            "verified": true,
+            "makespan": 1404.7272496159012,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 8,
+            "elapsed_sec": 50.84158270000262,
+            "evaluations": 5000,
+            "evals_per_sec": 98.34469610246305,
+            "cache_hits": 1245,
+            "feasible": true,
+            "cost": 9265.58376858833,
+            "exact_cost": 9265.58376858833,
+            "gap": 2.981549627089729,
+            "verified": true,
+            "makespan": 1340.3813324117555,
+            "arm": "V2"
+          },
+          {
+            "algorithm": "block_islands_v2",
+            "params": {
+              "max_islands": 12,
+              "max_size": 2,
+              "sizing": "racing",
+              "crossover_rate": 0.0,
+              "max_generations": 100000
+            },
+            "seed": 9,
+            "elapsed_sec": 46.99150749999899,
+            "evaluations": 4740,
+            "evals_per_sec": 100.86929005203977,
+            "cache_hits": 1170,
+            "feasible": true,
+            "cost": 9529.116887293207,
+            "exact_cost": 9529.116887293207,
+            "gap": 2.538066268047605,
+            "verified": true,
+            "makespan": 1369.4503895560651,
+            "arm": "V2"
+          }
+        ],
+        "mean": 9559.4288144067,
+        "best": 9265.58376858833,
+        "median": 9603.684534247546,
+        "std": 185.60393519835876,
+        "evals": 4805.2,
+        "seconds": 48.44559662000029,
+        "gap": 2.959952363824841,
+        "verified": 10
+      }
+    ]
+  }
+}

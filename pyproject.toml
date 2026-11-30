@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msgrp"
+version = "0.1.0"
+description = "Multi-Suction Gripper Routing Problem (MSGRP): research framework for clustering / pick-ordering / suction-cup assignment of multi-cup robotic grasping"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "MSGRP authors" }]
+keywords = ["robotics", "grasping", "suction cup", "routing", "assignment", "optimization"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7"]
+yaml = ["pyyaml>=6.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+msgrp = "msgrp.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

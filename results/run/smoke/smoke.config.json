@@ -1,0 +1,49 @@
+{
+  "name": "smoke",
+  "instance": {
+    "name": "small_6",
+    "seed": 7,
+    "cup_layout": "legacy_spiral",
+    "n_groups": 2,
+    "cup_cols": 2,
+    "cup_rows": 2,
+    "part_layout": "numpy_uniform",
+    "n_parts": 6,
+    "field_size": [
+      300.0,
+      300.0
+    ],
+    "home": [
+      -200.0,
+      0.0,
+      200.0
+    ]
+  },
+  "instance_path": null,
+  "home": null,
+  "cost_model": "euclidean",
+  "regime": "per_round",
+  "clusterer": "sequential",
+  "orderer": null,
+  "assigner": null,
+  "variants": [],
+  "algorithms": [
+    "random_restart",
+    "nearest_neighbour",
+    "insertion_local_search"
+  ],
+  "algorithm_params": {},
+  "seeds": [
+    0,
+    1
+  ],
+  "max_evaluations": 40,
+  "time_limit_s": null,
+  "bound": "mst_relaxation",
+  "compute_bound": true,
+  "reevaluate_exact": true,
+  "verify": true,
+  "output_dir": "results/run/smoke",
+  "tag": "smoke",
+  "meta": {}
+}

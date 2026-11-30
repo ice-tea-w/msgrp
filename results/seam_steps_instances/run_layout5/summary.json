@@ -1,0 +1,768 @@
+{
+  "instance": "layout5",
+  "regime": "no_home",
+  "evals": 300,
+  "seed": 0,
+  "u": 4,
+  "steps": [
+    {
+      "step": "S0_legacy",
+      "note": "改造前：松弛矩阵 + 窗口内少量动作",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": true,
+        "realized_refresh": false,
+        "exhaustive_endpoints": false,
+        "joint_pairs": 0,
+        "endpoint_criterion": "min_affinity",
+        "endpoint_policy": "free"
+      },
+      "total": 5772.688087172414,
+      "internal": 5438.5927068579485,
+      "connection": 334.09538031446544,
+      "evaluations": 106,
+      "seconds": 1.613340199997765,
+      "verified": true,
+      "endpoints_changed_vs_S0": 0,
+      "realized_seam": 334.0953803144655,
+      "achievable_seam": 231.8722265413167,
+      "seam_ratio": 1.4408598446564445,
+      "embeddedness_median": 0.2990321737376484,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 41.81381435283821,
+          "achievable": 41.81381435283821,
+          "ratio": 1.0,
+          "tail_part": 58,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 164.94416098709135,
+          "achievable": 62.72100721394258,
+          "ratio": 2.629807273733083,
+          "tail_part": 56,
+          "head_part": 36
+        },
+        {
+          "seam": "2->3",
+          "realized": 105.84529958599946,
+          "achievable": 105.84529958599946,
+          "ratio": 1.0,
+          "tail_part": 24,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 21.49210538853646,
+          "achievable": 21.49210538853646,
+          "ratio": 1.0,
+          "tail_part": 42,
+          "head_part": 29
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 58,
+          "nearest_same": 48.88636516645007,
+          "mean_same": 303.31287698286354,
+          "embeddedness": 0.16117471059170374
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 69.08350167935558,
+          "mean_same": 221.5234775109734,
+          "embeddedness": 0.31185634342496926
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 56,
+          "nearest_same": 101.32879078375711,
+          "mean_same": 285.0136145021181,
+          "embeddedness": 0.35552263340390033
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 36,
+          "nearest_same": 25.541274776394378,
+          "mean_same": 214.8603421727247,
+          "embeddedness": 0.11887384390304065
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 24,
+          "nearest_same": 155.90191773749092,
+          "mean_same": 306.96732380257566,
+          "embeddedness": 0.507877893341372
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 16.025082548657736,
+          "mean_same": 119.49636930820189,
+          "embeddedness": 0.13410518362550636
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 42,
+          "nearest_same": 34.742830799941174,
+          "mean_same": 121.39014391027271,
+          "embeddedness": 0.28620800405032754
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 29,
+          "nearest_same": 87.7318930771717,
+          "mean_same": 199.05832284879386,
+          "embeddedness": 0.44073461396443836
+        }
+      ],
+      "figure": null
+    },
+    {
+      "step": "S1_realized",
+      "note": "+ 用实现位姿重建矩阵（消掉 min 松弛）",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": true,
+        "realized_refresh": true,
+        "exhaustive_endpoints": false,
+        "joint_pairs": 0,
+        "endpoint_criterion": "min_affinity",
+        "endpoint_policy": "free"
+      },
+      "total": 5772.688087172414,
+      "internal": 5438.5927068579485,
+      "connection": 334.09538031446544,
+      "evaluations": 109,
+      "seconds": 9.209421100007603,
+      "verified": true,
+      "endpoints_changed_vs_S0": 0,
+      "realized_seam": 334.0953803144655,
+      "achievable_seam": 231.8722265413167,
+      "seam_ratio": 1.4408598446564445,
+      "embeddedness_median": 0.2990321737376484,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 41.81381435283821,
+          "achievable": 41.81381435283821,
+          "ratio": 1.0,
+          "tail_part": 58,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 164.94416098709135,
+          "achievable": 62.72100721394258,
+          "ratio": 2.629807273733083,
+          "tail_part": 56,
+          "head_part": 36
+        },
+        {
+          "seam": "2->3",
+          "realized": 105.84529958599946,
+          "achievable": 105.84529958599946,
+          "ratio": 1.0,
+          "tail_part": 24,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 21.49210538853646,
+          "achievable": 21.49210538853646,
+          "ratio": 1.0,
+          "tail_part": 42,
+          "head_part": 29
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 58,
+          "nearest_same": 48.88636516645007,
+          "mean_same": 303.31287698286354,
+          "embeddedness": 0.16117471059170374
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 69.08350167935558,
+          "mean_same": 221.5234775109734,
+          "embeddedness": 0.31185634342496926
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 56,
+          "nearest_same": 101.32879078375711,
+          "mean_same": 285.0136145021181,
+          "embeddedness": 0.35552263340390033
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 36,
+          "nearest_same": 25.541274776394378,
+          "mean_same": 214.8603421727247,
+          "embeddedness": 0.11887384390304065
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 24,
+          "nearest_same": 155.90191773749092,
+          "mean_same": 306.96732380257566,
+          "embeddedness": 0.507877893341372
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 16.025082548657736,
+          "mean_same": 119.49636930820189,
+          "embeddedness": 0.13410518362550636
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 42,
+          "nearest_same": 34.742830799941174,
+          "mean_same": 121.39014391027271,
+          "embeddedness": 0.28620800405032754
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 29,
+          "nearest_same": 87.7318930771717,
+          "mean_same": 199.05832284879386,
+          "embeddedness": 0.44073461396443836
+        }
+      ],
+      "figure": null
+    },
+    {
+      "step": "S2_exhaustive",
+      "note": "+ 端点候选穷举",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": false,
+        "realized_refresh": true,
+        "exhaustive_endpoints": true,
+        "joint_pairs": 0,
+        "endpoint_criterion": "min_affinity",
+        "endpoint_policy": "free"
+      },
+      "total": 4321.419635214026,
+      "internal": 4041.0804231405014,
+      "connection": 280.3392120735244,
+      "evaluations": 250,
+      "seconds": 24.36469410000427,
+      "verified": true,
+      "endpoints_changed_vs_S0": 2,
+      "realized_seam": 280.3392120735244,
+      "achievable_seam": 148.7699820203675,
+      "seam_ratio": 1.8843802241983483,
+      "embeddedness_median": 0.3082175483058155,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 25.32186892751253,
+          "achievable": 25.32186892751253,
+          "ratio": 1.0,
+          "tail_part": 1,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 165.03699304657448,
+          "achievable": 33.467762993417594,
+          "ratio": 4.931222713601557,
+          "tail_part": 56,
+          "head_part": 36
+        },
+        {
+          "seam": "2->3",
+          "realized": 68.48824471090091,
+          "achievable": 68.48824471090091,
+          "ratio": 1.0,
+          "tail_part": 24,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 21.49210538853646,
+          "achievable": 21.49210538853646,
+          "ratio": 1.0,
+          "tail_part": 42,
+          "head_part": 29
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 1,
+          "nearest_same": 14.423599009460027,
+          "mean_same": 251.74965529007585,
+          "embeddedness": 0.05729342108866282
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 100.6610244569296,
+          "mean_same": 249.00958353634326,
+          "embeddedness": 0.4042455837537594
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 56,
+          "nearest_same": 90.21275915783369,
+          "mean_same": 269.08081932380844,
+          "embeddedness": 0.3352626894199872
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 36,
+          "nearest_same": 24.818958288890446,
+          "mean_same": 177.24055269755445,
+          "embeddedness": 0.1400297951634231
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 24,
+          "nearest_same": 82.12435176763549,
+          "mean_same": 248.69053332560804,
+          "embeddedness": 0.33022709256130345
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 16.025082548657736,
+          "mean_same": 119.49636930820189,
+          "embeddedness": 0.13410518362550636
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 42,
+          "nearest_same": 34.742830799941174,
+          "mean_same": 121.39014391027271,
+          "embeddedness": 0.28620800405032754
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 29,
+          "nearest_same": 87.7318930771717,
+          "mean_same": 190.04730189541615,
+          "embeddedness": 0.4616318790226811
+        }
+      ],
+      "figure": null
+    },
+    {
+      "step": "S3_joint",
+      "note": "+ 接缝级联合枚举",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": false,
+        "realized_refresh": true,
+        "exhaustive_endpoints": true,
+        "joint_pairs": 3,
+        "exact_internal": 0,
+        "endpoint_criterion": "min_affinity",
+        "endpoint_policy": "free"
+      },
+      "total": 5132.572167353307,
+      "internal": 4853.914011728035,
+      "connection": 278.6581556252724,
+      "evaluations": 205,
+      "seconds": 19.700078299996676,
+      "verified": true,
+      "endpoints_changed_vs_S0": 6,
+      "realized_seam": 278.6581556252724,
+      "achievable_seam": 214.05319766832005,
+      "seam_ratio": 1.301817298973777,
+      "embeddedness_median": 0.21878145251751013,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 25.32186892751253,
+          "achievable": 25.32186892751253,
+          "ratio": 1.0,
+          "tail_part": 1,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 85.62170116425136,
+          "achievable": 53.91311156573656,
+          "ratio": 1.5881424513933378,
+          "tail_part": 46,
+          "head_part": 59
+        },
+        {
+          "seam": "2->3",
+          "realized": 115.86933990965481,
+          "achievable": 115.86933990965481,
+          "ratio": 1.0,
+          "tail_part": 24,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 51.84524562385369,
+          "achievable": 18.948877265416144,
+          "ratio": 2.7360589705479366,
+          "tail_part": 42,
+          "head_part": 29
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 1,
+          "nearest_same": 14.423599009460027,
+          "mean_same": 268.2223620223679,
+          "embeddedness": 0.053774781866461965
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 92.98676233897724,
+          "mean_same": 241.0846240870881,
+          "embeddedness": 0.38570175385962074
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 46,
+          "nearest_same": 80.83960438867553,
+          "mean_same": 152.44937358180297,
+          "embeddedness": 0.5302718042675177
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 59,
+          "nearest_same": 24.818958288890446,
+          "mean_same": 196.8110112441739,
+          "embeddedness": 0.12610553714445766
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 24,
+          "nearest_same": 72.86255115281405,
+          "mean_same": 241.93103037743523,
+          "embeddedness": 0.3011707553146101
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 16.025082548657736,
+          "mean_same": 119.49636930820189,
+          "embeddedness": 0.13410518362550636
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 42,
+          "nearest_same": 34.742830799941174,
+          "mean_same": 121.39014391027271,
+          "embeddedness": 0.28620800405032754
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 29,
+          "nearest_same": 27.034671133693855,
+          "mean_same": 178.6177451658999,
+          "embeddedness": 0.15135490098469273
+        }
+      ],
+      "figure": null
+    },
+    {
+      "step": "S4_internal",
+      "note": "+ 精确块内改进（块内占目标 95%）",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": false,
+        "realized_refresh": true,
+        "exhaustive_endpoints": true,
+        "joint_pairs": 3,
+        "exact_internal": 6,
+        "endpoint_criterion": "min_affinity",
+        "endpoint_policy": "free"
+      },
+      "total": 4302.184776700186,
+      "internal": 4028.0402822755727,
+      "connection": 274.1444944246134,
+      "evaluations": 263,
+      "seconds": 23.430182800002513,
+      "verified": true,
+      "endpoints_changed_vs_S0": 0,
+      "realized_seam": 274.14449442461336,
+      "achievable_seam": 142.57526437145648,
+      "seam_ratio": 1.9228054433788375,
+      "embeddedness_median": 0.3082175483058155,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 19.127151278601527,
+          "achievable": 19.127151278601527,
+          "ratio": 1.0,
+          "tail_part": 58,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 165.03699304657448,
+          "achievable": 33.467762993417594,
+          "ratio": 4.931222713601557,
+          "tail_part": 56,
+          "head_part": 36
+        },
+        {
+          "seam": "2->3",
+          "realized": 68.48824471090091,
+          "achievable": 68.48824471090091,
+          "ratio": 1.0,
+          "tail_part": 24,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 21.49210538853646,
+          "achievable": 21.49210538853646,
+          "ratio": 1.0,
+          "tail_part": 42,
+          "head_part": 29
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 58,
+          "nearest_same": 31.160937913054795,
+          "mean_same": 267.7583673712487,
+          "embeddedness": 0.11637708363320708
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 100.6610244569296,
+          "mean_same": 249.00958353634326,
+          "embeddedness": 0.4042455837537594
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 56,
+          "nearest_same": 90.21275915783369,
+          "mean_same": 269.08081932380844,
+          "embeddedness": 0.3352626894199872
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 36,
+          "nearest_same": 24.818958288890446,
+          "mean_same": 177.24055269755445,
+          "embeddedness": 0.1400297951634231
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 24,
+          "nearest_same": 82.12435176763549,
+          "mean_same": 248.69053332560804,
+          "embeddedness": 0.33022709256130345
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 16.025082548657736,
+          "mean_same": 119.49636930820189,
+          "embeddedness": 0.13410518362550636
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 42,
+          "nearest_same": 34.742830799941174,
+          "mean_same": 121.39014391027271,
+          "embeddedness": 0.28620800405032754
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 29,
+          "nearest_same": 87.7318930771717,
+          "mean_same": 190.04730189541615,
+          "embeddedness": 0.4616318790226811
+        }
+      ],
+      "figure": null
+    },
+    {
+      "step": "S5_centroid",
+      "note": "改判据：到邻近簇**簇心**的距离（其余不变）",
+      "params": {
+        "u": 4,
+        "max_sweeps": 3,
+        "legacy_window": false,
+        "realized_refresh": true,
+        "exhaustive_endpoints": true,
+        "joint_pairs": 3,
+        "exact_internal": 6,
+        "endpoint_criterion": "centroid",
+        "endpoint_policy": "free"
+      },
+      "total": 4313.7697268032425,
+      "internal": 3997.578753158263,
+      "connection": 316.1909736449796,
+      "evaluations": 231,
+      "seconds": 22.95979379999335,
+      "verified": true,
+      "endpoints_changed_vs_S0": 8,
+      "realized_seam": 316.1909736449796,
+      "achievable_seam": 237.570498327343,
+      "seam_ratio": 1.3309353470703555,
+      "embeddedness_median": 0.19464678762509102,
+      "per_seam": [
+        {
+          "seam": "0->1",
+          "realized": 37.89742823475085,
+          "achievable": 37.89742823475085,
+          "ratio": 1.0,
+          "tail_part": 58,
+          "head_part": 40
+        },
+        {
+          "seam": "1->2",
+          "realized": 134.64897816331217,
+          "achievable": 108.42587885178209,
+          "ratio": 1.2418527715821146,
+          "tail_part": 56,
+          "head_part": 59
+        },
+        {
+          "seam": "2->3",
+          "realized": 128.27395560234902,
+          "achievable": 75.87657959624251,
+          "ratio": 1.6905605957058887,
+          "tail_part": 13,
+          "head_part": 33
+        },
+        {
+          "seam": "3->4",
+          "realized": 15.370611644567557,
+          "achievable": 15.370611644567557,
+          "ratio": 1.0,
+          "tail_part": 4,
+          "head_part": 8
+        }
+      ],
+      "endpoints": [
+        {
+          "round": 0,
+          "side": "tail",
+          "part": 58,
+          "nearest_same": 31.160937913054795,
+          "mean_same": 267.7583673712487,
+          "embeddedness": 0.11637708363320708
+        },
+        {
+          "round": 1,
+          "side": "head",
+          "part": 40,
+          "nearest_same": 64.2503537088858,
+          "mean_same": 222.89015806488126,
+          "embeddedness": 0.28826016485745015
+        },
+        {
+          "round": 1,
+          "side": "tail",
+          "part": 56,
+          "nearest_same": 90.21275915783369,
+          "mean_same": 270.4711657243451,
+          "embeddedness": 0.3335392847375658
+        },
+        {
+          "round": 2,
+          "side": "head",
+          "part": 59,
+          "nearest_same": 31.806732346866635,
+          "mean_same": 204.44461410764754,
+          "embeddedness": 0.1555762791096039
+        },
+        {
+          "round": 2,
+          "side": "tail",
+          "part": 13,
+          "nearest_same": 15.493352259741885,
+          "mean_same": 195.31858301297063,
+          "embeddedness": 0.07932349303759288
+        },
+        {
+          "round": 3,
+          "side": "head",
+          "part": 33,
+          "nearest_same": 37.54723870269838,
+          "mean_same": 160.65237499630396,
+          "embeddedness": 0.23371729614057812
+        },
+        {
+          "round": 3,
+          "side": "tail",
+          "part": 4,
+          "nearest_same": 4.375213118797831,
+          "mean_same": 177.31285855495236,
+          "embeddedness": 0.02467510339889916
+        },
+        {
+          "round": 4,
+          "side": "head",
+          "part": 8,
+          "nearest_same": 98.92331993199093,
+          "mean_same": 162.2711005738421,
+          "embeddedness": 0.6096176064756244
+        }
+      ],
+      "figure": null
+    }
+  ]
+}

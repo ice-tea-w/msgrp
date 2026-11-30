@@ -1,0 +1,109 @@
+% 可入稿图（paper_ready）——按 MANIFEST.md 的顺序。
+% 使用：\graphicspath{{results/paper_ready/}} 后 \input{results/paper_ready/figures.tex}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig01_problem_coupling.pdf}
+  \caption{One-pass multi-suction picking. (a) A tool with three suction cups at offsets
+  $O_j$ in the TCP frame; a part has pose $T_i=(p_i,\theta_i)$.
+  (b) Grasping the same part with different cups requires different TCP poses
+  $X_{i1}$ and $X_{i3}$, so the motion cost depends on the (part, cup) pairing.}
+  \label{fig:problem}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig02_seam_concept.pdf}
+  \caption{Seam decomposition on the 60-part $K{=}5$ instance ($Z=4{,}715$).
+  (a) Parts colored by block; stars mark each block's head/tail endpoints.
+  (b) Continuous TCP path; black dashed segments are the seams between blocks
+  ($\sum$ seam $=401.7$, $8.5\%$ of $Z$).}
+  \label{fig:seam}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig03_method_flowchart.pdf}
+  \caption{Method and search flow of MSGRP/BOIS. The top is a flowchart: decompose
+  the instance, initialise islands over block orders $\pi$, evaluate, test the budget,
+  and loop through selection/recombination until the budget is exhausted; Stage 3 then
+  assigns segments to cup groups exactly and accounts for the seam. Bottom panels M1--M3
+  expand the TCP coupling, block-order/orientation decoding, and exact assignment/seam.}
+  \label{fig:architecture}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig04_search_space.pdf}
+  \caption{Search space of BOIS. (a) A candidate is a block order $\pi$ and one inner
+  order $I_k$ per block; the cup assignment is not searched but solved exactly.
+  (b) An island is a block order, individuals are inner orders, and migration/birth,
+  mutation, orientation DP, and budget reallocation act at different levels.}
+  \label{fig:search}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig05_convergence.pdf}
+  \caption{Anytime performance on the $K{=}10$ instance (100 parts): best exact cost
+  versus the number of exact evaluations. Solid lines are BOIS and the four basic
+  heuristics; dashed lines are the five literature-derived baselines. Lines are means
+  over ten seeds; shaded bands show the min--max envelope.}
+  \label{fig:convergence}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig06_ablation.pdf}
+  \caption{Seam-refinement ablation on ten 60-part layouts (300 evaluations each).
+  (a) Mean exact cost decomposed into internal and seam parts; error bars are one
+  standard deviation of the total.
+  (b) Realized seam divided by the best achievable seam under the current assignment
+  (1.0 is the lower bound).}
+  \label{fig:ablation}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig07_instance.pdf}
+  \caption{Continuous no-home TCP trajectory of a BOIS solution on the $K{=}10$
+  instance (100 parts, $Z\approx 10{,}400$). Each color is one round; thick dashed
+  segments are seams, annotated with their costs. No home-return edges are drawn.}
+  \label{fig:instance}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig08_box_5000.pdf}
+  \caption{Distribution of the final exact cost over ten seeds at 5{,}000 evaluations
+  ($K{=}10$). Boxes show the interquartile range; dots are individual seeds.}
+  \label{fig:box}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig11_cd_5000.pdf}
+  \caption{Nemenyi critical-difference diagram at 5{,}000 evaluations
+  ($k{=}5$, $N{=}10$). Average ranks are shown on the axis (lower is better);
+  algorithms spanned by the same horizontal bar are not significantly different at the
+  5\% level.}
+  \label{fig:cd}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig09_runtime_5000.pdf}
+  \caption{Wall-clock time at a fixed budget of 5{,}000 exact evaluations (log scale).
+  Numbers above the bars report the evaluations actually completed.}
+  \label{fig:runtime}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig10_k_trend.pdf}
+  \caption{BOIS versus SA across $K$ at 2{,}000 and 5{,}000 evaluations.
+  (a) Absolute mean exact cost at 2{,}000 evaluations.
+  (b) SA cost above BOIS (positive means BOIS is better); $K{=}14$ is only available at
+  2{,}000 evaluations.}
+  \label{fig:ktrend}
+\end{figure*}

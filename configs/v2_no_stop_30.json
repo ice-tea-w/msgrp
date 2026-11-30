@@ -1,0 +1,9 @@
+{
+  "max_islands": 3,
+  "max_size": 20,
+  "sizing": "racing",
+  "crossover_rate": 0.0,
+  "stop_after_stall": 1000,
+  "max_kicks": 1000,
+  "max_generations": 100000
+}

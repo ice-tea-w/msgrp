@@ -1,0 +1,106 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\large_168.json",
+  "instance_name": "large_168",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "SA",
+      "algorithm": "sa",
+      "params": {
+        "t0_ratio": 0.05,
+        "t_end_ratio": 0.0005,
+        "reheat_after": 200
+      }
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "SA",
+        "algorithm": "sa",
+        "params": {
+          "t0_ratio": 0.05,
+          "t_end_ratio": 0.0005,
+          "reheat_after": 200
+        },
+        "runs": [
+          {
+            "algorithm": "sa",
+            "params": {
+              "t0_ratio": 0.05,
+              "t_end_ratio": 0.0005,
+              "reheat_after": 200
+            },
+            "seed": 0,
+            "elapsed_sec": 493.0526791999946,
+            "evaluations": 2000,
+            "evals_per_sec": 4.05636169190909,
+            "cache_hits": 0,
+            "feasible": true,
+            "cost": 17657.922895888765,
+            "exact_cost": 17657.922895888765,
+            "gap": 5.554615020142192,
+            "verified": true,
+            "makespan": 1540.5962138662148,
+            "arm": "SA"
+          },
+          {
+            "algorithm": "sa",
+            "params": {
+              "t0_ratio": 0.05,
+              "t_end_ratio": 0.0005,
+              "reheat_after": 200
+            },
+            "seed": 1,
+            "elapsed_sec": 533.1835424999954,
+            "evaluations": 2000,
+            "evals_per_sec": 3.7510535126841753,
+            "cache_hits": 0,
+            "feasible": true,
+            "cost": 23673.015296099544,
+            "exact_cost": 23673.015296099544,
+            "gap": 8.769011851203595,
+            "verified": true,
+            "makespan": 2256.98810764617,
+            "arm": "SA"
+          },
+          {
+            "algorithm": "sa",
+            "params": {
+              "t0_ratio": 0.05,
+              "t_end_ratio": 0.0005,
+              "reheat_after": 200
+            },
+            "seed": 2,
+            "elapsed_sec": 487.4614468,
+            "evaluations": 2000,
+            "evals_per_sec": 4.102888573299988,
+            "cache_hits": 0,
+            "feasible": true,
+            "cost": 19856.0950647096,
+            "exact_cost": 19856.0950647096,
+            "gap": 6.534198217533999,
+            "verified": true,
+            "makespan": 2056.7664541100294,
+            "arm": "SA"
+          }
+        ],
+        "mean": 20395.677752232634,
+        "best": 17657.922895888765,
+        "median": 19856.0950647096,
+        "std": 2485.115188916375,
+        "evals": 2000.0,
+        "seconds": 504.5658894999967,
+        "gap": 6.9526083629599285,
+        "verified": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+% IEEE 架构图（TikZ）。用 pdflatex 编译：
+%   pdflatex results/paper/fig6_architecture.tex
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{times}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  >=Latex,
+  node distance=5mm,
+  box/.style={draw, rounded corners=1.2pt, line width=0.5pt, align=center,
+              inner sep=2.2pt, minimum height=7mm},
+  data/.style={box, fill=black!4},
+  proc/.style={box, fill=black!8},
+  algo/.style={box, fill=black!12},
+  out/.style={box, fill=black!2, dashed},
+  arr/.style={->, line width=0.6pt}
+]
+  \node[data] (inst) {Instance\\ parts, cups, groups, $T_i$, forbidden};
+  \node[proc, below=of inst] (eval) {Evaluator\\ $X_{ij}=T_i\circ O_j^{-1}$\\ DP cache};
+  \node[algo, below=of eval] (search) {Search (14 algorithms)\\ candidates are part permutations};
+  \node[proc, below=of search] (stage) {Stage \textcircled{1} partition $\rightarrow$ \textcircled{2} order\\ \textcircled{3a} bitmask DP $\rightarrow$ \textcircled{3b} Hungarian};
+  \node[proc, below=of stage] (cost) {Round accounting\\ internal, entry, connection, exit, suction};
+  \node[out, below=of cost] (sol) {Solution $Z$, makespan\\ LB, verification};
+
+  \node[algo, right=12mm of eval] (v2) {BOIS (V2)\\ island $=$ block order $\pi$\\ genome $=$ inner orders\\ exact evaluation};
+  \node[algo, above=of v2] (base) {GA, ACO, ABC, SA\\ flat permutation\\ (structure-free)};
+  \node[data, right=12mm of search] (reg) {Registries\\ cost, layout, clusterer,\\ assigner, searcher};
+
+  \draw[arr] (inst) -- (eval);
+  \draw[arr] (eval) -- (search);
+  \draw[arr] (search) -- (stage);
+  \draw[arr] (stage) -- (cost);
+  \draw[arr] (cost) -- (sol);
+  \draw[arr] (base) -- (search);
+  \draw[arr] (v2) -- (search);
+  \draw[arr] (reg) -- (search);
+  \draw[arr, dashed] (sol.east) -| ([xshift=4mm]sol.east) |- (v2.south);
+
+  \begin{scope}[on background layer]
+    \node[draw, dashed, line width=0.4pt, fit=(inst)(eval)(cost), inner sep=2mm] {};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

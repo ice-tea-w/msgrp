@@ -1,0 +1,8 @@
+# Runtime dependencies of the MSGRP framework.
+numpy>=1.24
+scipy>=1.10
+
+# Optional (uncomment as needed)
+# matplotlib>=3.7   # msgrp.viz.plots
+# pyyaml>=6.0       # YAML config files
+# pytest>=7.4       # the bundled unittest suite also runs under pytest

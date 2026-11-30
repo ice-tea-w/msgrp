@@ -1,0 +1,118 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "VRDABC",
+      "algorithm": "vrdabc",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "VRDABC",
+        "algorithm": "vrdabc",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "vrdabc",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 56.240189800002554,
+            "evaluations": 2000,
+            "evals_per_sec": 35.561757652530346,
+            "cache_hits": 25,
+            "feasible": true,
+            "cost": 12396.196734022982,
+            "exact_cost": 12396.196734022982,
+            "gap": 4.771489588032131,
+            "verified": true,
+            "makespan": 2155.1598958858076,
+            "arm": "VRDABC"
+          },
+          {
+            "algorithm": "vrdabc",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 54.30617709999933,
+            "evaluations": 2000,
+            "evals_per_sec": 36.82822299049337,
+            "cache_hits": 17,
+            "feasible": true,
+            "cost": 12350.156945138468,
+            "exact_cost": 12350.156945138468,
+            "gap": 4.236411818980553,
+            "verified": true,
+            "makespan": 1581.21119029817,
+            "arm": "VRDABC"
+          },
+          {
+            "algorithm": "vrdabc",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 51.96688990000257,
+            "evaluations": 2000,
+            "evals_per_sec": 38.4860437838113,
+            "cache_hits": 18,
+            "feasible": true,
+            "cost": 12315.080514769505,
+            "exact_cost": 12315.080514769505,
+            "gap": 3.8023496894969067,
+            "verified": true,
+            "makespan": 1474.8741360265624,
+            "arm": "VRDABC"
+          },
+          {
+            "algorithm": "vrdabc",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 48.08292369999981,
+            "evaluations": 2000,
+            "evals_per_sec": 41.59480842883953,
+            "cache_hits": 24,
+            "feasible": true,
+            "cost": 12355.46710400529,
+            "exact_cost": 12355.46710400529,
+            "gap": 4.130982786092991,
+            "verified": true,
+            "makespan": 1641.7177640568234,
+            "arm": "VRDABC"
+          },
+          {
+            "algorithm": "vrdabc",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 45.31715720000284,
+            "evaluations": 2000,
+            "evals_per_sec": 44.133395022401686,
+            "cache_hits": 21,
+            "feasible": true,
+            "cost": 12348.739073463756,
+            "exact_cost": 12348.739073463756,
+            "gap": 4.155743055062365,
+            "verified": true,
+            "makespan": 1714.1686628408524,
+            "arm": "VRDABC"
+          }
+        ],
+        "mean": 12353.12807428,
+        "best": 12315.080514769505,
+        "median": 12350.156945138468,
+        "std": 25.830556452999268,
+        "evals": 2000.0,
+        "seconds": 51.18266754000142,
+        "gap": 4.219395387532989,
+        "verified": 5
+      }
+    ]
+  }
+}

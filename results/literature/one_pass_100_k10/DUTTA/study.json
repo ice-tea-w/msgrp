@@ -1,0 +1,118 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "DUTTA",
+      "algorithm": "dutta",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "DUTTA",
+        "algorithm": "dutta",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 105.9505857999975,
+            "evaluations": 2000,
+            "evals_per_sec": 18.87672432293477,
+            "cache_hits": 223,
+            "feasible": true,
+            "cost": 13907.863035651168,
+            "exact_cost": 13907.863035651168,
+            "gap": 4.833337794577719,
+            "verified": true,
+            "makespan": 2025.1476525238888,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 104.35664349999934,
+            "evaluations": 2000,
+            "evals_per_sec": 19.165047216184302,
+            "cache_hits": 237,
+            "feasible": true,
+            "cost": 15057.913118629776,
+            "exact_cost": 15057.913118629776,
+            "gap": 4.997043368716791,
+            "verified": true,
+            "makespan": 2066.3757333477424,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 83.7990561000006,
+            "evaluations": 2000,
+            "evals_per_sec": 23.866617275656708,
+            "cache_hits": 243,
+            "feasible": true,
+            "cost": 13303.49337357557,
+            "exact_cost": 13303.49337357557,
+            "gap": 4.748141597621764,
+            "verified": true,
+            "makespan": 1662.6751912740062,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 79.59454900000128,
+            "evaluations": 2000,
+            "evals_per_sec": 25.127348859027617,
+            "cache_hits": 212,
+            "feasible": true,
+            "cost": 14163.549181046255,
+            "exact_cost": 14163.549181046255,
+            "gap": 5.168875415864394,
+            "verified": true,
+            "makespan": 1773.002114655691,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 100.16040260000227,
+            "evaluations": 2000,
+            "evals_per_sec": 19.967970855579953,
+            "cache_hits": 217,
+            "feasible": true,
+            "cost": 14864.02606168273,
+            "exact_cost": 14864.02606168273,
+            "gap": 6.5086998248804395,
+            "verified": true,
+            "makespan": 1919.3713958776273,
+            "arm": "DUTTA"
+          }
+        ],
+        "mean": 14259.3689541171,
+        "best": 13303.49337357557,
+        "median": 14163.549181046255,
+        "std": 640.268532025496,
+        "evals": 2000.0,
+        "seconds": 94.7722474000002,
+        "gap": 5.251219600332222,
+        "verified": 5
+      }
+    ]
+  }
+}

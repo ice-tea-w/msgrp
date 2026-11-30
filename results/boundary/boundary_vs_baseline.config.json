@@ -1,0 +1,49 @@
+{
+  "name": "boundary_vs_baseline",
+  "instance": {},
+  "instance_path": "data/one_pass_60.json",
+  "home": null,
+  "cost_model": "euclidean",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "orderer": null,
+  "assigner": null,
+  "variants": [],
+  "algorithms": [
+    "random_restart",
+    "nearest_neighbour",
+    "insertion_local_search",
+    "boundary_stitched"
+  ],
+  "algorithm_params": {
+    "boundary_stitched": {
+      "u": 4,
+      "gamma": 0.1,
+      "max_sweeps": 3,
+      "realized_refresh": true,
+      "exhaustive_endpoints": true,
+      "joint_pairs": 3
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_evaluations": 200,
+  "time_limit_s": null,
+  "bound": "no_home_mst",
+  "compute_bound": true,
+  "reevaluate_exact": true,
+  "verify": true,
+  "output_dir": "results/boundary",
+  "tag": "boundary",
+  "meta": {
+    "note": "一次性抓取口径（no_home）下的横向对比：同一 k-means 划分（cluster_blocks，K = 吸盘组数）与同一评估预算。baseline 只在‘如何排顺序’上不同；boundary_stitched 额外使用块序枚举 + 接缝精化（实现位姿矩阵重建 + 端点穷举 + 接缝联合枚举）。下界用 no_home_mst（全局 MST 与逐片段 MST 取大者）。"
+  }
+}

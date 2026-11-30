@@ -1,0 +1,490 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "GA",
+      "algorithm": "ga",
+      "params": {
+        "popsize": 20,
+        "pc": 0.9,
+        "pm": 0.2,
+        "elite": 2
+      }
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "GA",
+        "algorithm": "ga",
+        "params": {
+          "popsize": 20,
+          "pc": 0.9,
+          "pm": 0.2,
+          "elite": 2
+        },
+        "runs": [
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 0,
+            "elapsed_sec": 199.05073339999944,
+            "evaluations": 2000,
+            "evals_per_sec": 10.047689681107226,
+            "cache_hits": 227,
+            "feasible": true,
+            "cost": 14031.32967079215,
+            "exact_cost": 14031.32967079215,
+            "gap": 6.6434488214511624,
+            "verified": true,
+            "makespan": 1742.4448183631166,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 1,
+            "elapsed_sec": 184.8017949999994,
+            "evaluations": 2000,
+            "evals_per_sec": 10.82240570228231,
+            "cache_hits": 284,
+            "feasible": true,
+            "cost": 13351.769009547948,
+            "exact_cost": 13351.769009547948,
+            "gap": 4.829764281707487,
+            "verified": true,
+            "makespan": 1873.1766042415993,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 2,
+            "elapsed_sec": 195.63006339999993,
+            "evaluations": 2000,
+            "evals_per_sec": 10.223377558850194,
+            "cache_hits": 260,
+            "feasible": true,
+            "cost": 14565.320770544111,
+            "exact_cost": 14565.320770544111,
+            "gap": 6.305700767366293,
+            "verified": true,
+            "makespan": 2054.961310313415,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 3,
+            "elapsed_sec": 200.29522779999752,
+            "evaluations": 2000,
+            "evals_per_sec": 9.98526036774614,
+            "cache_hits": 217,
+            "feasible": true,
+            "cost": 13925.297945300112,
+            "exact_cost": 13925.297945300112,
+            "gap": 6.374916554649634,
+            "verified": true,
+            "makespan": 1793.0613468034742,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 4,
+            "elapsed_sec": 208.53481900000043,
+            "evaluations": 2000,
+            "evals_per_sec": 9.590724511094695,
+            "cache_hits": 238,
+            "feasible": true,
+            "cost": 14918.127132753885,
+            "exact_cost": 14918.127132753885,
+            "gap": 6.008964561765208,
+            "verified": true,
+            "makespan": 1944.41778279934,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 5,
+            "elapsed_sec": 171.0306113000006,
+            "evaluations": 2000,
+            "evals_per_sec": 11.693813082921448,
+            "cache_hits": 237,
+            "feasible": true,
+            "cost": 14545.942110901284,
+            "exact_cost": 14545.942110901284,
+            "gap": 4.436047980275248,
+            "verified": true,
+            "makespan": 2172.5902435138,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 6,
+            "elapsed_sec": 184.55563930000062,
+            "evaluations": 2000,
+            "evals_per_sec": 10.836840356576378,
+            "cache_hits": 224,
+            "feasible": true,
+            "cost": 14844.670359642196,
+            "exact_cost": 14844.670359642196,
+            "gap": 4.633646786980825,
+            "verified": true,
+            "makespan": 2195.3995842795907,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 7,
+            "elapsed_sec": 172.51979890000075,
+            "evaluations": 2000,
+            "evals_per_sec": 11.59287231234995,
+            "cache_hits": 240,
+            "feasible": true,
+            "cost": 14552.800179634538,
+            "exact_cost": 14552.800179634538,
+            "gap": 5.144988037535082,
+            "verified": true,
+            "makespan": 2063.41274492051,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 8,
+            "elapsed_sec": 154.31140380000215,
+            "evaluations": 2000,
+            "evals_per_sec": 12.960804909740391,
+            "cache_hits": 250,
+            "feasible": true,
+            "cost": 14005.33634714154,
+            "exact_cost": 14005.33634714154,
+            "gap": 6.390627783363066,
+            "verified": true,
+            "makespan": 1821.8793588667045,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 9,
+            "elapsed_sec": 183.05013189999954,
+            "evaluations": 2000,
+            "evals_per_sec": 10.925968636245518,
+            "cache_hits": 236,
+            "feasible": true,
+            "cost": 14636.305812762153,
+            "exact_cost": 14636.305812762153,
+            "gap": 4.995861493828282,
+            "verified": true,
+            "makespan": 1965.6434686195876,
+            "arm": "GA"
+          }
+        ],
+        "mean": 14337.689933901991,
+        "best": 13351.769009547948,
+        "median": 14549.37114526791,
+        "std": 465.9386076109215,
+        "evals": 2000.0,
+        "seconds": 185.37802238000003,
+        "gap": 5.576396706892228,
+        "verified": 10
+      }
+    ],
+    "5000": [
+      {
+        "arm": "GA",
+        "algorithm": "ga",
+        "params": {
+          "popsize": 20,
+          "pc": 0.9,
+          "pm": 0.2,
+          "elite": 2
+        },
+        "runs": [
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 0,
+            "elapsed_sec": 1035.5656192999995,
+            "evaluations": 5000,
+            "evals_per_sec": 4.828279258034655,
+            "cache_hits": 634,
+            "feasible": true,
+            "cost": 12743.23936157201,
+            "exact_cost": 12743.23936157201,
+            "gap": 5.94177245955755,
+            "verified": true,
+            "makespan": 1528.3687259315732,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 1,
+            "elapsed_sec": 1815.031853700002,
+            "evaluations": 5000,
+            "evals_per_sec": 2.7547725896971644,
+            "cache_hits": 714,
+            "feasible": true,
+            "cost": 12737.80362679275,
+            "exact_cost": 12737.80362679275,
+            "gap": 3.992873725161497,
+            "verified": true,
+            "makespan": 1929.7620263926146,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 2,
+            "elapsed_sec": 1925.9936950999981,
+            "evaluations": 5000,
+            "evals_per_sec": 2.5960624963210996,
+            "cache_hits": 674,
+            "feasible": true,
+            "cost": 12964.702261331699,
+            "exact_cost": 12964.702261331699,
+            "gap": 4.57111205760532,
+            "verified": true,
+            "makespan": 1637.4117710001594,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 3,
+            "elapsed_sec": 2008.4240490999982,
+            "evaluations": 5000,
+            "evals_per_sec": 2.4895141054701906,
+            "cache_hits": 599,
+            "feasible": true,
+            "cost": 13387.207927940332,
+            "exact_cost": 13387.207927940332,
+            "gap": 6.089941037967227,
+            "verified": true,
+            "makespan": 1628.270920226047,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 4,
+            "elapsed_sec": 2095.3608644000014,
+            "evaluations": 5000,
+            "evals_per_sec": 2.3862238170758863,
+            "cache_hits": 648,
+            "feasible": true,
+            "cost": 14137.75884671525,
+            "exact_cost": 14137.75884671525,
+            "gap": 5.6423251295296835,
+            "verified": true,
+            "makespan": 1760.5859910433462,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 5,
+            "elapsed_sec": 1983.6379482000011,
+            "evaluations": 5000,
+            "evals_per_sec": 2.520621267876588,
+            "cache_hits": 615,
+            "feasible": true,
+            "cost": 13726.136982451333,
+            "exact_cost": 13726.136982451333,
+            "gap": 4.182115768330095,
+            "verified": true,
+            "makespan": 1882.8955214103244,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 6,
+            "elapsed_sec": 2528.7098280000027,
+            "evaluations": 5000,
+            "evals_per_sec": 1.9772929043244873,
+            "cache_hits": 601,
+            "feasible": true,
+            "cost": 14270.150208477473,
+            "exact_cost": 14270.150208477473,
+            "gap": 4.948076005829399,
+            "verified": true,
+            "makespan": 2073.830000739543,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 7,
+            "elapsed_sec": 2117.6981945000007,
+            "evaluations": 5000,
+            "evals_per_sec": 2.361054097786831,
+            "cache_hits": 667,
+            "feasible": true,
+            "cost": 14302.004834254645,
+            "exact_cost": 14302.004834254645,
+            "gap": 5.03908852828561,
+            "verified": true,
+            "makespan": 2063.41274492051,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 8,
+            "elapsed_sec": 1933.8252506999997,
+            "evaluations": 5000,
+            "evals_per_sec": 2.5855490294121024,
+            "cache_hits": 626,
+            "feasible": true,
+            "cost": 13309.997493775076,
+            "exact_cost": 13309.997493775076,
+            "gap": 4.820302700686125,
+            "verified": true,
+            "makespan": 1963.1993523510846,
+            "arm": "GA"
+          },
+          {
+            "algorithm": "ga",
+            "params": {
+              "popsize": 20,
+              "pc": 0.9,
+              "pm": 0.2,
+              "elite": 2
+            },
+            "seed": 9,
+            "elapsed_sec": 2058.930840899993,
+            "evaluations": 5000,
+            "evals_per_sec": 2.4284448514134724,
+            "cache_hits": 637,
+            "feasible": true,
+            "cost": 14001.588874026507,
+            "exact_cost": 14001.588874026507,
+            "gap": 4.188642317669762,
+            "verified": true,
+            "makespan": 1757.4529622676719,
+            "arm": "GA"
+          }
+        ],
+        "mean": 13558.059041733708,
+        "best": 12737.80362679275,
+        "median": 13556.672455195832,
+        "std": 583.1892405195058,
+        "evals": 5000.0,
+        "seconds": 1950.3178143899997,
+        "gap": 4.941624973062227,
+        "verified": 10
+      }
+    ]
+  }
+}

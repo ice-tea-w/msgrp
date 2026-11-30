@@ -1,0 +1,36 @@
+{
+  "name": "islands_vs_boundary",
+  "tag": "islands",
+  "instance_path": "data/one_pass_60.json",
+  "cost_model": "euclidean",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": { "seed": 0 }
+  },
+  "algorithms": [
+    "nearest_neighbour",
+    "boundary_stitched",
+    "block_islands"
+  ],
+  "algorithm_params": {
+    "block_islands": {
+      "max_islands": 12,
+      "evals_per_island": 200,
+      "orient_every": 5,
+      "sizing": "racing",
+      "mutator": { "name": "mixed", "params": { "params": { "insertion": { "top": 1 } } } }
+    }
+  },
+  "seeds": [0, 1, 2],
+  "max_evaluations": 1000,
+  "time_limit_s": null,
+  "bound": "no_home_mst",
+  "compute_bound": true,
+  "reevaluate_exact": true,
+  "verify": true,
+  "output_dir": "results/islands",
+  "meta": {
+    "note": "块序种群 vs 接缝枚举：同实例、同划分、同评估预算。block_islands 的块序层是显式种群（岛），每个岛内是层内顺序的个体；boundary_stitched 枚举块序但只保留最优的一个。消融请用 scripts/study_islands.py（关闭 π 多样性 / 规模自适应 / 方向通道三臂）。"
+  }
+}

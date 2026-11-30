@@ -1,0 +1,198 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_60.json",
+  "instance_name": "one_pass_60",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "TONG",
+      "algorithm": "tong",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "TONG",
+        "algorithm": "tong",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 21.868670899999415,
+            "evaluations": 2000,
+            "evals_per_sec": 91.4550321391527,
+            "cache_hits": 25,
+            "feasible": true,
+            "cost": 6710.385897604306,
+            "exact_cost": 6710.385897604306,
+            "gap": 8.28348380103416,
+            "verified": true,
+            "makespan": 1932.2447778912274,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 22.77011599999969,
+            "evaluations": 2000,
+            "evals_per_sec": 87.83442297790786,
+            "cache_hits": 18,
+            "feasible": true,
+            "cost": 7170.827573604913,
+            "exact_cost": 7170.827573604913,
+            "gap": 8.218439223452268,
+            "verified": true,
+            "makespan": 1627.3622028152727,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 21.45129779999843,
+            "evaluations": 2000,
+            "evals_per_sec": 93.23445222974559,
+            "cache_hits": 22,
+            "feasible": true,
+            "cost": 6456.935510278577,
+            "exact_cost": 6456.935510278577,
+            "gap": 7.3006970897405825,
+            "verified": true,
+            "makespan": 1720.349109730264,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 16.443232400000852,
+            "evaluations": 2000,
+            "evals_per_sec": 121.63058645329956,
+            "cache_hits": 11,
+            "feasible": true,
+            "cost": 7569.297093556813,
+            "exact_cost": 7569.297093556813,
+            "gap": 8.51520811476674,
+            "verified": true,
+            "makespan": 2131.1733630061385,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 24.0858113999966,
+            "evaluations": 2000,
+            "evals_per_sec": 83.03643862295966,
+            "cache_hits": 17,
+            "feasible": true,
+            "cost": 6335.1228471334925,
+            "exact_cost": 6335.1228471334925,
+            "gap": 8.31728342911346,
+            "verified": true,
+            "makespan": 2119.2815464002388,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 5,
+            "elapsed_sec": 14.389583500000299,
+            "evaluations": 2000,
+            "evals_per_sec": 138.98942940217543,
+            "cache_hits": 14,
+            "feasible": true,
+            "cost": 7922.728440629927,
+            "exact_cost": 7922.728440629927,
+            "gap": 10.849965720158707,
+            "verified": true,
+            "makespan": 2426.208601750685,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 6,
+            "elapsed_sec": 22.985991800000193,
+            "evaluations": 2000,
+            "evals_per_sec": 87.0095150734363,
+            "cache_hits": 31,
+            "feasible": true,
+            "cost": 6578.021895932174,
+            "exact_cost": 6578.021895932174,
+            "gap": 8.838698190575869,
+            "verified": true,
+            "makespan": 1874.1307430401826,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 7,
+            "elapsed_sec": 19.7115260999999,
+            "evaluations": 2000,
+            "evals_per_sec": 101.46347826412132,
+            "cache_hits": 13,
+            "feasible": true,
+            "cost": 7002.608534621406,
+            "exact_cost": 7002.608534621406,
+            "gap": 9.298977625938003,
+            "verified": true,
+            "makespan": 2324.7863783332846,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 8,
+            "elapsed_sec": 20.55433460000131,
+            "evaluations": 2000,
+            "evals_per_sec": 97.3030768896733,
+            "cache_hits": 22,
+            "feasible": true,
+            "cost": 6908.651378723036,
+            "exact_cost": 6908.651378723036,
+            "gap": 9.160791599743638,
+            "verified": true,
+            "makespan": 1754.8081965809138,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 9,
+            "elapsed_sec": 15.791777000002185,
+            "evaluations": 2000,
+            "evals_per_sec": 126.64819165061179,
+            "cache_hits": 20,
+            "feasible": true,
+            "cost": 6628.84265852339,
+            "exact_cost": 6628.84265852339,
+            "gap": 8.646966605763872,
+            "verified": true,
+            "makespan": 1960.0764792975974,
+            "arm": "TONG"
+          }
+        ],
+        "mean": 6928.342183060803,
+        "best": 6335.1228471334925,
+        "median": 6809.51863816367,
+        "std": 479.41550378683627,
+        "evals": 2000.0,
+        "seconds": 20.005234149999886,
+        "gap": 8.74305114002873,
+        "verified": 10
+      }
+    ]
+  }
+}

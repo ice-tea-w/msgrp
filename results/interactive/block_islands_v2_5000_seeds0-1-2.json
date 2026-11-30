@@ -1,0 +1,1444 @@
+{
+  "runs": [
+    {
+      "algorithm": "block_islands_v2",
+      "best_cost": 10274.827343828067,
+      "best_sequence": [
+        74,
+        98,
+        35,
+        70,
+        8,
+        75,
+        49,
+        94,
+        28,
+        27,
+        25,
+        47,
+        68,
+        83,
+        88,
+        84,
+        85,
+        17,
+        4,
+        58,
+        38,
+        67,
+        36,
+        73,
+        59,
+        50,
+        97,
+        51,
+        15,
+        90,
+        9,
+        61,
+        1,
+        57,
+        16,
+        66,
+        81,
+        69,
+        93,
+        78,
+        96,
+        34,
+        32,
+        71,
+        76,
+        21,
+        43,
+        10,
+        37,
+        40,
+        87,
+        62,
+        92,
+        26,
+        65,
+        56,
+        46,
+        14,
+        33,
+        89,
+        12,
+        52,
+        54,
+        60,
+        95,
+        39,
+        63,
+        24,
+        91,
+        30,
+        86,
+        18,
+        23,
+        72,
+        45,
+        99,
+        22,
+        11,
+        7,
+        2,
+        44,
+        64,
+        41,
+        13,
+        6,
+        29,
+        82,
+        20,
+        53,
+        48,
+        79,
+        0,
+        55,
+        19,
+        77,
+        31,
+        42,
+        3,
+        80,
+        5
+      ],
+      "evaluations": 5000,
+      "cache_hits": 587,
+      "elapsed_sec": 26.905306000000564,
+      "budget": {
+        "max_evaluations": 5000,
+        "time_limit_s": null,
+        "max_attempts": 500000,
+        "seed": 0,
+        "label": "",
+        "evaluations": 5000,
+        "attempts": 5587,
+        "cache_hits": 587,
+        "elapsed_sec": 26.905308100002003
+      },
+      "history": [
+        [
+          1,
+          21125.47394362608
+        ],
+        [
+          2,
+          12010.185701336031
+        ],
+        [
+          10,
+          11916.50743007709
+        ],
+        [
+          11,
+          11702.71893118852
+        ],
+        [
+          51,
+          11661.673746206196
+        ],
+        [
+          53,
+          11506.258527197217
+        ],
+        [
+          149,
+          11493.14681184258
+        ],
+        [
+          426,
+          11313.276428663487
+        ],
+        [
+          579,
+          11186.337742307736
+        ],
+        [
+          580,
+          10876.24898841532
+        ],
+        [
+          581,
+          10824.67159981768
+        ],
+        [
+          724,
+          10822.17995743774
+        ],
+        [
+          812,
+          10666.077068816658
+        ],
+        [
+          1003,
+          10650.756156353693
+        ],
+        [
+          1359,
+          10441.58742674921
+        ],
+        [
+          1817,
+          10441.436862583087
+        ],
+        [
+          3077,
+          10384.448296865592
+        ],
+        [
+          3343,
+          10305.719546812086
+        ],
+        [
+          3606,
+          10286.03668184131
+        ],
+        [
+          4041,
+          10274.827343828067
+        ]
+      ],
+      "feasible": true,
+      "meta": {
+        "params": {
+          "name": "block_islands_v2",
+          "mutator": "mixed",
+          "orientation": "exact",
+          "acceptance": "elitist",
+          "sizing": "equal",
+          "initial_size": 2,
+          "min_size": 1,
+          "max_size": 20,
+          "max_islands": 10,
+          "pi_mode": "proxy",
+          "block_selection": "size",
+          "explore_ratio": 0.3,
+          "orient_every": 5,
+          "birth": true,
+          "revive": true,
+          "warmup_evals": 8,
+          "mutator_weights": {
+            "name": "mixed",
+            "explore": {
+              "insertion": 0.45,
+              "seam_move": 0.2,
+              "reverse": 0.15,
+              "segment_move": 0.12,
+              "adjacent_swap": 0.08
+            },
+            "exploit": {
+              "insertion": 0.45,
+              "adjacent_swap": 0.3,
+              "seam_move": 0.25
+            }
+          },
+          "runtime": {
+            "generations": 55,
+            "orientation_steps": 18,
+            "births": 0,
+            "revivals": 0,
+            "n_blocks": 10,
+            "n_pi_candidates": 10,
+            "initial_size": 10,
+            "slots": 100,
+            "degraded_reason": null,
+            "regime": "no_home",
+            "orientation_checks": 100,
+            "islands": [
+              {
+                "pi": [
+                  1,
+                  4,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 565,
+                "wins": 14,
+                "alive": true,
+                "best_cost": 10327.634386005637,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 561,
+                "wins": 5,
+                "alive": true,
+                "best_cost": 11087.09165594267,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 561,
+                "wins": 6,
+                "alive": true,
+                "best_cost": 10882.469404490856,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 561,
+                "wins": 7,
+                "alive": true,
+                "best_cost": 10409.177142764765,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7,
+                  6
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 561,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10274.827343828067,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  6,
+                  5,
+                  4,
+                  7,
+                  1,
+                  3,
+                  2,
+                  0,
+                  8,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 563,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10715.886562304162,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  6,
+                  8,
+                  7,
+                  1,
+                  5,
+                  4,
+                  9,
+                  3
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 560,
+                "wins": 5,
+                "alive": true,
+                "best_cost": 12122.203864999792,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  5,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 9,
+                "alive": true,
+                "best_cost": 10927.518617860966,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  7,
+                  6,
+                  1,
+                  2,
+                  8,
+                  0,
+                  9,
+                  4,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 14,
+                "alive": true,
+                "best_cost": 10895.900728236893,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  8,
+                  0,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 552,
+                "wins": 8,
+                "alive": true,
+                "best_cost": 11179.7982726802,
+                "strength": 1.0
+              }
+            ],
+            "final": {
+              "alive": 10,
+              "dead": 0,
+              "best": 10274.827343828067
+            }
+          },
+          "crossover_rate": 0.0,
+          "crossover_min_block": 3,
+          "max_full_blocks": 7,
+          "pi_enumeration": "full"
+        },
+        "objective": {
+          "objective": "total_cost",
+          "evaluations": 5000,
+          "attempts": 5587,
+          "cache_hits": 587,
+          "cache_size": 5000,
+          "best_cost": 10274.827343828067
+        }
+      }
+    },
+    {
+      "algorithm": "block_islands_v2",
+      "best_cost": 10576.725274897706,
+      "best_sequence": [
+        98,
+        74,
+        35,
+        8,
+        70,
+        75,
+        49,
+        94,
+        28,
+        27,
+        25,
+        68,
+        47,
+        83,
+        84,
+        88,
+        85,
+        17,
+        4,
+        58,
+        90,
+        15,
+        51,
+        97,
+        50,
+        59,
+        73,
+        36,
+        67,
+        38,
+        79,
+        0,
+        55,
+        19,
+        77,
+        31,
+        42,
+        3,
+        80,
+        5,
+        78,
+        93,
+        69,
+        81,
+        66,
+        16,
+        57,
+        1,
+        61,
+        9,
+        71,
+        96,
+        34,
+        32,
+        76,
+        21,
+        43,
+        10,
+        40,
+        37,
+        89,
+        33,
+        65,
+        26,
+        92,
+        46,
+        56,
+        14,
+        62,
+        87,
+        95,
+        39,
+        63,
+        24,
+        91,
+        30,
+        60,
+        54,
+        52,
+        12,
+        2,
+        11,
+        7,
+        22,
+        99,
+        45,
+        72,
+        18,
+        23,
+        86,
+        82,
+        29,
+        6,
+        13,
+        41,
+        64,
+        44,
+        48,
+        53,
+        20
+      ],
+      "evaluations": 5000,
+      "cache_hits": 552,
+      "elapsed_sec": 26.324714499991387,
+      "budget": {
+        "max_evaluations": 5000,
+        "time_limit_s": null,
+        "max_attempts": 500000,
+        "seed": 1,
+        "label": "",
+        "evaluations": 5000,
+        "attempts": 5552,
+        "cache_hits": 552,
+        "elapsed_sec": 26.32471609998902
+      },
+      "history": [
+        [
+          1,
+          21125.47394362608
+        ],
+        [
+          2,
+          12010.185701336031
+        ],
+        [
+          42,
+          11872.459097558916
+        ],
+        [
+          43,
+          11858.652243393048
+        ],
+        [
+          51,
+          11661.673746206196
+        ],
+        [
+          149,
+          11530.622768858657
+        ],
+        [
+          580,
+          11171.223077861046
+        ],
+        [
+          582,
+          11051.464949572164
+        ],
+        [
+          583,
+          11040.376002542886
+        ],
+        [
+          626,
+          11034.131325265931
+        ],
+        [
+          1660,
+          10995.184511306965
+        ],
+        [
+          1844,
+          10992.397556675118
+        ],
+        [
+          2435,
+          10816.385350820787
+        ],
+        [
+          2629,
+          10776.336269247979
+        ],
+        [
+          2886,
+          10715.331694174633
+        ],
+        [
+          3795,
+          10642.567775346237
+        ],
+        [
+          3820,
+          10624.516509406143
+        ],
+        [
+          4630,
+          10616.129258489398
+        ],
+        [
+          4730,
+          10576.725274897706
+        ]
+      ],
+      "feasible": true,
+      "meta": {
+        "params": {
+          "name": "block_islands_v2",
+          "mutator": "mixed",
+          "orientation": "exact",
+          "acceptance": "elitist",
+          "sizing": "equal",
+          "initial_size": 2,
+          "min_size": 1,
+          "max_size": 20,
+          "max_islands": 10,
+          "pi_mode": "proxy",
+          "block_selection": "size",
+          "explore_ratio": 0.3,
+          "orient_every": 5,
+          "birth": true,
+          "revive": true,
+          "warmup_evals": 8,
+          "mutator_weights": {
+            "name": "mixed",
+            "explore": {
+              "insertion": 0.45,
+              "seam_move": 0.2,
+              "reverse": 0.15,
+              "segment_move": 0.12,
+              "adjacent_swap": 0.08
+            },
+            "exploit": {
+              "insertion": 0.45,
+              "adjacent_swap": 0.3,
+              "seam_move": 0.25
+            }
+          },
+          "runtime": {
+            "generations": 55,
+            "orientation_steps": 21,
+            "births": 0,
+            "revivals": 0,
+            "n_blocks": 10,
+            "n_pi_candidates": 10,
+            "initial_size": 10,
+            "slots": 100,
+            "degraded_reason": null,
+            "regime": "no_home",
+            "orientation_checks": 100,
+            "islands": [
+              {
+                "pi": [
+                  1,
+                  4,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 561,
+                "wins": 8,
+                "alive": true,
+                "best_cost": 11060.924739620941,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 562,
+                "wins": 9,
+                "alive": true,
+                "best_cost": 10576.725274897706,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 562,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10616.129258489398,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 5,
+                "alive": true,
+                "best_cost": 10974.097433517034,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7,
+                  6
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 554,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10624.516509406143,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  6,
+                  5,
+                  4,
+                  7,
+                  1,
+                  3,
+                  2,
+                  0,
+                  8,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 554,
+                "wins": 9,
+                "alive": true,
+                "best_cost": 10817.697224998823,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  6,
+                  8,
+                  7,
+                  1,
+                  5,
+                  4,
+                  9,
+                  3
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 9,
+                "alive": true,
+                "best_cost": 11864.357027118633,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  5,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 553,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10827.071791700784,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  7,
+                  6,
+                  1,
+                  2,
+                  8,
+                  0,
+                  9,
+                  4,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 13,
+                "alive": true,
+                "best_cost": 11591.101318541421,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  8,
+                  0,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 552,
+                "wins": 16,
+                "alive": true,
+                "best_cost": 11092.784398143844,
+                "strength": 1.0
+              }
+            ],
+            "final": {
+              "alive": 10,
+              "dead": 0,
+              "best": 10576.725274897706
+            }
+          },
+          "crossover_rate": 0.0,
+          "crossover_min_block": 3,
+          "max_full_blocks": 7,
+          "pi_enumeration": "full"
+        },
+        "objective": {
+          "objective": "total_cost",
+          "evaluations": 5000,
+          "attempts": 5552,
+          "cache_hits": 552,
+          "cache_size": 5000,
+          "best_cost": 10576.725274897706
+        }
+      }
+    },
+    {
+      "algorithm": "block_islands_v2",
+      "best_cost": 10480.327654114153,
+      "best_sequence": [
+        98,
+        74,
+        35,
+        8,
+        49,
+        75,
+        70,
+        94,
+        28,
+        27,
+        25,
+        47,
+        68,
+        83,
+        88,
+        85,
+        84,
+        17,
+        4,
+        58,
+        38,
+        67,
+        36,
+        73,
+        59,
+        50,
+        97,
+        15,
+        90,
+        51,
+        9,
+        61,
+        1,
+        57,
+        16,
+        66,
+        81,
+        69,
+        93,
+        78,
+        96,
+        34,
+        32,
+        71,
+        76,
+        21,
+        43,
+        10,
+        37,
+        40,
+        87,
+        62,
+        92,
+        65,
+        26,
+        56,
+        46,
+        14,
+        33,
+        89,
+        12,
+        52,
+        54,
+        95,
+        39,
+        63,
+        24,
+        91,
+        30,
+        60,
+        86,
+        18,
+        72,
+        23,
+        45,
+        22,
+        99,
+        11,
+        7,
+        2,
+        20,
+        53,
+        48,
+        44,
+        64,
+        41,
+        13,
+        82,
+        6,
+        29,
+        79,
+        0,
+        55,
+        19,
+        77,
+        31,
+        42,
+        3,
+        80,
+        5
+      ],
+      "evaluations": 5000,
+      "cache_hits": 558,
+      "elapsed_sec": 26.20189160000882,
+      "budget": {
+        "max_evaluations": 5000,
+        "time_limit_s": null,
+        "max_attempts": 500000,
+        "seed": 2,
+        "label": "",
+        "evaluations": 5000,
+        "attempts": 5558,
+        "cache_hits": 558,
+        "elapsed_sec": 26.20189210001263
+      },
+      "history": [
+        [
+          1,
+          21125.47394362608
+        ],
+        [
+          2,
+          12010.185701336031
+        ],
+        [
+          14,
+          11945.49085935633
+        ],
+        [
+          32,
+          11831.460954624648
+        ],
+        [
+          51,
+          11661.673746206196
+        ],
+        [
+          53,
+          11434.366174291932
+        ],
+        [
+          576,
+          11343.542782172655
+        ],
+        [
+          578,
+          11042.564355821727
+        ],
+        [
+          579,
+          11020.258200266762
+        ],
+        [
+          1051,
+          10992.955371176327
+        ],
+        [
+          1168,
+          10914.526803496821
+        ],
+        [
+          1358,
+          10885.415126878974
+        ],
+        [
+          2537,
+          10860.35218530885
+        ],
+        [
+          2891,
+          10784.304512603196
+        ],
+        [
+          2994,
+          10718.751785439506
+        ],
+        [
+          3258,
+          10702.861302605223
+        ],
+        [
+          4038,
+          10667.254645208288
+        ],
+        [
+          4193,
+          10575.010244528034
+        ],
+        [
+          4555,
+          10572.273604340851
+        ],
+        [
+          4812,
+          10517.118996854137
+        ],
+        [
+          4928,
+          10480.327654114153
+        ]
+      ],
+      "feasible": true,
+      "meta": {
+        "params": {
+          "name": "block_islands_v2",
+          "mutator": "mixed",
+          "orientation": "exact",
+          "acceptance": "elitist",
+          "sizing": "equal",
+          "initial_size": 2,
+          "min_size": 1,
+          "max_size": 20,
+          "max_islands": 10,
+          "pi_mode": "proxy",
+          "block_selection": "size",
+          "explore_ratio": 0.3,
+          "orient_every": 5,
+          "birth": true,
+          "revive": true,
+          "warmup_evals": 8,
+          "mutator_weights": {
+            "name": "mixed",
+            "explore": {
+              "insertion": 0.45,
+              "seam_move": 0.2,
+              "reverse": 0.15,
+              "segment_move": 0.12,
+              "adjacent_swap": 0.08
+            },
+            "exploit": {
+              "insertion": 0.45,
+              "adjacent_swap": 0.3,
+              "seam_move": 0.25
+            }
+          },
+          "runtime": {
+            "generations": 55,
+            "orientation_steps": 24,
+            "births": 0,
+            "revivals": 0,
+            "n_blocks": 10,
+            "n_pi_candidates": 10,
+            "initial_size": 10,
+            "slots": 100,
+            "degraded_reason": null,
+            "regime": "no_home",
+            "orientation_checks": 100,
+            "islands": [
+              {
+                "pi": [
+                  1,
+                  4,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 563,
+                "wins": 10,
+                "alive": true,
+                "best_cost": 10836.886252893142,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 564,
+                "wins": 12,
+                "alive": true,
+                "best_cost": 10517.118996854137,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 563,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10991.886840825417,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  3,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 554,
+                "wins": 5,
+                "alive": true,
+                "best_cost": 11010.160606218884,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  8,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4,
+                  7,
+                  6
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10480.327654114153,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  6,
+                  5,
+                  4,
+                  7,
+                  1,
+                  3,
+                  2,
+                  0,
+                  8,
+                  9
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 554,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 10628.806226196559,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  0,
+                  6,
+                  8,
+                  7,
+                  1,
+                  5,
+                  4,
+                  9,
+                  3
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 552,
+                "wins": 7,
+                "alive": true,
+                "best_cost": 11838.384960565281,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  5,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1,
+                  2,
+                  0,
+                  8
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 8,
+                "alive": true,
+                "best_cost": 11126.66843061661,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  3,
+                  7,
+                  6,
+                  1,
+                  2,
+                  8,
+                  0,
+                  9,
+                  4,
+                  5
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 551,
+                "wins": 11,
+                "alive": true,
+                "best_cost": 11699.03810214118,
+                "strength": 1.0
+              },
+              {
+                "pi": [
+                  2,
+                  8,
+                  0,
+                  7,
+                  6,
+                  9,
+                  5,
+                  3,
+                  1,
+                  4
+                ],
+                "size": 10,
+                "members": 10,
+                "evals": 554,
+                "wins": 13,
+                "alive": true,
+                "best_cost": 10999.262661786195,
+                "strength": 1.0
+              }
+            ],
+            "final": {
+              "alive": 10,
+              "dead": 0,
+              "best": 10480.327654114153
+            }
+          },
+          "crossover_rate": 0.0,
+          "crossover_min_block": 3,
+          "max_full_blocks": 7,
+          "pi_enumeration": "full"
+        },
+        "objective": {
+          "objective": "total_cost",
+          "evaluations": 5000,
+          "attempts": 5558,
+          "cache_hits": 558,
+          "cache_size": 5000,
+          "best_cost": 10480.327654114153
+        }
+      }
+    }
+  ]
+}

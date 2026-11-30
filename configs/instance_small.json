@@ -1,0 +1,18 @@
+{
+  "name": "small_6",
+  "seed": 7,
+  "cup_layout": "legacy_spiral",
+  "n_groups": 2,
+  "cup_cols": 2,
+  "cup_rows": 2,
+  "cup_spacing_x": 40.0,
+  "cup_spacing_y": 40.0,
+  "tcp": [0.0, 0.0, 200.0],
+  "part_layout": "numpy_uniform",
+  "n_parts": 6,
+  "field_size": [300.0, 300.0],
+  "home": [-200.0, 0.0, 200.0],
+  "meta": {
+    "note": "微型实例，供冒烟测试与自认证脚本使用。"
+  }
+}

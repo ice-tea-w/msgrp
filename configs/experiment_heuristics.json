@@ -1,0 +1,32 @@
+{
+  "name": "heuristics_comparison",
+  "tag": "heuristics",
+  "instance_path": "data/legacy_30.json",
+  "cost_model": "euclidean",
+  "regime": "per_round",
+  "clusterer": "sequential",
+  "algorithms": [
+    "random_restart",
+    "nearest_neighbour",
+    "insertion_local_search",
+    "abc",
+    "ga",
+    "aco",
+    "tong",
+    "dutta",
+    "hga",
+    "vrdabc",
+    "aedga"
+  ],
+  "seeds": [0, 1, 2],
+  "max_evaluations": 500,
+  "time_limit_s": null,
+  "bound": "mst_relaxation",
+  "compute_bound": true,
+  "reevaluate_exact": true,
+  "verify": true,
+  "output_dir": "results",
+  "meta": {
+    "note": "十个搜索算法的横向对比（固定评估次数口径）。默认 500 次评估便于快速复跑；论文级实验请用 --evals 20000 并配合 configs/experiment_equal_compute.json 的等算力口径。所有算法共用同一套统一记账，报告值 = 预算内被评估过的最优解。"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_60.json",
+  "instance_name": "one_pass_60",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "AEDGA",
+      "algorithm": "aedga",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "AEDGA",
+        "algorithm": "aedga",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 197.61945299999934,
+            "evaluations": 2000,
+            "evals_per_sec": 10.120461167352826,
+            "cache_hits": 331,
+            "feasible": true,
+            "cost": 5820.253205938233,
+            "exact_cost": 5820.253205938233,
+            "gap": 7.560046909503928,
+            "verified": true,
+            "makespan": 1527.1626320884272,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 149.0188835000008,
+            "evaluations": 2000,
+            "evals_per_sec": 13.421117867924364,
+            "cache_hits": 301,
+            "feasible": true,
+            "cost": 6263.45627877694,
+            "exact_cost": 6263.45627877694,
+            "gap": 7.1126171071184165,
+            "verified": true,
+            "makespan": 1457.0590715005378,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 184.5279644000002,
+            "evaluations": 2000,
+            "evals_per_sec": 10.838465630415842,
+            "cache_hits": 288,
+            "feasible": true,
+            "cost": 5520.837330948796,
+            "exact_cost": 5520.837330948796,
+            "gap": 7.257475137329599,
+            "verified": true,
+            "makespan": 1340.2820647105832,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 147.67340799999874,
+            "evaluations": 2000,
+            "evals_per_sec": 13.543399770390733,
+            "cache_hits": 286,
+            "feasible": true,
+            "cost": 5970.155261534151,
+            "exact_cost": 5970.155261534151,
+            "gap": 6.504959719353988,
+            "verified": true,
+            "makespan": 1356.4211536628138,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 139.46588520000296,
+            "evaluations": 2000,
+            "evals_per_sec": 14.340424521250288,
+            "cache_hits": 296,
+            "feasible": true,
+            "cost": 5891.718443692596,
+            "exact_cost": 5891.718443692596,
+            "gap": 7.01615579711414,
+            "verified": true,
+            "makespan": 1629.9764346641732,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 5,
+            "elapsed_sec": 137.9021500000017,
+            "evaluations": 2000,
+            "evals_per_sec": 14.503037117260138,
+            "cache_hits": 300,
+            "feasible": true,
+            "cost": 5804.534823690034,
+            "exact_cost": 5804.534823690034,
+            "gap": 6.462005039635742,
+            "verified": true,
+            "makespan": 1464.5909832956208,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 6,
+            "elapsed_sec": 148.80273500000112,
+            "evaluations": 2000,
+            "evals_per_sec": 13.440613171525275,
+            "cache_hits": 273,
+            "feasible": true,
+            "cost": 6095.459263313748,
+            "exact_cost": 6095.459263313748,
+            "gap": 7.736410955771904,
+            "verified": true,
+            "makespan": 1529.216821215473,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 7,
+            "elapsed_sec": 108.82169609999983,
+            "evaluations": 2000,
+            "evals_per_sec": 18.378687997677726,
+            "cache_hits": 302,
+            "feasible": true,
+            "cost": 6158.025599623448,
+            "exact_cost": 6158.025599623448,
+            "gap": 8.142305119805698,
+            "verified": true,
+            "makespan": 1740.6536878713382,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 8,
+            "elapsed_sec": 128.9516435000005,
+            "evaluations": 2000,
+            "evals_per_sec": 15.509689878438751,
+            "cache_hits": 305,
+            "feasible": true,
+            "cost": 6495.711010489938,
+            "exact_cost": 6495.711010489938,
+            "gap": 7.01795208964212,
+            "verified": true,
+            "makespan": 1520.065052450138,
+            "arm": "AEDGA"
+          },
+          {
+            "algorithm": "aedga",
+            "params": {},
+            "seed": 9,
+            "elapsed_sec": 95.33561290000216,
+            "evaluations": 2000,
+            "evals_per_sec": 20.97851935034819,
+            "cache_hits": 277,
+            "feasible": true,
+            "cost": 5457.622774862815,
+            "exact_cost": 5457.622774862815,
+            "gap": 5.911186864191181,
+            "verified": true,
+            "makespan": 1395.1519810046655,
+            "arm": "AEDGA"
+          }
+        ],
+        "mean": 5947.77739928707,
+        "best": 5457.622774862815,
+        "median": 5930.936852613373,
+        "std": 304.7707735856713,
+        "evals": 2000.0,
+        "seconds": 143.81194316000074,
+        "gap": 7.072111473946672,
+        "verified": 10
+      }
+    ]
+  }
+}

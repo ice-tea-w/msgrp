@@ -1,0 +1,35 @@
+{
+  "name": "equal_compute",
+  "tag": "equal_compute",
+  "instance_path": "data/legacy_30.json",
+  "cost_model": "euclidean",
+  "regime": "per_round",
+  "clusterer": "sequential",
+  "variants": [
+    {
+      "name": "V0_dp_hu",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "dp", "group_solver": "hungarian" }
+      }
+    },
+    {
+      "name": "V1_greedy_hu",
+      "assigner": {
+        "name": "local_dp_hungarian",
+        "params": { "local_solver": "greedy", "group_solver": "hungarian" }
+      }
+    }
+  ],
+  "algorithms": ["nearest_neighbour", "insertion_local_search"],
+  "seeds": [0, 1, 2, 3, 4],
+  "max_evaluations": null,
+  "time_limit_s": 60.0,
+  "bound": "mst_relaxation",
+  "compute_bound": true,
+  "verify": true,
+  "output_dir": "results",
+  "meta": {
+    "note": "等 CPU 时间口径。精确内层求解器的单次评估成本是贪心的数倍，因此结论可能与固定评估次数口径不同。"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_60.json",
+  "instance_name": "one_pass_60",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "DUTTA",
+      "algorithm": "dutta",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "DUTTA",
+        "algorithm": "dutta",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 140.48912589999964,
+            "evaluations": 2000,
+            "evals_per_sec": 14.235977248684733,
+            "cache_hits": 335,
+            "feasible": true,
+            "cost": 6633.773087051466,
+            "exact_cost": 6633.773087051466,
+            "gap": 8.922084830490679,
+            "verified": true,
+            "makespan": 1771.8353084875098,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 129.56771810000282,
+            "evaluations": 2000,
+            "evals_per_sec": 15.435943685111148,
+            "cache_hits": 317,
+            "feasible": true,
+            "cost": 6694.015069249462,
+            "exact_cost": 6694.015069249462,
+            "gap": 9.012188313061124,
+            "verified": true,
+            "makespan": 1754.3881105359992,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 109.67507710000064,
+            "evaluations": 2000,
+            "evals_per_sec": 18.23568355622326,
+            "cache_hits": 332,
+            "feasible": true,
+            "cost": 6571.003755094665,
+            "exact_cost": 6571.003755094665,
+            "gap": 8.828201209773495,
+            "verified": true,
+            "makespan": 1561.6517681232986,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 134.24212470000202,
+            "evaluations": 2000,
+            "evals_per_sec": 14.898453108288518,
+            "cache_hits": 325,
+            "feasible": true,
+            "cost": 6686.040569203145,
+            "exact_cost": 6686.040569203145,
+            "gap": 8.343298680898407,
+            "verified": true,
+            "makespan": 2128.114414207981,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 125.80039179999949,
+            "evaluations": 2000,
+            "evals_per_sec": 15.898201677937923,
+            "cache_hits": 332,
+            "feasible": true,
+            "cost": 6626.2102142199055,
+            "exact_cost": 6626.2102142199055,
+            "gap": 9.575474027859263,
+            "verified": true,
+            "makespan": 1491.7793841399514,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 5,
+            "elapsed_sec": 100.30048119999992,
+            "evaluations": 2000,
+            "evals_per_sec": 19.940083796926007,
+            "cache_hits": 361,
+            "feasible": true,
+            "cost": 6910.382050031698,
+            "exact_cost": 6910.382050031698,
+            "gap": 8.656801035573174,
+            "verified": true,
+            "makespan": 1729.0546357028736,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 6,
+            "elapsed_sec": 104.22831980000046,
+            "evaluations": 2000,
+            "evals_per_sec": 19.188642816441057,
+            "cache_hits": 333,
+            "feasible": true,
+            "cost": 6849.377742572058,
+            "exact_cost": 6849.377742572058,
+            "gap": 9.07361582095938,
+            "verified": true,
+            "makespan": 1914.7935057408106,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 7,
+            "elapsed_sec": 106.38950399999885,
+            "evaluations": 2000,
+            "evals_per_sec": 18.798846923847126,
+            "cache_hits": 341,
+            "feasible": true,
+            "cost": 7060.707282135026,
+            "exact_cost": 7060.707282135026,
+            "gap": 8.909564452196209,
+            "verified": true,
+            "makespan": 1772.510041222469,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 8,
+            "elapsed_sec": 104.34203940000225,
+            "evaluations": 2000,
+            "evals_per_sec": 19.167729627488544,
+            "cache_hits": 323,
+            "feasible": true,
+            "cost": 6755.571255582096,
+            "exact_cost": 6755.571255582096,
+            "gap": 7.06927222541045,
+            "verified": true,
+            "makespan": 1653.6419267462566,
+            "arm": "DUTTA"
+          },
+          {
+            "algorithm": "dutta",
+            "params": {},
+            "seed": 9,
+            "elapsed_sec": 93.47542379999868,
+            "evaluations": 2000,
+            "evals_per_sec": 21.395998206750342,
+            "cache_hits": 351,
+            "feasible": true,
+            "cost": 6396.237857606074,
+            "exact_cost": 6396.237857606074,
+            "gap": 7.222667376095356,
+            "verified": true,
+            "makespan": 1517.3538514788588,
+            "arm": "DUTTA"
+          }
+        ],
+        "mean": 6718.331888274559,
+        "best": 6396.237857606074,
+        "median": 6690.027819226303,
+        "std": 177.59074735087216,
+        "evals": 2000.0,
+        "seconds": 114.85102058000048,
+        "gap": 8.561316797231754,
+        "verified": 10
+      }
+    ]
+  }
+}

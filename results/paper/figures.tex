@@ -1,0 +1,77 @@
+% IEEE 论文插图片段（T-ASE / RA-L）
+% 使用：\usepackage{graphicx}，并把本文件 \input 到正文，或用其中的 figure 环境。
+% 图片路径相对 results/paper/；若从论文根目录编译，请把 graphicspath 指到 results/paper。
+
+% TODO: fig1_convergence 尚未生成（缺 results/paper/convergence_k10.json）。
+% 先运行 scripts/collect_convergence.py，再取消下面的注释。
+% \begin{figure}[t]
+%   \centering
+%   \includegraphics[width=\columnwidth]{fig1_convergence.pdf}
+%   \caption{Anytime performance on the $K{=}10$ instance (100 parts): best exact cost
+%   versus the number of exact evaluations. Lines are means over seeds; shaded bands
+%   show the min--max envelope.}
+%   \label{fig:convergence}
+% \end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig2_box_5000.pdf}
+  \caption{Distribution of the final exact cost over ten seeds at 5{,}000 evaluations
+  ($K{=}10$). Boxes show the interquartile range; dots are individual seeds.}
+  \label{fig:box}
+\end{figure}
+
+% TODO: 当前 fig3_cd 不是合法的 Nemenyi clique 图（所有线都拉到最右端，
+% 没有画“不显著组”的横条）。修好 clique 或改用配对 Wilcoxon 表后再启用。
+% \begin{figure}[t]
+%   \centering
+%   \includegraphics[width=\columnwidth]{fig3_cd_5000.pdf}
+%   \caption{Critical-difference diagram for the Friedman--Nemenyi test at 5{,}000
+%   evaluations ($N{=}10$ seeds). Algorithms connected by a bar are not significantly
+%   different at the 5\% level.}
+%   \label{fig:cd}
+% \end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig4_runtime_5000.pdf}
+  \caption{Wall-clock time at a fixed budget of 5{,}000 exact evaluations (log scale).
+  Numbers above the bars report the evaluations actually completed.}
+  \label{fig:runtime}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig5_instance.pdf}
+  \caption{The continuous no-home TCP trajectory of a BOIS solution on the $K{=}10$
+  instance (100 parts, $Z\approx 10{,}400$). Each color is one round; thick dashed
+  segments are seams, annotated with their costs. No home-return edges are drawn.}
+  \label{fig:instance}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig7_seam_concept.pdf}
+  \caption{Seam decomposition on the 60-part $K{=}5$ instance ($Z=4{,}715$).
+  (a) Parts colored by block; stars mark each block's head/tail endpoints.
+  (b) Continuous TCP path; black dashed segments are the seams between blocks
+  ($\sum$ seam $=401.7$, $8.5\%$ of $Z$).}
+  \label{fig:seam}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig6_architecture.pdf}
+  \caption{Architecture of the evaluation and search pipeline. All searchers operate on
+  part permutations; rounds are produced by the clusterer and suction cups are assigned
+  exactly by the bitmask DP and the Hungarian algorithm. BOIS (ours) additionally
+  searches over block orders as islands.}
+  \label{fig:architecture}
+\end{figure*}
+
+% TikZ 版本（投稿要求矢量图且允许 TikZ 时用这个替换上面的 figure*）：
+% \begin{figure*}[t]
+%   \centering
+%   \input{fig6_architecture.tex}
+%   \caption{...}
+% \end{figure*}

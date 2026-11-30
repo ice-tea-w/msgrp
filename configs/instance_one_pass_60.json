@@ -1,0 +1,37 @@
+{
+  "name": "one_pass_60",
+  "seed": 42,
+  "cup_layout": "legacy_spiral",
+  "cup_layout_params": {},
+  "n_groups": 5,
+  "cup_cols": 4,
+  "cup_rows": 3,
+  "cup_spacing_x": 40.0,
+  "cup_spacing_y": 40.0,
+  "group_centers": null,
+  "tcp": [0.0, 0.0, 200.0],
+  "cup_z_offset": 0.0,
+  "part_layout": "numpy_uniform",
+  "part_layout_params": {},
+  "parts_per_group": null,
+  "n_parts": 60,
+  "field_size": [600.0, 500.0],
+  "demand_cups": 1,
+  "part_z": 0.0,
+  "motion": {
+    "v_linear": 169.7056274847714,
+    "v_angular": 0.6283185307179586,
+    "a_linear": 200.0,
+    "a_angular": 1.2566370614359172,
+    "t_suction": 0.0,
+    "t_release": 0.0,
+    "safety_height": 0.0,
+    "extra": {}
+  },
+  "home": [-350.0, 0.0, 200.0],
+  "forbidden_rule": "none",
+  "forbidden_params": {},
+  "meta": {
+    "note": "一次性抓取口径的基准实例：60 个零件 / 5 组 x 12 吸盘（即 n_parts = n_cups）。按组分配后每个片段恰好 12 个零件，片段与吸盘组构成双射。"
+  }
+}

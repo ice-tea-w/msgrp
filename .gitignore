@@ -1,0 +1,32 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# ---- Local toolchain / downloaded packages (hundreds of MB) ----
+.tools/
+.pkgs/
+.pip-tmp/
+.idea/
+.vscode/
+
+# ---- Scratch ----
+_tmp_*
+*.log
+tests/_tmp/
+.tmp/
+
+# ---- Third-party papers (not redistributable) ----
+paper_pdfs/
+
+# ---- Transient caches inside committed result folders ----
+results/**/__pycache__/
+
+# NOTE: results/ is committed on purpose — the figures, the per-seed JSON and
+# the REPORT.md files are the evidence behind every number in README.md.

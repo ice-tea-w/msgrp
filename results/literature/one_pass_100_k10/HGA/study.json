@@ -1,0 +1,118 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "HGA",
+      "algorithm": "hga",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "HGA",
+        "algorithm": "hga",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "hga",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 111.65020020000156,
+            "evaluations": 2000,
+            "evals_per_sec": 17.913089241374884,
+            "cache_hits": 9,
+            "feasible": true,
+            "cost": 14335.146995550365,
+            "exact_cost": 14335.146995550365,
+            "gap": 4.448622378890257,
+            "verified": true,
+            "makespan": 2158.8828100136807,
+            "arm": "HGA"
+          },
+          {
+            "algorithm": "hga",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 160.88065599999754,
+            "evaluations": 2000,
+            "evals_per_sec": 12.431575366028037,
+            "cache_hits": 9,
+            "feasible": true,
+            "cost": 13938.31941823545,
+            "exact_cost": 13938.31941823545,
+            "gap": 5.198613170339019,
+            "verified": true,
+            "makespan": 1659.4305691761033,
+            "arm": "HGA"
+          },
+          {
+            "algorithm": "hga",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 95.23257250000097,
+            "evaluations": 2000,
+            "evals_per_sec": 21.00121783437048,
+            "cache_hits": 8,
+            "feasible": true,
+            "cost": 14221.157486953038,
+            "exact_cost": 14221.157486953038,
+            "gap": 4.773141304305234,
+            "verified": true,
+            "makespan": 2133.5674817398035,
+            "arm": "HGA"
+          },
+          {
+            "algorithm": "hga",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 104.72191000000021,
+            "evaluations": 2000,
+            "evals_per_sec": 19.09820017606627,
+            "cache_hits": 9,
+            "feasible": true,
+            "cost": 13390.974943979929,
+            "exact_cost": 13390.974943979929,
+            "gap": 4.267881350585041,
+            "verified": true,
+            "makespan": 1929.0175972313095,
+            "arm": "HGA"
+          },
+          {
+            "algorithm": "hga",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 118.5434662000007,
+            "evaluations": 2000,
+            "evals_per_sec": 16.871448626495354,
+            "cache_hits": 4,
+            "feasible": true,
+            "cost": 13544.936520273148,
+            "exact_cost": 13544.936520273148,
+            "gap": 5.122879206557923,
+            "verified": true,
+            "makespan": 1699.0078254620455,
+            "arm": "HGA"
+          }
+        ],
+        "mean": 13886.107072998386,
+        "best": 13390.974943979929,
+        "median": 13938.31941823545,
+        "std": 368.28655478174056,
+        "evals": 2000.0,
+        "seconds": 118.20576098000019,
+        "gap": 4.762227482135495,
+        "verified": 5
+      }
+    ]
+  }
+}

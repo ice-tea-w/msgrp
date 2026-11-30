@@ -1,0 +1,836 @@
+{
+  "name": "smoke",
+  "tag": "smoke",
+  "executed_at": "2026-10-20 15:48:37",
+  "elapsed_sec": 0.1200185000016063,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "config": {
+    "name": "smoke",
+    "instance": {
+      "name": "small_6",
+      "seed": 7,
+      "cup_layout": "legacy_spiral",
+      "n_groups": 2,
+      "cup_cols": 2,
+      "cup_rows": 2,
+      "part_layout": "numpy_uniform",
+      "n_parts": 6,
+      "field_size": [
+        300.0,
+        300.0
+      ],
+      "home": [
+        -200.0,
+        0.0,
+        200.0
+      ]
+    },
+    "instance_path": null,
+    "home": null,
+    "cost_model": "euclidean",
+    "regime": "per_round",
+    "clusterer": "sequential",
+    "orderer": null,
+    "assigner": null,
+    "variants": [],
+    "algorithms": [
+      "random_restart",
+      "nearest_neighbour",
+      "insertion_local_search"
+    ],
+    "algorithm_params": {},
+    "seeds": [
+      0,
+      1
+    ],
+    "max_evaluations": 40,
+    "time_limit_s": null,
+    "bound": "mst_relaxation",
+    "compute_bound": true,
+    "reevaluate_exact": true,
+    "verify": true,
+    "output_dir": "results/run/smoke",
+    "tag": "smoke",
+    "meta": {}
+  },
+  "instance": {
+    "name": "small_6",
+    "n_parts": 6,
+    "n_cups": 8,
+    "n_groups": 2,
+    "group_sizes": [
+      4,
+      4
+    ],
+    "capacity": 4,
+    "min_rounds": 2,
+    "home": [
+      -200.0,
+      0.0,
+      200.0
+    ],
+    "forbidden_pairs": 0,
+    "max_demand_cups": 1,
+    "field_size": [
+      300.0,
+      300.0
+    ]
+  },
+  "runs": [
+    {
+      "variant": "default",
+      "algorithm": "random_restart",
+      "algorithm_spec": {
+        "name": "random_restart"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 1548.581217949219,
+      "makespan": 822.85728347647,
+      "evaluations": 40,
+      "cache_hits": 1,
+      "elapsed_sec": 0.021340999999665655,
+      "best_sequence": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        5
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 0,
+        "label": "default/random_restart@0",
+        "evaluations": 40,
+        "attempts": 41,
+        "cache_hits": 1,
+        "elapsed_sec": 0.02134250000017346
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "cup_ids": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cost": 822.85728347647
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            4,
+            5
+          ],
+          "cup_ids": [
+            6,
+            4
+          ],
+          "cost": 725.7239344727492
+        }
+      ],
+      "cost_detail": {
+        "entry": 548.7058708764224,
+        "internal": 358.33528175331435,
+        "connection": 0.0,
+        "exit": 641.5400653194824,
+        "suction": 0.0,
+        "total": 1548.581217949219
+      },
+      "balance": {
+        "makespan": 822.85728347647,
+        "balance_ratio": 1.0627240908503037,
+        "round_costs": [
+          822.85728347647,
+          725.7239344727492
+        ]
+      },
+      "exact_cost": 1548.581217949219,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1548.581217949219,
+        "recomputed_total": 1548.581217949219,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1240.7214582099027,
+        "valid": true,
+        "per_round": [
+          582.3118302551723,
+          658.4096279547305
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.2481296327247314,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "random_restart",
+      "algorithm_spec": {
+        "name": "random_restart"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 1503.8112565608603,
+      "makespan": 778.0873220881113,
+      "evaluations": 40,
+      "cache_hits": 2,
+      "elapsed_sec": 0.02151159999993979,
+      "best_sequence": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 1,
+        "label": "default/random_restart@1",
+        "evaluations": 40,
+        "attempts": 42,
+        "cache_hits": 2,
+        "elapsed_sec": 0.02151340000273194
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "cup_ids": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cost": 778.0873220881113
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            4,
+            5
+          ],
+          "cup_ids": [
+            6,
+            4
+          ],
+          "cost": 725.7239344727492
+        }
+      ],
+      "cost_detail": {
+        "entry": 548.7058708764224,
+        "internal": 312.10509077071384,
+        "connection": 0.0,
+        "exit": 643.0002949137242,
+        "suction": 0.0,
+        "total": 1503.8112565608603
+      },
+      "balance": {
+        "makespan": 778.0873220881113,
+        "balance_ratio": 1.034820451959586,
+        "round_costs": [
+          778.0873220881113,
+          725.7239344727492
+        ]
+      },
+      "exact_cost": 1503.8112565608603,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1503.8112565608603,
+        "recomputed_total": 1503.8112565608603,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1240.7214582099027,
+        "valid": true,
+        "per_round": [
+          582.3118302551723,
+          658.4096279547305
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.2120458194787251,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "nearest_neighbour",
+      "algorithm_spec": {
+        "name": "nearest_neighbour"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 1497.2317152465268,
+      "makespan": 771.5077807737777,
+      "evaluations": 40,
+      "cache_hits": 3,
+      "elapsed_sec": 0.021897099999478087,
+      "best_sequence": [
+        3,
+        0,
+        2,
+        1,
+        5,
+        4
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 0,
+        "label": "default/nearest_neighbour@0",
+        "evaluations": 40,
+        "attempts": 43,
+        "cache_hits": 3,
+        "elapsed_sec": 0.021897800001170253
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cup_ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cost": 771.5077807737777
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            5,
+            4
+          ],
+          "cup_ids": [
+            4,
+            6
+          ],
+          "cost": 725.7239344727492
+        }
+      ],
+      "cost_detail": {
+        "entry": 582.3121103293754,
+        "internal": 296.0651126258537,
+        "connection": 0.0,
+        "exit": 618.8544922912978,
+        "suction": 0.0,
+        "total": 1497.2317152465268
+      },
+      "balance": {
+        "makespan": 771.5077807737777,
+        "balance_ratio": 1.030578998450811,
+        "round_costs": [
+          771.5077807737777,
+          725.7239344727492
+        ]
+      },
+      "exact_cost": 1497.2317152465268,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1497.2317152465268,
+        "recomputed_total": 1497.2317152465268,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1240.7214582099027,
+        "valid": true,
+        "per_round": [
+          582.3118302551723,
+          658.4096279547305
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.20674282316896,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "nearest_neighbour",
+      "algorithm_spec": {
+        "name": "nearest_neighbour"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 1497.2317152465268,
+      "makespan": 771.5077807737777,
+      "evaluations": 40,
+      "cache_hits": 3,
+      "elapsed_sec": 0.020325500001490582,
+      "best_sequence": [
+        3,
+        0,
+        2,
+        1,
+        5,
+        4
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 1,
+        "label": "default/nearest_neighbour@1",
+        "evaluations": 40,
+        "attempts": 43,
+        "cache_hits": 3,
+        "elapsed_sec": 0.02032609999878332
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 0,
+          "part_ids": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cup_ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cost": 771.5077807737777
+        },
+        {
+          "round": 1,
+          "group_id": 1,
+          "part_ids": [
+            5,
+            4
+          ],
+          "cup_ids": [
+            4,
+            6
+          ],
+          "cost": 725.7239344727492
+        }
+      ],
+      "cost_detail": {
+        "entry": 582.3121103293754,
+        "internal": 296.0651126258537,
+        "connection": 0.0,
+        "exit": 618.8544922912978,
+        "suction": 0.0,
+        "total": 1497.2317152465268
+      },
+      "balance": {
+        "makespan": 771.5077807737777,
+        "balance_ratio": 1.030578998450811,
+        "round_costs": [
+          771.5077807737777,
+          725.7239344727492
+        ]
+      },
+      "exact_cost": 1497.2317152465268,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1497.2317152465268,
+        "recomputed_total": 1497.2317152465268,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1240.7214582099027,
+        "valid": true,
+        "per_round": [
+          582.3118302551723,
+          658.4096279547305
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.20674282316896,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "insertion_local_search",
+      "algorithm_spec": {
+        "name": "insertion_local_search"
+      },
+      "seed": 0,
+      "feasible": true,
+      "best_cost": 1595.2378413991155,
+      "makespan": 993.9406417600125,
+      "evaluations": 30,
+      "cache_hits": 9,
+      "elapsed_sec": 0.013838599999871803,
+      "best_sequence": [
+        3,
+        0,
+        4,
+        5,
+        2,
+        1
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 0,
+        "label": "default/insertion_local_search@0",
+        "evaluations": 30,
+        "attempts": 39,
+        "cache_hits": 9,
+        "elapsed_sec": 0.013839199997164542
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 1,
+          "part_ids": [
+            3,
+            0,
+            4,
+            5
+          ],
+          "cup_ids": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "cost": 993.9406417600125
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            2,
+            1
+          ],
+          "cup_ids": [
+            1,
+            3
+          ],
+          "cost": 601.2971996391029
+        }
+      ],
+      "cost_detail": {
+        "entry": 491.70673730242356,
+        "internal": 451.0703723524412,
+        "connection": 0.0,
+        "exit": 652.4607317442508,
+        "suction": 0.0,
+        "total": 1595.2378413991155
+      },
+      "balance": {
+        "makespan": 993.9406417600125,
+        "balance_ratio": 1.2461347342265519,
+        "round_costs": [
+          993.9406417600125,
+          601.2971996391029
+        ]
+      },
+      "exact_cost": 1595.2378413991155,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1595.2378413991155,
+        "recomputed_total": 1595.2378413991155,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1314.8493413562894,
+        "valid": true,
+        "per_round": [
+          728.8485536888775,
+          586.0007876674119
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.21324762558241128,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    },
+    {
+      "variant": "default",
+      "algorithm": "insertion_local_search",
+      "algorithm_spec": {
+        "name": "insertion_local_search"
+      },
+      "seed": 1,
+      "feasible": true,
+      "best_cost": 1595.2378413991155,
+      "makespan": 993.9406417600125,
+      "evaluations": 30,
+      "cache_hits": 9,
+      "elapsed_sec": 0.01403299999947194,
+      "best_sequence": [
+        3,
+        0,
+        4,
+        5,
+        2,
+        1
+      ],
+      "budget": {
+        "max_evaluations": 40,
+        "time_limit_s": null,
+        "max_attempts": 4000,
+        "seed": 1,
+        "label": "default/insertion_local_search@1",
+        "evaluations": 30,
+        "attempts": 39,
+        "cache_hits": 9,
+        "elapsed_sec": 0.014033600000402657
+      },
+      "rounds": [
+        {
+          "round": 0,
+          "group_id": 1,
+          "part_ids": [
+            3,
+            0,
+            4,
+            5
+          ],
+          "cup_ids": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "cost": 993.9406417600125
+        },
+        {
+          "round": 1,
+          "group_id": 0,
+          "part_ids": [
+            2,
+            1
+          ],
+          "cup_ids": [
+            1,
+            3
+          ],
+          "cost": 601.2971996391029
+        }
+      ],
+      "cost_detail": {
+        "entry": 491.70673730242356,
+        "internal": 451.0703723524412,
+        "connection": 0.0,
+        "exit": 652.4607317442508,
+        "suction": 0.0,
+        "total": 1595.2378413991155
+      },
+      "balance": {
+        "makespan": 993.9406417600125,
+        "balance_ratio": 1.2461347342265519,
+        "round_costs": [
+          993.9406417600125,
+          601.2971996391029
+        ]
+      },
+      "exact_cost": 1595.2378413991155,
+      "reported_minus_exact": 0.0,
+      "verification": {
+        "ok": true,
+        "stored_total": 1595.2378413991155,
+        "recomputed_total": 1595.2378413991155,
+        "max_delta": 0.0,
+        "deltas": {
+          "round0.entry": 0.0,
+          "round0.internal": 0.0,
+          "round0.connection": 0.0,
+          "round0.exit": 0.0,
+          "round0.suction": 0.0,
+          "round1.entry": 0.0,
+          "round1.internal": 0.0,
+          "round1.connection": 0.0,
+          "round1.exit": 0.0,
+          "round1.suction": 0.0,
+          "total": 0.0
+        },
+        "messages": []
+      },
+      "bound": {
+        "method": "mst_relaxation",
+        "value": 1314.8493413562894,
+        "valid": true,
+        "per_round": [
+          728.8485536888775,
+          586.0007876674119
+        ],
+        "conditional_on": "the partition of the reported solution (and its cup-group map); the no_home global term needs nothing beyond the instance",
+        "gap": 0.21324762558241128,
+        "notes": {
+          "rounds_with_relaxation": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "random_restart": {
+      "n_runs": 2,
+      "n_feasible": 2,
+      "best": 1503.8112565608603,
+      "mean": 1526.1962372550397,
+      "std": 22.384980694179376,
+      "worst": 1548.581217949219,
+      "best_exact": 1503.8112565608603,
+      "mean_exact": 1526.1962372550397,
+      "std_exact": 22.384980694179376,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 40.0,
+      "mean_elapsed_sec": 0.021426299999802723,
+      "mean_gap": 0.23008772610172826,
+      "verification_failures": 0
+    },
+    "nearest_neighbour": {
+      "n_runs": 2,
+      "n_feasible": 2,
+      "best": 1497.2317152465268,
+      "mean": 1497.2317152465268,
+      "std": 0.0,
+      "worst": 1497.2317152465268,
+      "best_exact": 1497.2317152465268,
+      "mean_exact": 1497.2317152465268,
+      "std_exact": 0.0,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 40.0,
+      "mean_elapsed_sec": 0.021111300000484334,
+      "mean_gap": 0.20674282316896,
+      "verification_failures": 0
+    },
+    "insertion_local_search": {
+      "n_runs": 2,
+      "n_feasible": 2,
+      "best": 1595.2378413991155,
+      "mean": 1595.2378413991155,
+      "std": 0.0,
+      "worst": 1595.2378413991155,
+      "best_exact": 1595.2378413991155,
+      "mean_exact": 1595.2378413991155,
+      "std_exact": 0.0,
+      "mean_reported_minus_exact": 0.0,
+      "mean_evaluations": 30.0,
+      "mean_elapsed_sec": 0.013935799999671872,
+      "mean_gap": 0.21324762558241128,
+      "verification_failures": 0
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "instance": "C:\\Users\\ice_tea\\Desktop\\桌面文件夹\\路径规划\\msgrp\\data\\one_pass_100_k10.json",
+  "instance_name": "one_pass_100_k10",
+  "regime": "no_home",
+  "clusterer": {
+    "name": "cluster_blocks",
+    "params": {
+      "seed": 0
+    }
+  },
+  "time_limit_s": null,
+  "arms": [
+    {
+      "arm": "TONG",
+      "algorithm": "tong",
+      "params": {}
+    }
+  ],
+  "budgets": {
+    "2000": [
+      {
+        "arm": "TONG",
+        "algorithm": "tong",
+        "params": {},
+        "runs": [
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 0,
+            "elapsed_sec": 13.02363890000197,
+            "evaluations": 2000,
+            "evals_per_sec": 153.56691131844093,
+            "cache_hits": 12,
+            "feasible": true,
+            "cost": 15824.501056441643,
+            "exact_cost": 15824.501056441643,
+            "gap": 5.54553369159144,
+            "verified": true,
+            "makespan": 2678.459254742398,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 1,
+            "elapsed_sec": 11.28404870000304,
+            "evaluations": 2000,
+            "evals_per_sec": 177.24134777967248,
+            "cache_hits": 10,
+            "feasible": true,
+            "cost": 17452.05020764491,
+            "exact_cost": 17452.05020764491,
+            "gap": 7.972067429157385,
+            "verified": true,
+            "makespan": 2482.27620977646,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 2,
+            "elapsed_sec": 13.745937899999262,
+            "evaluations": 2000,
+            "evals_per_sec": 145.4975291282312,
+            "cache_hits": 13,
+            "feasible": true,
+            "cost": 16106.26502064342,
+            "exact_cost": 16106.26502064342,
+            "gap": 5.808434735231038,
+            "verified": true,
+            "makespan": 2196.8311956249295,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 3,
+            "elapsed_sec": 16.692129700000805,
+            "evaluations": 2000,
+            "evals_per_sec": 119.81694582686495,
+            "cache_hits": 18,
+            "feasible": true,
+            "cost": 16134.661279662401,
+            "exact_cost": 16134.661279662401,
+            "gap": 6.141596328991815,
+            "verified": true,
+            "makespan": 1988.182109848884,
+            "arm": "TONG"
+          },
+          {
+            "algorithm": "tong",
+            "params": {},
+            "seed": 4,
+            "elapsed_sec": 16.28827220000312,
+            "evaluations": 2000,
+            "evals_per_sec": 122.78773189949618,
+            "cache_hits": 14,
+            "feasible": true,
+            "cost": 16606.50685946224,
+            "exact_cost": 16606.50685946224,
+            "gap": 6.149864927664433,
+            "verified": true,
+            "makespan": 2108.88672846078,
+            "arm": "TONG"
+          }
+        ],
+        "mean": 16424.79688477092,
+        "best": 15824.501056441643,
+        "median": 16134.661279662401,
+        "std": 571.7104518169544,
+        "evals": 2000.0,
+        "seconds": 14.20680548000164,
+        "gap": 6.323499422527222,
+        "verified": 5
+      }
+    ]
+  }
+}
